@@ -1,0 +1,612 @@
+﻿{
+    "common": {
+        "welcome": "Maligayang Pagdating",
+        "login": "Mag-login",
+        "register": "Mag-rehistro",
+        "logout": "Mag-logout",
+        "submit": "Ipasa",
+        "cancel": "Kanselahin",
+        "save": "I-save",
+        "delete": "Burahin",
+        "edit": "I-edit",
+        "close": "Isara",
+        "search": "Maghanap",
+        "loading": "Naglo-load...",
+        "error": "Error",
+        "success": "Tagumpay",
+        "confirm": "Kumpirmahin",
+        "back": "Bumalik",
+        "next": "Susunod",
+        "previous": "Nakaraan",
+        "home": "Home",
+        "dashboard": "Dashboard",
+        "profile": "Profile",
+        "settings": "Settings",
+        "language": "Wika",
+        "viewAll": "Tingnan Lahat",
+        "readMore": "Magbasa Pa",
+        "learnMore": "Matuto Pa"
+    },
+    "navigation": {
+        "home": "HOME",
+        "register": "REHISTRO",
+        "ranking": "RANKING",
+        "download": "DOWNLOAD",
+        "news": "BALITA",
+        "donate": "DONATE",
+        "wiki": "WIKI",
+        "forum": "FORUM",
+        "features": "TAMPOK",
+        "gallery": "GALLERY",
+        "discord": "DISCORD",
+        "terms": "TERMS",
+        "privacy": "PRIVACY",
+        "refund": "REFUND",
+        "login_btn": "Mag-login",
+        "welcome_prefix": "Maligayang pagdating,",
+        "user_dashboard": "User Dashboard",
+        "admin_panel": "Admin Panel",
+        "logout_btn": "Mag-logout",
+        "tournament": "TORNEO",
+        "consignment": "CONSIGNMENT"
+    },
+    "footer": {
+        "description": "Damhin ang maalamat na Silk Road journey na muling binuhay gamit ang modernong teknolohiya at masiglang komunidad. Sumali sa mga elite.",
+        "copyright": "© 2026 Veyra. All rights reserved.",
+        "privacyPolicy": "Privacy Policy",
+        "termsOfService": "Terms of Service",
+        "refundPolicy": "Refund Policy",
+        "contact": "Contact Us",
+        "aboutUs": "About Us",
+        "support": "Support",
+        "community": "KOMUNIDAD",
+        "gameInfo": "IMPORMASYON SA LARO",
+        "legal": "LEGAL",
+        "codedBy": "DEVELOPED BY",
+        "rights": "Veyra Online. ALL RIGHTS RESERVED."
+    },
+    "home": {
+        "badge": "Veyra Online • Opisyal na Server",
+        "downloadNow": "Download Na",
+        "fullAccess": "Full Access",
+        "onlinePlayers": "Online Players",
+        "totalAccounts": "Total Accounts",
+        "activeGuilds": "Active Guilds",
+        "latestGlobals": "LATEST GLOBALS",
+        "latestNews": "Latest News",
+        "newsSubtitle": "Manatiling updated sa Veyra Online",
+        "readFullArticle": "Basahin ang Buong Artikulo",
+        "viewAllNews": "Tingnan ang Lahat ng Balita"
+    },
+    "ranking": {
+        "title": "Hall of Fame",
+        "subtitle": "Ang mga pinakamahuhusay na mandirigma ng Silk Road",
+        "player": "Manlalaro",
+        "guild": "Guild",
+        "union": "Union",
+        "job": "Trabaho",
+        "rank": "Ranggo",
+        "name": "Pangalan",
+        "level": "Level",
+        "kills": "Kills",
+        "deaths": "Deaths",
+        "points": "Points",
+        "members": "Miyembro",
+        "master": "Master",
+        "noResults": "Walang nakitang resulta",
+        "searchPlaceholder": "Maghanap ng character o guild...",
+        "filter": "Filter",
+        "refresh": "Refresh",
+        "sortBy": "Sort By",
+        "champion": "CHAMPION",
+        "actions": "Actions",
+        "view": "Tingnan",
+        "pointsLabels": {
+            "item": "Item Points",
+            "level": "Level Points",
+            "guild": "Guild Points",
+            "elo": "ELO Rating",
+            "honor": "Honor Points",
+            "job": "Job Points",
+            "default": "Points"
+        }
+    },
+    "player": {
+        "details": "Player Details",
+        "statistics": "Statistics",
+        "equipment": "Equipment",
+        "inventory": "Inventory",
+        "skills": "Skills",
+        "activeSkills": "Active Skills",
+        "passiveSkills": "Passive Skills",
+        "notFound": "Player Not Found",
+        "notFoundMessage": "Ang player na hinahanap mo ay wala sa aming records.",
+        "backToRanking": "Bumalik sa Ranking",
+        "level": "Level",
+        "job": "Job",
+        "guild": "Guild",
+        "kills": "Kills",
+        "deaths": "Deaths",
+        "kdr": "K/D Ratio",
+        "gold": "Gold",
+        "silk": "Silk",
+        "str": "STR",
+        "int": "INT",
+        "loading": "Summoning from the archives...",
+        "vitality": "Vitality",
+        "attributes": "Attributes",
+        "masteries": "Masteries",
+        "logs": {
+            "pvp": "Recent PVP Kills",
+            "job": "Recent Job Kills",
+            "unique": "Recent Uniques",
+            "globals": "Limakita",
+            "none": "Walang records.",
+            "killedBy": "Napatay ni"
+        },
+        "notFoundTitle": "PLAYER NOT FOUND",
+        "notFoundDesc": "Wala sa archives ang mandirigmang ito.",
+        "returnToRanking": "RETURN TO RANKING",
+        "inventoryTabs": {
+            "equipment": "Equipment",
+            "avatar": "Avatar",
+            "job": "Job"
+        }
+    },
+    "guild": {
+        "details": "Guild Details",
+        "members": "Members",
+        "master": "Guild Master",
+        "level": "Guild Level",
+        "points": "Guild Points",
+        "notFound": "Guild Not Found",
+        "notFoundMessage": "Ang guild na hinahanap mo ay hindi umiiral.",
+        "backToRanking": "Bumalik sa Ranking",
+        "memberList": "Member List",
+        "rank": "Rank",
+        "name": "Name",
+        "contribution": "Contribution",
+        "loading": "Consulting Archives...",
+        "established": "ITINATAG",
+        "defaultMotto": "Tapang at Karangalan bago ang lahat.",
+        "stats": {
+            "level": "LEVEL",
+            "members": "MEMBERS",
+            "points": "POINTS"
+        },
+        "sidebar": {
+            "leadership": "Pamumuno",
+            "roleMaster": "Master",
+            "territory": "Territory Status",
+            "sovereign": "Current Castle Owner",
+            "independent": "Independent Guild",
+            "noTerritory": "Wala pang teritoryo",
+            "unionTitle": "Union Alliance",
+            "union": "Union",
+            "viewAllies": "View Allies",
+            "enterAlliance": "Enter Alliance Hall"
+        },
+        "roster": {
+            "title": "Guild Roster",
+            "searchPlaceholder": "Search members...",
+            "character": "Character",
+            "level": "Level",
+            "role": "Role",
+            "status": "Status",
+            "joined": "Joined",
+            "empty": "Walang miyembro na tumugma."
+        },
+        "error": {
+            "notFound": "Guild not found",
+            "fetchFailed": "Error fetching archives."
+        }
+    },
+    "download": {
+        "title": "Download Game Client",
+        "subtitle": "Simulan ang iyong Silk Road adventure",
+        "chooseMethod": "Pumili ng paraan ng pag-download",
+        "fullClient": "Full Client",
+        "fullClientDesc": "Kumpletong installation ng laro",
+        "patcher": "Patcher Only",
+        "patcherDesc": "Update existing installation",
+        "downloadNow": "Download Na",
+        "systemRequirements": "System Requirements",
+        "minimum": "Minimum",
+        "recommended": "Recommended",
+        "os": "Operating System",
+        "processor": "Processor",
+        "memory": "Memory",
+        "graphics": "Graphics",
+        "storage": "Storage",
+        "installGuide": "Installation Guide",
+        "step1": "Download the client",
+        "step2": "Extract files",
+        "step3": "Run installer",
+        "step4": "Start game",
+        "stats": {
+            "total": "Total Downloads",
+            "speed": "Average Speed",
+            "rating": "Player Rating"
+        },
+        "installation": {
+            "title": "Installation Guide",
+            "step1": {
+                "title": "Download Client",
+                "desc": "Piliin ang prefered method at i-save ang file"
+            },
+            "step2": {
+                "title": "Extract Files",
+                "desc": "I-extract ang downloaded archive sa folder na gusto mo"
+            },
+            "step3": {
+                "title": "Run Setup",
+                "desc": "Double click ang setup file at sundin ang wizard"
+            },
+            "step4": {
+                "title": "Apply Patch",
+                "desc": "Download at install ang latest patch"
+            },
+            "step5": {
+                "title": "Create Account",
+                "desc": "Mag-register ng account kung wala pa"
+            },
+            "step6": {
+                "title": "Play Game",
+                "desc": "Buksan ang laro, mag-login at magsimula!"
+            }
+        },
+        "faq": {
+            "title": "Frequently Asked Questions (FAQ)",
+            "q1": "Libre ba ang Veyra Online?",
+            "a1": "Oo! Ang Veyra Online ay libreng laruin.",
+            "q2": "Nasaan ang servers?",
+            "a2": "Ang servers ay nasa Europe (EU) at Switzerland (CH).",
+            "q3": "Pwede ba sa Mac o Linux?",
+            "a3": "Sa ngayon, Windows lang ang supported.",
+            "q4": "Gaano katagal ang download?",
+            "a4": "Depende sa internet speed mo, usually 10-15 minuto.",
+            "q5": "Kailangan ba mag-download ng patch?",
+            "a5": "Kung Full Client ang dinownload mo, kasama na ang patches.",
+            "q6": "May mobile version ba?",
+            "a6": "Sa ngayon, PC version lang ang available."
+        }
+    },
+    "news": {
+        "title": "Latest News",
+        "subtitle": "Manatiling informed sa announcements",
+        "readMore": "Basahin ang Buong Artikulo",
+        "readMoreBtn": "READ MORE",
+        "postedBy": "Posted by",
+        "on": "on",
+        "category": "Category",
+        "tags": "Tags",
+        "relatedNews": "Related News",
+        "backToNews": "Back to News",
+        "noNews": "Walang balita",
+        "noNewsDesc": "Wala kaming nakitang balita na tumutugma.",
+        "featured": "FEATURED",
+        "readUpdates": "READ UPDATES",
+        "searchPlaceholder": "Search news...",
+        "recently": "Recently",
+        "all": "All"
+    },
+    "teaser": {
+        "title": "Veyra Online",
+        "subtitle": "THE LEGEND RETURNS",
+        "grandOpening": "GRAND OPENING",
+        "days": "DAYS",
+        "hours": "HRS",
+        "mins": "MINS",
+        "secs": "SECS",
+        "notifyMe": "NOTIFY ME",
+        "emailPlaceholder": "Enter your email"
+    },
+    "widgets": {
+        "serverStatus": {
+            "title": "Server Status",
+            "online": "Online",
+            "offline": "Offline",
+            "players": "Players Online",
+            "uptime": "Uptime"
+        },
+        "eventSchedule": {
+            "title": "Event Schedule",
+            "noEvents": "Walang upcoming events",
+            "startsIn": "Starts in",
+            "ongoing": "Ongoing",
+            "ended": "Ended"
+        },
+        "jobStats": {
+            "title": "Job Statistics",
+            "total": "Total",
+            "hunter": "Hunter",
+            "thief": "Thief",
+            "trader": "Trader"
+        },
+        "ranking": {
+            "title": "Top Players",
+            "viewAll": "View All",
+            "player": "PLAYER",
+            "guild": "GUILD",
+            "pts": "pts"
+        },
+        "killsLog": {
+            "title": "Recent Kills",
+            "pvp": "PVP Kills",
+            "job": "Job Kills",
+            "noKills": "Walang recent kills"
+        },
+        "uniqueHistory": {
+            "title": "Unique History",
+            "killed": "killed",
+            "by": "by",
+            "noHistory": "Walang history",
+            "killedBy": "Killed by:"
+        },
+        "soxLog": {
+            "title": "SoX Drops",
+            "noDrops": "Walang drops",
+            "found": "Found"
+        },
+        "discord": {
+            "title": "Join Discord",
+            "members": "Members",
+            "online": "Online",
+            "joinNow": "Join Now"
+        },
+        "streams": {
+            "title": "Live Streams",
+            "noStreams": "Walang active streams",
+            "watching": "watching"
+        }
+    },
+    "login": {
+        "title": "Welcome Back",
+        "subtitle": "Mag-login para ituloy ang adventure",
+        "username": "Username",
+        "password": "Password",
+        "captcha": "Verification Code",
+        "captchaPlaceholder": "Enter code",
+        "usernamePlaceholder": "Enter your username",
+        "passwordPlaceholder": "Enter your password",
+        "signIn": "Sign In",
+        "authenticating": "Authenticating...",
+        "noAccount": "Wala pang account?",
+        "createAccount": "Create Account",
+        "portalTitle": "Veyra Portal",
+        "benefits": {
+            "manageAccount": {
+                "title": "Manage Account",
+                "description": "Update profile at security"
+            },
+            "viewRankings": {
+                "title": "View Rankings",
+                "description": "Check your rank in Hall of Fame"
+            },
+            "gameLogs": {
+                "title": "Game Logs",
+                "description": "Track login history"
+            }
+        },
+        "errors": {
+            "loginFailed": "Login Failed",
+            "serverError": "Server connection error",
+            "invalidCredentials": "Invalid username or password",
+            "captchaRequired": "Please enter verification code"
+        }
+    },
+    "register": {
+        "title": "Create Account",
+        "subtitle": "Join the adventure",
+        "username": "Username",
+        "email": "Email Address",
+        "password": "Password",
+        "confirmPassword": "Confirm Password",
+        "captcha": "Verification Code",
+        "usernamePlaceholder": "Choose username",
+        "emailPlaceholder": "your.email{'@'}example.com",
+        "passwordPlaceholder": "••••••••",
+        "captchaPlaceholder": "Enter code",
+        "usernameHint": "4-16 chars, alphanumeric",
+        "passwordStrength": "Password strength:",
+        "passwordStrengthWeak": "Weak",
+        "passwordStrengthMedium": "Medium",
+        "passwordStrengthGood": "Good",
+        "passwordStrengthStrong": "Strong",
+        "agreeToTerms": "I agree to",
+        "termsOfService": "Terms",
+        "and": "and",
+        "privacyPolicy": "Privacy",
+        "newsletter": "Subscribe to newsletter",
+        "createAccountBtn": "Create Account",
+        "alreadyHaveAccount": "May account na?",
+        "loginHere": "Login here",
+        "successTitle": "Registration Successful!",
+        "successMessage": "Account created. Pwede ka na mag-login.",
+        "goToLogin": "Go to Login",
+        "redirectHint": "Redirecting...",
+        "communityTitle": "Join Community",
+        "benefits": {
+            "secureAccount": {
+                "title": "Secure Account",
+                "description": "Your data is protected"
+            },
+            "exclusiveRewards": {
+                "title": "Exclusive Rewards",
+                "description": "Get welcome bonuses"
+            },
+            "activeCommunity": {
+                "title": "Active Community",
+                "description": "Join thousands of players"
+            },
+            "support": {
+                "title": "24/7 Support",
+                "description": "Our team is ready to help"
+            }
+        },
+        "errors": {
+            "passwordMismatch": "Passwords do not match!",
+            "registrationFailed": "Registration failed",
+            "serverError": "Error during registration",
+            "usernameExists": "Username already exists",
+            "emailExists": "Email already registered",
+            "invalidEmail": "Enter valid email",
+            "weakPassword": "Password too weak",
+            "captchaInvalid": "Invalid code"
+        }
+    },
+    "notFound": {
+        "title": "404",
+        "subtitle": "Page Not Found",
+        "message": "Ang page na hinahanap mo ay hindi nag-eexist.",
+        "backHome": "Back Home",
+        "playerTitle": "Player Not Found",
+        "guildTitle": "Guild Not Found",
+        "entityLost": "Entity Lost",
+        "noRecord": "No records in archive for",
+        "defaultMessage": "Search yielded no results.",
+        "returnToCapital": "Return to Capital",
+        "goBack": "Go Back",
+        "pageTitle": "Lost on the Silk Road",
+        "pageMessage": "The path has been lost in the sands of time.",
+        "returnToHub": "Return to Hub"
+    },
+    "dashboard": {
+        "welcome": "Welcome",
+        "role": "Player",
+        "logout": "Logout",
+        "menu": {
+            "overview": "Overview",
+            "account": "Account",
+            "donation": "Donation",
+            "characters": "Characters",
+            "vote": "Vote for Silk"
+        },
+        "overview": {
+            "title": "Overview",
+            "subtitle": "Welcome sa iyong command center",
+            "silkBalance": "Silk Balance",
+            "characters": "Characters",
+            "playTime": "Play Time",
+            "recentActivity": "Recent Activity",
+            "noActivity": "No recent activity."
+        },
+        "account": {
+            "title": "Account Settings",
+            "subtitle": "Manage security",
+            "changePassword": "Change Password",
+            "changeEmail": "Change Email",
+            "currentPassword": "Current Password",
+            "newPassword": "New Password",
+            "confirmPassword": "Confirm New",
+            "newEmail": "New Email",
+            "confirmEmail": "Confirm New Email",
+            "verifyPassword": "Verify Password",
+            "updatePasswordBtn": "Update Password",
+            "updateEmailBtn": "Update Email",
+            "placeholders": {
+                "currentPassword": "Enter current password",
+                "newPassword": "Enter new password",
+                "confirmPassword": "Confirm new password",
+                "newEmail": "new{'@'}example.com",
+                "confirmEmail": "Confirm new email",
+                "verifyPassword": "Current password to verify"
+            }
+        },
+        "characters": {
+            "title": "My Characters",
+            "subtitle": "Character list & status",
+            "loading": "Loading...",
+            "empty": "No characters on this account.",
+            "level": "LVL",
+            "lastSeen": "Last seen"
+        },
+        "donation": {
+            "title": "Support Server",
+            "subtitle": "Buy Silk for premium items",
+            "selectMethod": "Select Method",
+            "packagesFor": "Packages for",
+            "paymentwall": {
+                "title": "Secure Payment",
+                "desc": "Proceed with Paymentwall.",
+                "payBtn": "Pay with Paymentwall"
+            },
+            "epin": {
+                "title": "Enter E-Pin",
+                "code": "E-Pin Code",
+                "password": "Password (Optional)",
+                "redeemBtn": "Redeem E-Pin"
+            },
+            "bonus": "Bonus",
+            "purchase": "Buy",
+            "empty": "No payment methods."
+        },
+        "vote": {
+            "title": "Vote for Silk",
+            "subtitle": "Vote for us and earn free Silk",
+            "ready": "Ready to vote",
+            "cooldown": "Cooldown",
+            "voteNow": "Vote Now",
+            "voted": "Voted"
+        },
+        "common": {
+            "comingSoon": "Coming Soon",
+            "workingHard": "We are working hard on this."
+        }
+    },
+    "streams": {
+        "title": "Streams",
+        "subtitle": "Watch legends",
+        "activeChannels": "Active Channels",
+        "select": "Select a stream",
+        "kickFallback": "Kick stream might not load locally.",
+        "watchOnKick": "Watch on Kick"
+    },
+    "gameFeatures": {
+        "title": "Mga Tampok ng Laro",
+        "description": "Tuklasin ang mga natatanging sistema at mekanika na ginagawang ang Veyra ang pinakamahusay na karanasan sa Silkroad."
+    },
+    "consignment": {
+        "title": "Grand Bazaar",
+        "subtitle": "Global Consignment Trading",
+        "searchPlaceholder": "Maghanap ng mga item...",
+        "searchBtn": "Hanapin",
+        "filters": {
+            "all": "Lahat ng Kategorya"
+        },
+        "sort": {
+            "newest": "Pinakabago",
+            "oldest": "Pinakaluma",
+            "priceAsc": "Presyo: Mababa hanggang Mataas",
+            "priceDesc": "Presyo: Mataas hanggang Mababa"
+        },
+        "loading": "Naglo-load ng mga item mula sa Bazaar...",
+        "empty": {
+            "title": "Walang Item na Nakita",
+            "description": "Ang bazaar ay kasalukuyang walang laman o walang item na tumutugma sa iyong paghahanap."
+        },
+        "item": {
+            "level": "Lvl.",
+            "price": "Presyo",
+            "endsIn": "Matatapos sa:",
+            "expired": "Expired na",
+            "seller": "Nagbebenta:"
+        },
+        "time": {
+            "days": "araw",
+            "hours": "oras"
+        }
+    },
+    "fortressWar": {
+        "title": "Digmaan ng Kutao",
+        "sidebarTitle": "DIGMAAN KUTAO",
+        "owner": "May-ari:",
+        "tax": "Buwis",
+        "status": "Katayuan",
+        "occupied": "Sinakop",
+        "free": "Malaya",
+        "unoccupied": "Walang Laman",
+        "loading": "Naglo-load...",
+        "empty": "Walang data ng kutao na magagamit."
+    }
+}

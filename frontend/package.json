@@ -1,0 +1,29 @@
+{
+  "name": "veyra-online-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Veyra Online - Obsidian & Imperial Gold Silkroad MMO Portal",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "typecheck": "vue-tsc --noEmit",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "axios": "^1.8.4",
+    "lucide-vue-next": "^0.487.0",
+    "pinia": "^3.0.2",
+    "three": "^0.188.0",
+    "vue": "^3.5.13",
+    "vue-i18n": "^11.1.2",
+    "vue-router": "^4.5.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.188.0",
+    "@vitejs/plugin-vue": "^5.2.3",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.5",
+    "vue-tsc": "^2.2.8"
+  }
+}

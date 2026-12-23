@@ -1,0 +1,785 @@
+{
+  "common": {
+    "welcome": "Welcome",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "close": "Close",
+    "search": "Search",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "confirm": "Confirm",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "profile": "Profile",
+    "settings": "Settings",
+    "language": "Language",
+    "viewAll": "View All",
+    "readMore": "Read More",
+    "learnMore": "Learn More"
+  },
+  "navigation": {
+    "home": "HOME",
+    "register": "REGISTER",
+    "ranking": "RANKING",
+    "download": "DOWNLOAD",
+    "news": "NEWS",
+    "donate": "DONATE",
+    "wiki": "WIKI",
+    "forum": "FORUM",
+    "features": "GAME FEATURES",
+    "gallery": "GALLERY",
+    "discord": "DISCORD SERVER",
+    "terms": "USER AGREEMENT",
+    "privacy": "PRIVACY POLICY",
+    "refund": "REFUND POLICY",
+    "login_btn": "Log In",
+    "welcome_prefix": "Welcome,",
+    "user_dashboard": "User Dashboard",
+    "admin_panel": "Admin Panel",
+    "logout_btn": "Logout",
+    "consignment": "CONSIGNMENT",
+    "tournament": "TOURNAMENT"
+  },
+  "footer": {
+    "description": "Experience the legendary Veyra Online journey reimagined with modern technology and a passionate community. Join the elite.",
+    "copyright": "© 2026 Veyra. All rights reserved.",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service",
+    "refundPolicy": "Refund Policy",
+    "contact": "Contact Us",
+    "aboutUs": "About Us",
+    "support": "Support",
+    "community": "COMMUNITY",
+    "gameInfo": "GAME INFO",
+    "legal": "LEGAL",
+    "codedBy": "CODED BY",
+    "rights": "Veyra Online. ALL RIGHTS RESERVED."
+  },
+  "home": {
+    "badge": "Veyra Online • Official Server",
+    "downloadNow": "Download Now",
+    "fullAccess": "Full Access",
+    "onlinePlayers": "Online Players",
+    "totalAccounts": "Total accounts",
+    "activeGuilds": "Active Guilds",
+    "latestGlobals": "LATEST GLOBALS",
+    "latestNews": "Latest News",
+    "newsSubtitle": "Stay updated with the realms of Veyra Online",
+    "readFullArticle": "Read Full Article",
+    "viewAllNews": "View All News"
+  },
+  "ranking": {
+    "title": "Hall of Fame",
+    "subtitle": "Top warriors of the Silk Road",
+    "player": "Player",
+    "guild": "Guild",
+    "union": "Union",
+    "job": "Job",
+    "rank": "Rank",
+    "name": "Name",
+    "level": "Level",
+    "kills": "Kills",
+    "deaths": "Deaths",
+    "points": "Points",
+    "members": "Members",
+    "master": "Master",
+    "noResults": "No results found",
+    "searchPlaceholder": "Search character or guild...",
+    "filter": "Filter",
+    "refresh": "Refresh",
+    "sortBy": "Sort By",
+    "champion": "CHAMPION",
+    "actions": "Actions",
+    "view": "View",
+    "pointsLabels": {
+      "item": "Item Points",
+      "level": "Level Points",
+      "guild": "Guild Points",
+      "elo": "ELO Rating",
+      "honor": "Honor Points",
+      "job": "Job Points",
+      "default": "Points"
+    }
+  },
+  "player": {
+    "details": "Player Details",
+    "statistics": "Statistics",
+    "equipment": "Equipment",
+    "inventory": "Inventory",
+    "skills": "Skills",
+    "activeSkills": "Active Skills",
+    "passiveSkills": "Passive Skills",
+    "notFound": "Player Not Found",
+    "notFoundMessage": "The player you're looking for doesn't exist in our records.",
+    "backToRanking": "Back to Ranking",
+    "level": "Level",
+    "job": "Job",
+    "guild": "Guild",
+    "kills": "Kills",
+    "deaths": "Deaths",
+    "kdr": "K/D Ratio",
+    "gold": "Gold",
+    "silk": "Silk",
+    "str": "STR",
+    "int": "INT",
+    "loading": "Summoning from Archives...",
+    "vitality": "Vitality",
+    "attributes": "Attributes",
+    "masteries": "Masteries",
+    "logs": {
+      "pvp": "Latest PVP Kills",
+      "job": "Latest Job Kills",
+      "unique": "Latest Unique Kills",
+      "globals": "Latest Globals",
+      "none": "None recorded.",
+      "killedBy": "Killed by"
+    },
+    "notFoundTitle": "PLAYER NOT FOUND",
+    "notFoundDesc": "The archives hold no record of this warrior. They may be lost to the void, or have yet to be born.",
+    "returnToRanking": "RETURN TO RANKING",
+    "inventoryTabs": {
+      "equipment": "Equipment",
+      "avatar": "Avatar",
+      "job": "Job"
+    }
+  },
+  "guild": {
+    "details": "Guild Details",
+    "members": "Members",
+    "master": "Guild Master",
+    "level": "Guild Level",
+    "points": "Guild Points",
+    "notFound": "Guild Not Found",
+    "notFoundMessage": "The guild you're looking for doesn't exist.",
+    "backToRanking": "Back to Ranking",
+    "memberList": "Member List",
+    "rank": "Rank",
+    "name": "Name",
+    "contribution": "Contribution",
+    "loading": "Consulting the Archives...",
+    "established": "ESTABLISHED",
+    "defaultMotto": "Valor and Honor above all.",
+    "stats": {
+      "level": "LEVEL",
+      "members": "MEMBERS",
+      "points": "POINTS"
+    },
+    "sidebar": {
+      "leadership": "Guild High Command",
+      "roleMaster": "Guild Master",
+      "territory": "Territory Status",
+      "sovereign": "Current Sovereign of the Castle",
+      "independent": "Independent Guild",
+      "noTerritory": "No territory currently held",
+      "unionTitle": "Union Alliance",
+      "union": "Union",
+      "viewAllies": "View Allied Guilds",
+      "enterAlliance": "Enter Alliance Hall"
+    },
+    "roster": {
+      "title": "Guild Roster",
+      "searchPlaceholder": "Search members...",
+      "character": "Character",
+      "level": "Level",
+      "role": "Role",
+      "status": "Status",
+      "joined": "Joined",
+      "empty": "No members found matching your search."
+    },
+    "error": {
+      "notFound": "Guild not found",
+      "fetchFailed": "An error occurred while fetching the archives."
+    }
+  },
+  "download": {
+    "title": "Download Game Client",
+    "subtitle": "Start your adventure on the Silk Road",
+    "chooseMethod": "Choose Your Download Method",
+    "fullClient": "Full Client",
+    "fullClientDesc": "Complete game installation",
+    "patcher": "Patcher Only",
+    "patcherDesc": "Update existing installation",
+    "downloadNow": "Download Now",
+    "systemRequirements": "System Requirements",
+    "minimum": "Minimum",
+    "recommended": "Recommended",
+    "os": "Operating System",
+    "processor": "Processor",
+    "memory": "Memory",
+    "graphics": "Graphics",
+    "storage": "Storage",
+    "installGuide": "Installation Guide",
+    "step1": "Download the client",
+    "step2": "Extract the files",
+    "step3": "Run the installer",
+    "step4": "Launch the game",
+    "stats": {
+      "total": "Total Downloads",
+      "speed": "Avg Download Speed",
+      "rating": "Player Rating"
+    },
+    "installation": {
+      "title": "Installation Guide",
+      "step1": {
+        "title": "Download the Client",
+        "desc": "Choose your preferred download method and save the file to your computer"
+      },
+      "step2": {
+        "title": "Extract the Files",
+        "desc": "Extract the downloaded archive to your desired installation folder"
+      },
+      "step3": {
+        "title": "Run the Installer",
+        "desc": "Double-click the setup file and follow the installation wizard"
+      },
+      "step4": {
+        "title": "Apply Latest Patch",
+        "desc": "Download and install the latest patch to ensure you have all updates"
+      },
+      "step5": {
+        "title": "Create Account",
+        "desc": "Register your account if you haven't already done so"
+      },
+      "step6": {
+        "title": "Start Playing",
+        "desc": "Launch the game, login with your credentials, and begin your adventure!"
+      }
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "q1": "Is Veyra Online free to play?",
+      "a1": "Yes! Veyra Online is completely free to play. You can enjoy all game features without spending any money.",
+      "q2": "What are the server locations?",
+      "a2": "We have servers in Europe (EU) and Switzerland (CH) with low latency and high performance.",
+      "q3": "Can I play on Mac or Linux?",
+      "a3": "The game currently supports Windows only. However, you can use Wine or virtualization software to run it on Mac/Linux.",
+      "q4": "How long does the download take?",
+      "a4": "Download time depends on your internet speed. With an average connection of 50 Mbps, it should take around 10-15 minutes.",
+      "q5": "Do I need to download patches separately?",
+      "a5": "If you download the Full Client, all patches are included. Otherwise, download the latest patch after installing the base client.",
+      "q6": "Is there a mobile version?",
+      "a6": "Currently, Veyra Online is only available for Windows PC. A mobile version is not available at this time."
+    }
+  },
+  "news": {
+    "title": "Latest News",
+    "subtitle": "Stay updated with game announcements and events",
+    "readMore": "Read Full Article",
+    "readMoreBtn": "READ MORE",
+    "postedBy": "Posted by",
+    "on": "on",
+    "category": "Category",
+    "tags": "Tags",
+    "relatedNews": "Related News",
+    "backToNews": "Back to News",
+    "noNews": "No news found",
+    "noNewsDesc": "We couldn't find any news matching your criteria.",
+    "featured": "FEATURED",
+    "readUpdates": "READ UPDATES",
+    "searchPlaceholder": "Search news...",
+    "recently": "Recently",
+    "all": "All"
+  },
+  "teaser": {
+    "title": "Veyra Online",
+    "subtitle": "THE LEGEND RETURNS",
+    "grandOpening": "GRAND OPENING",
+    "days": "DAYS",
+    "hours": "HOURS",
+    "mins": "MINS",
+    "secs": "SECS",
+    "notifyMe": "NOTIFY ME",
+    "emailPlaceholder": "Enter your email for rewards"
+  },
+  "widgets": {
+    "serverStatus": {
+      "title": "Server Status",
+      "online": "Online",
+      "offline": "Offline",
+      "players": "Players Online",
+      "uptime": "Uptime"
+    },
+    "eventSchedule": {
+      "title": "Event Schedule",
+      "noEvents": "No upcoming events",
+      "startsIn": "Starts in",
+      "ongoing": "Ongoing",
+      "ended": "Ended"
+    },
+    "jobStats": {
+      "title": "Job Statistics",
+      "total": "Total",
+      "hunter": "Hunter",
+      "thief": "Thief",
+      "trader": "Trader"
+    },
+    "ranking": {
+      "title": "Top Players",
+      "viewAll": "View All Rankings",
+      "player": "PLAYER",
+      "guild": "GUILD",
+      "pts": "pts"
+    },
+    "killsLog": {
+      "title": "Recent Kills",
+      "pvp": "PVP Kills",
+      "job": "Job Kills",
+      "noKills": "No recent kills"
+    },
+    "uniqueHistory": {
+      "title": "Unique History",
+      "killed": "killed",
+      "by": "by",
+      "noHistory": "No recent history",
+      "killedBy": "Killed by:"
+    },
+    "soxLog": {
+      "title": "SoX Drops",
+      "noDrops": "No recent drops",
+      "found": "Found"
+    },
+    "discord": {
+      "title": "Join Our Discord",
+      "members": "Members",
+      "online": "Online",
+      "joinNow": "Join Now"
+    },
+    "streams": {
+      "title": "Live Streams",
+      "noStreams": "No active streams",
+      "watching": "watching"
+    }
+  },
+  "login": {
+    "title": "Welcome Back",
+    "subtitle": "Login to continue your adventure",
+    "username": "Username",
+    "password": "Password",
+    "captcha": "Verification Code",
+    "captchaPlaceholder": "Enter code",
+    "usernamePlaceholder": "Enter your username",
+    "passwordPlaceholder": "Enter your password",
+    "signIn": "Sign In",
+    "authenticating": "Authenticating...",
+    "noAccount": "Don't have an account?",
+    "createAccount": "Create Account",
+    "portalTitle": "Veyra Portal",
+    "benefits": {
+      "manageAccount": {
+        "title": "Manage Account",
+        "description": "Update your profile and security settings"
+      },
+      "viewRankings": {
+        "title": "View Rankings",
+        "description": "Check your standing in the Hall of Fame"
+      },
+      "gameLogs": {
+        "title": "Game Logs",
+        "description": "Track your login history and activity"
+      }
+    },
+    "errors": {
+      "loginFailed": "Login failed",
+      "serverError": "Server connection failed",
+      "invalidCredentials": "Invalid username or password",
+      "captchaRequired": "Please enter the verification code"
+    }
+  },
+  "register": {
+    "title": "Create Account",
+    "subtitle": "Join the adventure on the Silk Road",
+    "username": "Username",
+    "email": "Email Address",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "captcha": "Verification Code",
+    "usernamePlaceholder": "Choose your username",
+    "emailPlaceholder": "your.email{'@'}example.com",
+    "passwordPlaceholder": "••••••••",
+    "captchaPlaceholder": "Enter code",
+    "usernameHint": "4-16 characters, alphanumeric only",
+    "passwordStrength": "Password Strength:",
+    "passwordStrengthWeak": "Weak",
+    "passwordStrengthMedium": "Medium",
+    "passwordStrengthGood": "Good",
+    "passwordStrengthStrong": "Strong",
+    "agreeToTerms": "I agree to the",
+    "termsOfService": "Terms of Service",
+    "and": "and",
+    "privacyPolicy": "Privacy Policy",
+    "newsletter": "Subscribe to newsletter for updates and events",
+    "createAccountBtn": "Create Account",
+    "alreadyHaveAccount": "Already have an account?",
+    "loginHere": "Login here",
+    "successTitle": "Registration Successful!",
+    "successMessage": "Your account has been created. You can now join the adventure.",
+    "goToLogin": "Go to Login",
+    "redirectHint": "Redirecting to login in 3 seconds...",
+    "communityTitle": "Join Our Community",
+    "benefits": {
+      "secureAccount": {
+        "title": "Secure Account",
+        "description": "Your data is protected with advanced encryption"
+      },
+      "exclusiveRewards": {
+        "title": "Exclusive Rewards",
+        "description": "Get welcome bonuses and special starter items"
+      },
+      "activeCommunity": {
+        "title": "Active Community",
+        "description": "Join thousands of players in epic adventures"
+      },
+      "support": {
+        "title": "24/7 Support",
+        "description": "Our team is always ready to help you"
+      }
+    },
+    "errors": {
+      "passwordMismatch": "Passwords do not match!",
+      "registrationFailed": "Registration failed",
+      "serverError": "Error during registration",
+      "usernameExists": "Username already exists",
+      "emailExists": "Email already registered",
+      "invalidEmail": "Please enter a valid email address",
+      "weakPassword": "Password is too weak",
+      "captchaInvalid": "Invalid verification code"
+    }
+  },
+  "notFound": {
+    "title": "404",
+    "subtitle": "Page Not Found",
+    "message": "The page you're looking for doesn't exist or has been moved.",
+    "backHome": "Back to Home",
+    "playerTitle": "Player Not Found",
+    "guildTitle": "Guild Not Found",
+    "entityLost": "Entity Lost",
+    "noRecord": "The archives contain no record of",
+    "defaultMessage": "The search returned no results from the ancient scrolls.",
+    "returnToCapital": "Return to Capital",
+    "goBack": "Go Back",
+    "pageTitle": "Lost in the Silk Road",
+    "pageMessage": "The path you seek has been lost to the sands of time or guarded by powerful ancient forces.",
+    "returnToHub": "Return to Hub"
+  },
+  "dashboard": {
+    "welcome": "Welcome Member",
+    "role": "Player",
+    "logout": "Logout",
+    "menu": {
+      "overview": "Overview",
+      "account": "Account Settings",
+      "donation": "Donation",
+      "characters": "Characters",
+      "vote": "Vote for Silk"
+    },
+    "overview": {
+      "title": "Dashboard Overview",
+      "subtitle": "Welcome back to your command center",
+      "silkBalance": "Silk Balance",
+      "characters": "Characters",
+      "playTime": "Play Time",
+      "recentActivity": "Recent Activity",
+      "noActivity": "No recent activity found on your account."
+    },
+    "account": {
+      "title": "Account Settings",
+      "subtitle": "Manage your security and contact preferences",
+      "changePassword": "Change Password",
+      "changeEmail": "Change Email",
+      "currentPassword": "Current Password",
+      "newPassword": "New Password",
+      "confirmPassword": "Confirm Password",
+      "newEmail": "New Email Address",
+      "confirmEmail": "Confirm Email",
+      "verifyPassword": "Verify Password",
+      "updatePasswordBtn": "Update Password",
+      "updateEmailBtn": "Update Email",
+      "placeholders": {
+        "currentPassword": "Enter current password",
+        "newPassword": "Enter new password",
+        "confirmPassword": "Confirm new password",
+        "newEmail": "new{'@'}example.com",
+        "confirmEmail": "Confirm new email",
+        "verifyPassword": "Current password for verification"
+      }
+    },
+    "characters": {
+      "title": "My Characters",
+      "subtitle": "View your character list and status",
+      "loading": "Loading characters...",
+      "empty": "No characters found on this account.",
+      "level": "LV.",
+      "lastSeen": "Last Seen"
+    },
+    "donation": {
+      "title": "Support Server",
+      "subtitle": "Purchase Silk to unlock premium items and exclusive features",
+      "selectMethod": "Select Payment Method",
+      "packagesFor": "Packages for",
+      "paymentwall": {
+        "title": "Secure Payment",
+        "desc": "Proceed to Paymentwall's secure checkout to select your virtual currency package.",
+        "payBtn": "Pay with Paymentwall"
+      },
+      "epin": {
+        "title": "Enter E-Pin Details",
+        "code": "E-Pin Code",
+        "password": "Password (Optional)",
+        "redeemBtn": "Redeem E-Pin"
+      },
+      "bonus": "Bonus",
+      "purchase": "Purchase",
+      "empty": "No donation methods currently available."
+    },
+    "vote": {
+      "title": "Vote for Silk",
+      "subtitle": "Vote for us on top lists and earn free silk",
+      "ready": "Ready to vote",
+      "cooldown": "Cooldown active",
+      "voteNow": "Vote Now",
+      "voted": "Voted"
+    },
+    "common": {
+      "comingSoon": "Coming Soon",
+      "workingHard": "We are working hard to bring you this feature."
+    }
+  },
+  "streams": {
+    "title": "Live Broadcasts",
+    "subtitle": "Watch the legends of Silkroad and beyond",
+    "activeChannels": "Active Channels",
+    "select": "Select a stream to watch",
+    "kickFallback": "Kick stream may not load on localhost.",
+    "watchOnKick": "Watch on Kick"
+  },
+  "gameFeatures": {
+    "title": "Game Features",
+    "description": "Discover all the amazing features that make Veyra Online unique!"
+  },
+  "consignment": {
+    "title": "Consignment",
+    "subtitle": "The Consignment of Veyra Online. Find rare artifacts, weapons, and treasures traded by players.",
+    "searchPlaceholder": "Search for item name or seller...",
+    "searchBtn": "SEARCH",
+    "filters": {
+      "all": "All Items"
+    },
+    "sort": {
+      "newest": "Newest Listed",
+      "oldest": "Oldest Listed",
+      "priceAsc": "Price: Low to High",
+      "priceDesc": "Price: High to Low"
+    },
+    "loading": "Scanning the market...",
+    "empty": {
+      "title": "No items found",
+      "description": "The market is quiet. Try adjusting your search filters."
+    },
+    "item": {
+      "level": "Lv.",
+      "price": "Price:",
+      "endsIn": "Ends in",
+      "expired": "Expired",
+      "seller": "Seller"
+    },
+    "time": {
+      "days": "d",
+      "hours": "h"
+    }
+  },
+  "fortressWar": {
+    "title": "Fortress War",
+    "sidebarTitle": "FORTRESS WAR",
+    "owner": "Owner:",
+    "tax": "Tax",
+    "status": "Status",
+    "occupied": "Occupied",
+    "free": "Free",
+    "unoccupied": "Unoccupied",
+    "loading": "Loading...",
+    "empty": "No fortress data available."
+  },
+  "veyra": {
+    "nav": {
+      "home": "Home",
+      "ranking": "Ranking",
+      "drops": "Drops",
+      "download": "Download",
+      "news": "News",
+      "tools": "Tools",
+      "info": "Info",
+      "uniques": "Unique Tracker",
+      "alchemy": "Alchemy Lab",
+      "compare": "Compare Warriors",
+      "buildPlanner": "Build Planner",
+      "dropTracker": "Drop Tracker",
+      "features": "Game Features",
+      "teaser": "Launch Teaser",
+      "search": "Search",
+      "login": "Login",
+      "playFree": "Play Free",
+      "register": "Register",
+      "dashboard": "User Dashboard",
+      "resellerPanel": "Reseller Panel",
+      "adminPanel": "Admin Panel",
+      "signOut": "Sign Out"
+    },
+    "footer": {
+      "desc": "A forged Cap 130 Chinese & European Silkroad MMO realm. Experience balanced job warfare, Fortress Sovereignty, and next-generation UE 5.8 visuals.",
+      "realm": "Realm",
+      "toolsPortal": "Tools & Portal",
+      "legalSupport": "Legal & Support",
+      "hallOfFame": "Hall of Fame",
+      "newsUpdates": "News & Updates",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "refund": "Refund Policy",
+      "discord": "Discord Community",
+      "tagline": "Forged in Obsidian & Imperial Gold • Silkroad MMO Portal"
+    },
+    "home": {
+      "betaBanner": "OPEN BETA PHASE LIVE • CAP 130 CH / EU REALM",
+      "tagline": "Forge your legend across Alexandria, Baghdad & the Obsidian Frontier. Balanced Chinese & European warfare, Fortress Sovereignty, and next-gen UE 5.8 visuals.",
+      "playDownload": "Play & Download",
+      "createAccount": "Create Account",
+      "openDashboard": "Open Dashboard",
+      "hallOfFame": "Hall of Fame",
+      "onlinePlayers": "Online Warriors",
+      "totalAccounts": "Registered Accounts",
+      "totalGuilds": "Active Guilds",
+      "fortressTitle": "Fortress Sovereignty",
+      "unoccupied": "Unoccupied",
+      "quickLogin": "Quick Login",
+      "warriorAccount": "Warrior Account",
+      "enterPortal": "Enter Portal",
+      "forgotPassword": "Forgot Password?",
+      "liveStreams": "Live Streams",
+      "noStreams": "No streams live right now.",
+      "latestNews": "Latest News & Patch Notes",
+      "viewAll": "View All →",
+      "liveUniqueKills": "Live Unique Kills",
+      "liveFeed": "LIVE FEED",
+      "noUniqueKills": "No unique kills recorded yet. Be the first legend!",
+      "latestSoxDrops": "Latest SOX Drops",
+      "hoverStats": "HOVER FOR STATS",
+      "noSoxDrops": "No SOX drops logged yet.",
+      "liveCombatFeed": "Live Combat Feed",
+      "serverStatus": "Server Status",
+      "population": "Population",
+      "nextActivities": "Next Activities",
+      "realmRates": "Realm Rates",
+      "levelCap": "Level Cap",
+      "mastery": "Mastery",
+      "races": "Races",
+      "expSp": "EXP / SP",
+      "dropRate": "Drop Rate",
+      "goldRate": "Gold Rate",
+      "alchemy": "Alchemy",
+      "degree": "Degree",
+      "imperialSilk": "Imperial Silk",
+      "silkDesc": "Instant automated delivery via Stripe, PayPal, CoinPayments & 5 more providers.",
+      "buySilk": "Buy Silk Now"
+    },
+    "ranking": {
+      "eyebrow": "Hall of Fame",
+      "title": "Veyra Rankings",
+      "subtitle": "Track the mightiest warriors, sovereign guilds, elite hunters, thieves, and legendary unique slayers across the realm.",
+      "searchPlaceholder": "Search character or guild...",
+      "entries": "entries",
+      "refresh": "Refresh"
+    },
+    "uniques": {
+      "eyebrow": "Live Trophy Hall",
+      "title": "Unique Tracker",
+      "subtitle": "Real-time status of Veyra's deadliest world bosses, last slayer records, and the Imperial Top Unique Hunters podium.",
+      "trackedBosses": "Tracked Bosses",
+      "totalSlays": "Total Slays",
+      "refresh": "Refresh Board",
+      "topHunters": "Top Unique Hunters",
+      "rosterTitle": "World Boss Roster",
+      "lastSlayer": "Last Slayer",
+      "lastSlain": "Last Slain",
+      "unclaimed": "Unclaimed",
+      "awaiting": "Awaiting",
+      "leaderboard": "Hunter Leaderboard",
+      "recentKills": "Recent Unique Kills",
+      "noHunters": "No hunters ranked yet.",
+      "noRecentKills": "No recent unique kills logged."
+    },
+    "drops": {
+      "eyebrow": "Loot Intelligence",
+      "title": "Drop Tracker",
+      "subtitle": "Search which monsters drop a specific item, or inspect any monster's complete loot table with rates and quantities.",
+      "mobToItems": "Monster → Items",
+      "itemToMob": "Item → Monster",
+      "mobPlaceholder": "Search monster name (e.g. Wing, Merikh, Roc, Sphinx)...",
+      "itemPlaceholder": "Search item name (e.g. Silk, Intensifying Elixir, Proof)...",
+      "search": "Search",
+      "searching": "Searching...",
+      "backToMobs": "Back to Monsters",
+      "dropsFor": "Drops for",
+      "viewDrops": "View Drops →",
+      "emptyTitle": "No Drops Found",
+      "emptyDesc": "Try a broader keyword or switch lookup mode.",
+      "promptTitle": "Enter a Search Query",
+      "promptDesc": "Discover exact monster drops, spawn levels, and drop rates across Veyra."
+    },
+    "alchemy": {
+      "eyebrow": "Imperial Forge",
+      "title": "Alchemy Lab & Simulator",
+      "subtitle": "Inspect live Veyra +1 to +15 alchemy probabilities, protection stone rules, and test your luck in the interactive forge simulator.",
+      "simTitle": "Interactive Forge Simulator",
+      "reset": "Reset",
+      "category": "Item Category",
+      "degree": "Degree"
+    },
+    "download": {
+      "eyebrow": "Game Client",
+      "title": "Download Veyra Online",
+      "subtitle": "Choose your preferred mirror to download the Cap 130 Veyra Online client and enter the Obsidian Frontier.",
+      "downloadNow": "Download Now",
+      "minReq": "Minimum Requirements",
+      "recReq": "Recommended (UE 5.8 Client)"
+    },
+    "features": {
+      "eyebrow": "Cap 130 CH / EU Showcase",
+      "title": "Veyra Features",
+      "subtitle": "A reimagined Silkroad Online experience engineered for longevity, intense job conflict, and next-generation visual fidelity."
+    },
+    "news": {
+      "eyebrow": "Chronicles",
+      "title": "News & Updates",
+      "subtitle": "Patch notes, events, Fortress War schedules, and announcements from the Veyra Online team."
+    },
+    "auth": {
+      "signInTitle": "Sign In",
+      "signInSub": "Enter the Veyra Online portal",
+      "createTitle": "Create Account",
+      "createSub": "Join Veyra Online — Cap 130 CH / EU",
+      "username": "Username",
+      "email": "Email Address",
+      "password": "Password",
+      "confirmPassword": "Confirm Password",
+      "captcha": "Security CAPTCHA",
+      "enterPortal": "Enter Realm Portal",
+      "forgotPassword": "Forgot Password?"
+    },
+    "palette": {
+      "placeholder": "Search players, guilds, or jump to a page...",
+      "searching": "Searching Veyra archives...",
+      "navigate": "navigate",
+      "open": "open",
+      "toggle": "toggle"
+    }
+  }
+}

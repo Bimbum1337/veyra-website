@@ -1,0 +1,31 @@
+# Secrets & environment config (NEVER commit)
+**/appsettings.json
+**/appsettings.*.json
+!**/appsettings.example.json
+.env
+.env.*
+*.pfx
+*.pem
+*.key
+
+# Frontend build & dependencies
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Large extracted game asset packs (deployed separately via asset packs)
+frontend/public/assets/models/
+frontend/public/assets/images/sro/
+frontend/public/assets/images/webmall/
+
+# Backend .NET build & publish outputs
+backend/**/bin/
+backend/**/obj/
+backend/publish/
+.vs/
+*.user
+*.suo
+
+# Deploy archives & staging
+deploy/*.zip
+deploy/_stage_*/

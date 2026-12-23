@@ -1,0 +1,785 @@
+{
+  "common": {
+    "welcome": "欢迎",
+    "login": "登录",
+    "register": "注册",
+    "logout": "退出",
+    "submit": "提交",
+    "cancel": "取消",
+    "save": "保存",
+    "delete": "删除",
+    "edit": "编辑",
+    "close": "关闭",
+    "search": "搜索",
+    "loading": "加载中...",
+    "error": "错误",
+    "success": "成功",
+    "confirm": "确认",
+    "back": "返回",
+    "next": "下一步",
+    "previous": "上一步",
+    "home": "首页",
+    "dashboard": "控制台",
+    "profile": "个人资料",
+    "settings": "设置",
+    "language": "语言",
+    "viewAll": "查看全部",
+    "readMore": "阅读更多",
+    "learnMore": "了解更多"
+  },
+  "navigation": {
+    "home": "首页",
+    "register": "注册",
+    "ranking": "排行榜",
+    "download": "下载",
+    "news": "新闻",
+    "donate": "捐赠",
+    "wiki": "百科",
+    "forum": "论坛",
+    "features": "游戏特色",
+    "gallery": "画廊",
+    "discord": "DISCORD",
+    "terms": "用户协议",
+    "privacy": "隐私政策",
+    "refund": "退款政策",
+    "login_btn": "登录",
+    "welcome_prefix": "欢迎，",
+    "user_dashboard": "用户仪表板",
+    "admin_panel": "管理面板",
+    "logout_btn": "登出",
+    "tournament": "锦标赛",
+    "consignment": "寄售"
+  },
+  "footer": {
+    "description": "体验重塑的传奇丝路之旅，融合现代技术与热情社区。加入精英行列。",
+    "copyright": "© 2026 Veyra. 版权所有。",
+    "privacyPolicy": "隐私政策",
+    "termsOfService": "服务条款",
+    "refundPolicy": "退款政策",
+    "contact": "联系我们",
+    "aboutUs": "关于我们",
+    "support": "支持",
+    "community": "社区",
+    "gameInfo": "游戏信息",
+    "legal": "法律信息",
+    "codedBy": "开发由",
+    "rights": "Veyra Online. 版权所有。"
+  },
+  "home": {
+    "badge": "Veyra Online • 官方服务器",
+    "downloadNow": "立即下载",
+    "fullAccess": "完全访问",
+    "onlinePlayers": "在线玩家",
+    "totalAccounts": "总账户数",
+    "activeGuilds": "活跃公会",
+    "latestGlobals": "最新公告",
+    "latestNews": "最新新闻",
+    "newsSubtitle": "随时掌握 Veyra Online 的最新动态",
+    "readFullArticle": "阅读全文",
+    "viewAllNews": "查看所有新闻"
+  },
+  "ranking": {
+    "title": "名人堂",
+    "subtitle": "丝绸之路的顶尖战士",
+    "player": "玩家",
+    "guild": "公会",
+    "union": "联盟",
+    "job": "职业",
+    "rank": "排名",
+    "name": "名称",
+    "level": "等级",
+    "kills": "击杀",
+    "deaths": "死亡",
+    "points": "积分",
+    "members": "成员",
+    "master": "会长",
+    "noResults": "未找到结果",
+    "searchPlaceholder": "搜索角色或公会...",
+    "filter": "筛选",
+    "refresh": "刷新",
+    "sortBy": "排序依据",
+    "champion": "冠军",
+    "actions": "操作",
+    "view": "查看",
+    "pointsLabels": {
+      "item": "装备分",
+      "level": "等级分",
+      "guild": "公会分",
+      "elo": "ELO评分",
+      "honor": "荣誉点",
+      "job": "职业分",
+      "default": "积分"
+    }
+  },
+  "player": {
+    "details": "玩家详情",
+    "statistics": "统计数据",
+    "equipment": "装备",
+    "inventory": "背包",
+    "skills": "技能",
+    "activeSkills": "主动技能",
+    "passiveSkills": "被动技能",
+    "notFound": "玩家未找到",
+    "notFoundMessage": "我们在记录中找不到该玩家。",
+    "backToRanking": "返回排行榜",
+    "level": "等级",
+    "job": "职业",
+    "guild": "公会",
+    "kills": "击杀",
+    "deaths": "死亡",
+    "kdr": "K/D比",
+    "gold": "金币",
+    "silk": "丝绸",
+    "str": "力量",
+    "int": "智力",
+    "loading": "正在从档案中召唤...",
+    "vitality": "体力",
+    "attributes": "属性",
+    "masteries": "专精",
+    "logs": {
+      "pvp": "最近 PVP 击杀",
+      "job": "最近职业击杀",
+      "unique": "最近 BOSS 击杀",
+      "globals": "最近公告",
+      "none": "无记录。",
+      "killedBy": "被击杀于"
+    },
+    "notFoundTitle": "玩家未找到",
+    "notFoundDesc": "档案中没有这位战士的记录。他们可能迷失在虚空中，或者尚未出生。",
+    "returnToRanking": "返回排行榜",
+    "inventoryTabs": {
+      "equipment": "装备",
+      "avatar": "时装",
+      "job": "职业装"
+    }
+  },
+  "guild": {
+    "details": "公会详情",
+    "members": "成员",
+    "master": "会长",
+    "level": "公会等级",
+    "points": "公会点数",
+    "notFound": "公会未找到",
+    "notFoundMessage": "找不到该公会。",
+    "backToRanking": "返回排行榜",
+    "memberList": "成员列表",
+    "rank": "排名",
+    "name": "名称",
+    "contribution": "贡献度",
+    "loading": "查询档案中...",
+    "established": "成立时间",
+    "defaultMotto": "勇气与荣誉至上。",
+    "stats": {
+      "level": "等级",
+      "members": "成员",
+      "points": "点数"
+    },
+    "sidebar": {
+      "leadership": "公会高层",
+      "roleMaster": "会长",
+      "territory": "领地状态",
+      "sovereign": "当前城主",
+      "independent": "独立公会",
+      "noTerritory": "目前未占领领地",
+      "unionTitle": "联盟信息",
+      "union": "联盟",
+      "viewAllies": "查看盟友",
+      "enterAlliance": "进入联盟大厅"
+    },
+    "roster": {
+      "title": "公会名册",
+      "searchPlaceholder": "搜索成员...",
+      "character": "角色",
+      "level": "等级",
+      "role": "职位",
+      "status": "状态",
+      "joined": "加入时间",
+      "empty": "没有找到匹配的成员。"
+    },
+    "error": {
+      "notFound": "公会未找到",
+      "fetchFailed": "读取档案时发生错误。"
+    }
+  },
+  "download": {
+    "title": "下载游戏客户端",
+    "subtitle": "开始你的丝绸之路冒险",
+    "chooseMethod": "选择下载方式",
+    "fullClient": "完整客户端",
+    "fullClientDesc": "完整的游戏安装包",
+    "patcher": "仅补丁",
+    "patcherDesc": "更新现有安装",
+    "downloadNow": "立即下载",
+    "systemRequirements": "系统要求",
+    "minimum": "最低配置",
+    "recommended": "推荐配置",
+    "os": "操作系统",
+    "processor": "处理器",
+    "memory": "内存",
+    "graphics": "显卡",
+    "storage": "存储空间",
+    "installGuide": "安装指南",
+    "step1": "下载客户端",
+    "step2": "解压文件",
+    "step3": "运行安装程序",
+    "step4": "启动游戏",
+    "stats": {
+      "total": "总下载量",
+      "speed": "平均下载速度",
+      "rating": "玩家评分"
+    },
+    "installation": {
+      "title": "安装指南",
+      "step1": {
+        "title": "下载客户端",
+        "desc": "选择您喜欢的下载方式并将文件保存到电脑"
+      },
+      "step2": {
+        "title": "解压文件",
+        "desc": "将下载的压缩包解压到所需文件夹"
+      },
+      "step3": {
+        "title": "运行安装",
+        "desc": "双击安装程序并按照向导操作"
+      },
+      "step4": {
+        "title": "应用补丁",
+        "desc": "下载并安装最新补丁以确保游戏最新"
+      },
+      "step5": {
+        "title": "创建账户",
+        "desc": "如果您还没有账户，请先注册"
+      },
+      "step6": {
+        "title": "开始游戏",
+        "desc": "启动游戏，登录您的账户，开始冒险！"
+      }
+    },
+    "faq": {
+      "title": "常见问题 (FAQ)",
+      "q1": "Veyra Online 是免费的吗？",
+      "a1": "是的！Veyra Online 完全免费。您可以免费体验所有游戏内容。",
+      "q2": "服务器在哪？",
+      "a2": "我们的服务器位于欧洲 (EU) 和瑞士 (CH)，延迟低，性能高。",
+      "q3": "我可以玩 Mac 或 Linux 吗？",
+      "a3": "目前仅支持 Windows。由于可以使用虚拟机。",
+      "q4": "下载需要多长时间？",
+      "a4": "取决于您的网速，通常需要 10-15 分钟。",
+      "q5": "需要单独下载补丁吗？",
+      "a5": "如果下载完整客户端，已包含所有补丁。",
+      "q6": "有手机版吗？",
+      "a6": "目前仅有 PC 版本。"
+    }
+  },
+  "news": {
+    "title": "最新新闻",
+    "subtitle": "关注游戏通告和活动",
+    "readMore": "阅读全文",
+    "readMoreBtn": "阅读更多",
+    "postedBy": "发布者",
+    "on": "于",
+    "category": "分类",
+    "tags": "标签",
+    "relatedNews": "相关新闻",
+    "backToNews": "返回新闻",
+    "noNews": "无新闻",
+    "noNewsDesc": "没有找到符合条件的新闻。",
+    "featured": "精选",
+    "readUpdates": "阅读更新",
+    "searchPlaceholder": "搜索新闻...",
+    "recently": "最近",
+    "all": "全部"
+  },
+  "teaser": {
+    "title": "Veyra Online",
+    "subtitle": "传奇归来",
+    "grandOpening": "盛大开幕",
+    "days": "天",
+    "hours": "时",
+    "mins": "分",
+    "secs": "秒",
+    "notifyMe": "通知我",
+    "emailPlaceholder": "输入您的邮箱"
+  },
+  "widgets": {
+    "serverStatus": {
+      "title": "服务器状态",
+      "online": "在线",
+      "offline": "离线",
+      "players": "在线玩家",
+      "uptime": "运行时间"
+    },
+    "eventSchedule": {
+      "title": "活动时间表",
+      "noEvents": "暂无活动",
+      "startsIn": "开始于",
+      "ongoing": "进行中",
+      "ended": "已结束"
+    },
+    "jobStats": {
+      "title": "职业统计",
+      "total": "总计",
+      "hunter": "猎人",
+      "thief": "盗贼",
+      "trader": "商人"
+    },
+    "ranking": {
+      "title": "顶尖玩家",
+      "viewAll": "查看所有排名",
+      "player": "玩家",
+      "guild": "公会",
+      "pts": "分"
+    },
+    "killsLog": {
+      "title": "最近击杀",
+      "pvp": "PVP 击杀",
+      "job": "职业击杀",
+      "noKills": "无最近击杀"
+    },
+    "uniqueHistory": {
+      "title": "BOSS 记录",
+      "killed": "击杀",
+      "by": "由",
+      "noHistory": "无最近记录",
+      "killedBy": "击杀者："
+    },
+    "soxLog": {
+      "title": "神器掉落",
+      "noDrops": "无掉落",
+      "found": "发现"
+    },
+    "discord": {
+      "title": "加入 Discord",
+      "members": "成员",
+      "online": "在线",
+      "joinNow": "立即加入"
+    },
+    "streams": {
+      "title": "直播",
+      "noStreams": "无活跃直播",
+      "watching": "人正在观看"
+    }
+  },
+  "login": {
+    "title": "欢迎回来",
+    "subtitle": "登录以继续您的冒险",
+    "username": "用户名",
+    "password": "密码",
+    "captcha": "验证码",
+    "captchaPlaceholder": "输入验证码",
+    "usernamePlaceholder": "输入您的用户名",
+    "passwordPlaceholder": "输入您的密码",
+    "signIn": "登录",
+    "authenticating": "验证中...",
+    "noAccount": "还没有账号？",
+    "createAccount": "创建账号",
+    "portalTitle": "Veyra 门户",
+    "benefits": {
+      "manageAccount": {
+        "title": "管理账户",
+        "description": "更新您的资料和安全设置"
+      },
+      "viewRankings": {
+        "title": "查看排名",
+        "description": "查看您在名人堂的排名"
+      },
+      "gameLogs": {
+        "title": "游戏日志",
+        "description": "追踪您的登录历史和活动"
+      }
+    },
+    "errors": {
+      "loginFailed": "登录失败",
+      "serverError": "服务器连接失败",
+      "invalidCredentials": "用户名或密码无效",
+      "captchaRequired": "请输入验证码"
+    }
+  },
+  "register": {
+    "title": "创建账号",
+    "subtitle": "加入丝绸之路的冒险",
+    "username": "用户名",
+    "email": "电子邮箱",
+    "password": "密码",
+    "confirmPassword": "确认密码",
+    "captcha": "验证码",
+    "usernamePlaceholder": "选择用户名",
+    "emailPlaceholder": "your.email{'@'}example.com",
+    "passwordPlaceholder": "••••••••",
+    "captchaPlaceholder": "输入验证码",
+    "usernameHint": "4-16 个字符，仅字母数字",
+    "passwordStrength": "密码强度：",
+    "passwordStrengthWeak": "弱",
+    "passwordStrengthMedium": "中",
+    "passwordStrengthGood": "良",
+    "passwordStrengthStrong": "强",
+    "agreeToTerms": "我同意",
+    "termsOfService": "服务条款",
+    "and": "和",
+    "privacyPolicy": "隐私政策",
+    "newsletter": "订阅新闻邮件",
+    "createAccountBtn": "创建账号",
+    "alreadyHaveAccount": "已有账号？",
+    "loginHere": "在此登录",
+    "successTitle": "注册成功！",
+    "successMessage": "您的账号已创建。现在可以开始冒险了。",
+    "goToLogin": "去登录",
+    "redirectHint": "3秒后跳转到登录页...",
+    "communityTitle": "加入社区",
+    "benefits": {
+      "secureAccount": {
+        "title": "安全账户",
+        "description": "您的数据受到高级加密保护"
+      },
+      "exclusiveRewards": {
+        "title": "独家奖励",
+        "description": "获得欢迎礼包和新手物品"
+      },
+      "activeCommunity": {
+        "title": "活跃社区",
+        "description": "与成千上万的玩家一起冒险"
+      },
+      "support": {
+        "title": "24/7 支持",
+        "description": "我们的团队随时为您服务"
+      }
+    },
+    "errors": {
+      "passwordMismatch": "密码不匹配！",
+      "registrationFailed": "注册失败",
+      "serverError": "注册时发生错误",
+      "usernameExists": "用户名已存在",
+      "emailExists": "邮箱已被注册",
+      "invalidEmail": "请输入有效的邮箱地址",
+      "weakPassword": "密码太弱",
+      "captchaInvalid": "验证码无效"
+    }
+  },
+  "notFound": {
+    "title": "404",
+    "subtitle": "页面未找到",
+    "message": "您寻找的页面不存在或已被移动。",
+    "backHome": "返回首页",
+    "playerTitle": "玩家未找到",
+    "guildTitle": "公会未找到",
+    "entityLost": "目标丢失",
+    "noRecord": "档案中没有记录",
+    "defaultMessage": "古老卷轴中未找到相关结果。",
+    "returnToCapital": "返回都城",
+    "goBack": "后退",
+    "pageTitle": "迷失在丝绸之路",
+    "pageMessage": "您寻找的路径已消失在时间之沙中。",
+    "returnToHub": "返回中心"
+  },
+  "dashboard": {
+    "welcome": "欢迎",
+    "role": "玩家",
+    "logout": "退出",
+    "menu": {
+      "overview": "概览",
+      "account": "账号设置",
+      "donation": "捐赠",
+      "characters": "角色",
+      "vote": "投票换积分"
+    },
+    "overview": {
+      "title": "概览",
+      "subtitle": "欢迎回到您的指挥中心",
+      "silkBalance": "Silk 余额",
+      "characters": "角色",
+      "playTime": "游戏时间",
+      "recentActivity": "最近活动",
+      "noActivity": "无最近活动。"
+    },
+    "account": {
+      "title": "账号设置",
+      "subtitle": "管理安全和联系方式",
+      "changePassword": "修改密码",
+      "changeEmail": "修改邮箱",
+      "currentPassword": "当前密码",
+      "newPassword": "新密码",
+      "confirmPassword": "确认新密码",
+      "newEmail": "新邮箱",
+      "confirmEmail": "确认邮箱",
+      "verifyPassword": "验证密码",
+      "updatePasswordBtn": "更新密码",
+      "updateEmailBtn": "更新邮箱",
+      "placeholders": {
+        "currentPassword": "输入当前密码",
+        "newPassword": "输入新密码",
+        "confirmPassword": "确认新密码",
+        "newEmail": "new{'@'}example.com",
+        "confirmEmail": "确认新邮箱",
+        "verifyPassword": "输入当前密码以验证"
+      }
+    },
+    "characters": {
+      "title": "我的角色",
+      "subtitle": "查看角色列表和状态",
+      "loading": "加载角色...",
+      "empty": "账号下无角色。",
+      "level": "级",
+      "lastSeen": "上次登录"
+    },
+    "donation": {
+      "title": "支持服务器",
+      "subtitle": "购买 Silk 解锁高级物品",
+      "selectMethod": "选择支付方式",
+      "packagesFor": "套餐：",
+      "paymentwall": {
+        "title": "安全支付",
+        "desc": "前往 Paymentwall 进行安全支付。",
+        "payBtn": "使用 Paymentwall 支付"
+      },
+      "epin": {
+        "title": "输入 E-Pin",
+        "code": "E-Pin 代码",
+        "password": "密码 (可选)",
+        "redeemBtn": "兑换 E-Pin"
+      },
+      "bonus": "奖励",
+      "purchase": "购买",
+      "empty": "暂无支付方式。"
+    },
+    "vote": {
+      "title": "投票换 Silk",
+      "subtitle": "在榜单上为我们投票并获得 Silk",
+      "ready": "可以投票",
+      "cooldown": "冷却中",
+      "voteNow": "立即投票",
+      "voted": "已投票"
+    },
+    "common": {
+      "comingSoon": "即将推出",
+      "workingHard": "我们正在努力开发此功能。"
+    }
+  },
+  "streams": {
+    "title": "直播",
+    "subtitle": "观看丝绸之路的传奇",
+    "activeChannels": "活跃频道",
+    "select": "选择一个直播",
+    "kickFallback": "Kick 直播可能无法在本地加载。",
+    "watchOnKick": "在 Kick 上观看"
+  },
+  "gameFeatures": {
+    "title": "游戏特色",
+    "description": "探索让 Veyra 成为终极丝绸之路体验的独特系统和机制。"
+  },
+  "consignment": {
+    "title": "大巴扎",
+    "subtitle": "全球寄售交易",
+    "searchPlaceholder": "搜索物品...",
+    "searchBtn": "搜索",
+    "filters": {
+      "all": "所有类别"
+    },
+    "sort": {
+      "newest": "最新",
+      "oldest": "最旧",
+      "priceAsc": "价格：从低到高",
+      "priceDesc": "价格：从高到低"
+    },
+    "loading": "正在从巴扎加载物品...",
+    "empty": {
+      "title": "未找到物品",
+      "description": "巴扎目前为空或没有符合您搜索条件的物品。"
+    },
+    "item": {
+      "level": "等级",
+      "price": "价格",
+      "endsIn": "结束于：",
+      "expired": "已过期",
+      "seller": "卖家："
+    },
+    "time": {
+      "days": "天",
+      "hours": "时"
+    }
+  },
+  "fortressWar": {
+    "title": "要塞战",
+    "sidebarTitle": "要塞战",
+    "owner": "占据者:",
+    "tax": "税率",
+    "status": "状态",
+    "occupied": "已占领",
+    "free": "自由",
+    "unoccupied": "未占领",
+    "loading": "加载中...",
+    "empty": "暂无要塞数据。"
+  },
+  "veyra": {
+    "nav": {
+      "home": "首页",
+      "ranking": "排行榜",
+      "drops": "掉落查询",
+      "download": "下载游戏",
+      "news": "新闻公告",
+      "tools": "实用工具",
+      "info": "游戏资料",
+      "uniques": "Boss 追踪",
+      "alchemy": "炼金模拟",
+      "compare": "角色对比",
+      "buildPlanner": "加点模拟器",
+      "dropTracker": "掉落查询",
+      "features": "服务器特色",
+      "teaser": "上线预告",
+      "search": "搜索",
+      "login": "登录",
+      "playFree": "免费游玩",
+      "register": "注册账号",
+      "dashboard": "用户中心",
+      "resellerPanel": "代理后台",
+      "adminPanel": "管理后台",
+      "signOut": "退出登录"
+    },
+    "footer": {
+      "desc": "130级中欧平衡丝路传说 MMO 私服。经典职业对抗、公会要塞战，以及次世代 UE 5.8 震撼画质。",
+      "realm": "服务器",
+      "toolsPortal": "工具与入口",
+      "legalSupport": "条款与支持",
+      "hallOfFame": "名人堂",
+      "newsUpdates": "新闻与更新",
+      "privacy": "隐私政策",
+      "terms": "服务条款",
+      "refund": "退款政策",
+      "discord": "Discord 社区",
+      "tagline": "黑曜石与帝王金风格 • 丝路传说门户"
+    },
+    "home": {
+      "betaBanner": "公测进行中 • 130级 中欧服",
+      "tagline": "在亚历山大、巴格达与黑曜石边境铸就传奇。平衡的中欧对决、公会要塞战与 UE 5.8 次世代画质。",
+      "playDownload": "立即下载游玩",
+      "createAccount": "注册账号",
+      "openDashboard": "打开用户中心",
+      "hallOfFame": "名人堂",
+      "onlinePlayers": "当前在线",
+      "totalAccounts": "注册账号",
+      "totalGuilds": "活跃公会",
+      "fortressTitle": "要塞归属",
+      "unoccupied": "暂无占领",
+      "quickLogin": "快速登录",
+      "warriorAccount": "勇士账号",
+      "enterPortal": "进入门户",
+      "forgotPassword": "忘记密码？",
+      "liveStreams": "实况直播",
+      "noStreams": "暂无正在进行的直播。",
+      "latestNews": "最新公告与更新",
+      "viewAll": "查看全部 →",
+      "liveUniqueKills": "实时 Boss 击杀",
+      "liveFeed": "实时动态",
+      "noUniqueKills": "暂无 Boss 击杀记录，快来争当首杀传奇！",
+      "latestSoxDrops": "最新 SOX 极品掉落",
+      "hoverStats": "悬停查看属性",
+      "noSoxDrops": "暂无 SOX 掉落记录。",
+      "liveCombatFeed": "实时战斗动态",
+      "serverStatus": "服务器状态",
+      "population": "在线负载",
+      "nextActivities": "即将开始的活动",
+      "realmRates": "服务器倍率",
+      "levelCap": "等级上限",
+      "mastery": "技能 Mastery",
+      "races": "种族",
+      "expSp": "经验 / SP",
+      "dropRate": "爆率",
+      "goldRate": "金币倍率",
+      "alchemy": "炼金倍率",
+      "degree": "最高套阶",
+      "imperialSilk": "帝国丝币 (Silk)",
+      "silkDesc": "支持 Stripe、PayPal、CoinPayments 等 8 种支付方式自动秒到账。",
+      "buySilk": "立即充值 Silk"
+    },
+    "ranking": {
+      "eyebrow": "名人堂",
+      "title": "Veyra 排行榜",
+      "subtitle": "追踪全服最强战力、顶级公会、精英镖师/盗贼以及传奇 Boss 猎人。",
+      "searchPlaceholder": "搜索角色名或公会名...",
+      "entries": "条记录",
+      "refresh": "刷新"
+    },
+    "uniques": {
+      "eyebrow": "实时荣誉殿堂",
+      "title": "世界 Boss 追踪",
+      "subtitle": "实时查看 11 大世界 Boss 状态、最后击杀者记录及顶级猎人榜。",
+      "trackedBosses": "追踪中 Boss",
+      "totalSlays": "总击杀数",
+      "refresh": "刷新榜单",
+      "topHunters": "顶级 Boss 猎人",
+      "rosterTitle": "世界 Boss 名单",
+      "lastSlayer": "最后击杀者",
+      "lastSlain": "击杀时间",
+      "unclaimed": "无人击杀",
+      "awaiting": "等待首杀",
+      "leaderboard": "猎人排行榜",
+      "recentKills": "近期击杀记录",
+      "noHunters": "暂无上榜猎人。",
+      "noRecentKills": "暂无近期击杀记录。"
+    },
+    "drops": {
+      "eyebrow": "掉落情报库",
+      "title": "掉落查询器",
+      "subtitle": "查询指定物品的掉落怪物，或查看任意怪物的完整掉落表、爆率与数量。",
+      "mobToItems": "怪物 → 掉落物品",
+      "itemToMob": "物品 → 掉落怪物",
+      "mobPlaceholder": "输入怪物名（如 Wing、Merikh、Roc、Sphinx）...",
+      "itemPlaceholder": "输入物品名（如 Silk、Elixir、Proof）...",
+      "search": "查询",
+      "searching": "查询中...",
+      "backToMobs": "返回怪物列表",
+      "dropsFor": "掉落表：",
+      "viewDrops": "查看掉落 →",
+      "emptyTitle": "未找到掉落数据",
+      "emptyDesc": "请尝试更宽泛的关键词或切换查询模式。",
+      "promptTitle": "请输入关键词查询",
+      "promptDesc": "探索 Veyra 真实的怪物掉落、等级与爆率。"
+    },
+    "alchemy": {
+      "eyebrow": "帝国熔炉",
+      "title": "炼金实验室与模拟器",
+      "subtitle": "查看 +1 至 +15 真实强化概率与保护石规则，并在线模拟炼金手气。",
+      "simTitle": "互动强化模拟器",
+      "reset": "重置",
+      "category": "装备类型",
+      "degree": "装备阶数"
+    },
+    "download": {
+      "eyebrow": "游戏客户端",
+      "title": "下载 Veyra Online",
+      "subtitle": "选择高速节点下载 130 级客户端，踏入黑曜石边境。",
+      "downloadNow": "立即下载",
+      "minReq": "最低配置要求",
+      "recReq": "推荐配置 (UE 5.8 客户端)"
+    },
+    "features": {
+      "eyebrow": "130级 中欧服特色",
+      "title": "Veyra 核心特色",
+      "subtitle": "为长久耐玩打造的丝路传说，融合激烈职业对抗与次世代画质。"
+    },
+    "news": {
+      "eyebrow": "编年史",
+      "title": "新闻与更新",
+      "subtitle": "更新日志、活动预告、要塞战时间与官方公告。"
+    },
+    "auth": {
+      "signInTitle": "登录账号",
+      "signInSub": "进入 Veyra Online 门户",
+      "createTitle": "创建账号",
+      "createSub": "加入 Veyra Online — 130级 中欧服",
+      "username": "用户名",
+      "email": "电子邮箱",
+      "password": "密码",
+      "confirmPassword": "确认密码",
+      "captcha": "安全验证码",
+      "enterPortal": "进入游戏门户",
+      "forgotPassword": "忘记密码？"
+    },
+    "palette": {
+      "placeholder": "搜索玩家、公会或快速跳转页面...",
+      "searching": "正在检索 Veyra 档案...",
+      "navigate": "切换",
+      "open": "打开",
+      "toggle": "呼出/关闭"
+    }
+  }
+}

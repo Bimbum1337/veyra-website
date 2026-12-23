@@ -1,0 +1,612 @@
+﻿{
+    "common": {
+        "welcome": "Witaj",
+        "login": "Zaloguj",
+        "register": "Zarejestruj",
+        "logout": "Wyloguj",
+        "submit": "Wyślij",
+        "cancel": "Anuluj",
+        "save": "Zapisz",
+        "delete": "Usuń",
+        "edit": "Edytuj",
+        "close": "Zamknij",
+        "search": "Szukaj",
+        "loading": "Ładowanie...",
+        "error": "Błąd",
+        "success": "Sukces",
+        "confirm": "Potwierdź",
+        "back": "Wstecz",
+        "next": "Dalej",
+        "previous": "Poprzedni",
+        "home": "Strona główna",
+        "dashboard": "Panel",
+        "profile": "Profil",
+        "settings": "Ustawienia",
+        "language": "Język",
+        "viewAll": "Zobacz Wszystkie",
+        "readMore": "Czytaj Więcej",
+        "learnMore": "Dowiedz się więcej"
+    },
+    "navigation": {
+        "home": "STRONA GŁÓWNA",
+        "register": "REJESTRACJA",
+        "ranking": "RANKING",
+        "download": "POBIERZ",
+        "news": "WIADOMOŚCI",
+        "donate": "DOTACJE",
+        "wiki": "WIKI",
+        "forum": "FORUM",
+        "features": "CECHY GRY",
+        "gallery": "GALERIA",
+        "discord": "DISCORD",
+        "terms": "REGULAMIN",
+        "privacy": "PRYWATNOŚĆ",
+        "refund": "ZWROTY",
+        "login_btn": "Zaloguj się",
+        "welcome_prefix": "Witaj,",
+        "user_dashboard": "Panel Użytkownika",
+        "admin_panel": "Panel Administratora",
+        "logout_btn": "Wyloguj się",
+        "tournament": "TURNIEJ",
+        "consignment": "HANDEL KOMISOWY"
+    },
+    "footer": {
+        "description": "Przeżyj legendarną podróż Jedwabnym Szlakiem na nowo z nowoczesną technologią i pasjonującą społecznością. Dołącz do elity.",
+        "copyright": "© 2026 Veyra. Wszelkie prawa zastrzeżone.",
+        "privacyPolicy": "Polityka Prywatności",
+        "termsOfService": "Warunki Usługi",
+        "refundPolicy": "Polityka Zwrotów",
+        "contact": "Kontakt",
+        "aboutUs": "O Nas",
+        "support": "Wsparcie",
+        "community": "SPOŁECZNOŚĆ",
+        "gameInfo": "INFO O GRZE",
+        "legal": "PRAWNE",
+        "codedBy": "STWORZONE PRZEZ",
+        "rights": "Veyra Online. WSZELKIE PRAWA ZASTRZEŻONE."
+    },
+    "home": {
+        "badge": "Veyra Online • Oficjalny Serwer",
+        "downloadNow": "Pobierz Teraz",
+        "fullAccess": "Pełny Dostęp",
+        "onlinePlayers": "Graczy Online",
+        "totalAccounts": "Wszystkich Kont",
+        "activeGuilds": "Aktywnych Gildii",
+        "latestGlobals": "NAJNOWSZE GLOBALE",
+        "latestNews": "Najnowsze Wiadomości",
+        "newsSubtitle": "Bądź na bieżąco z Veyra Online",
+        "readFullArticle": "Czytaj Cały Artykuł",
+        "viewAllNews": "Zobacz Wszystkie Wiadomości"
+    },
+    "ranking": {
+        "title": "Aleja Sław",
+        "subtitle": "Najlepsi wojownicy Jedwabnego Szlaku",
+        "player": "Gracz",
+        "guild": "Gildia",
+        "union": "Unia",
+        "job": "Zawód",
+        "rank": "Ranga",
+        "name": "Nazwa",
+        "level": "Poziom",
+        "kills": "Zabójstwa",
+        "deaths": "Śmierci",
+        "points": "Punkty",
+        "members": "Członkowie",
+        "master": "Mistrz",
+        "noResults": "Nie znaleziono wyników",
+        "searchPlaceholder": "Szukaj postaci lub gildii...",
+        "filter": "Filtruj",
+        "refresh": "Odśwież",
+        "sortBy": "Sortuj wg",
+        "champion": "MISTRZ",
+        "actions": "Akcje",
+        "view": "Podgląd",
+        "pointsLabels": {
+            "item": "Punkty Przedmiotów",
+            "level": "Punkty Poziomu",
+            "guild": "Punkty Gildii",
+            "elo": "Ranking ELO",
+            "honor": "Punkty Honoru",
+            "job": "Punkty Zawodu",
+            "default": "Punkty"
+        }
+    },
+    "player": {
+        "details": "Szczegóły Gracza",
+        "statistics": "Statystyki",
+        "equipment": "Ekwipunek",
+        "inventory": "Inwentarz",
+        "skills": "Umiejętności",
+        "activeSkills": "Aktywne Umiejętności",
+        "passiveSkills": "Pasywne Umiejętności",
+        "notFound": "Gracz Nie Znaleziony",
+        "notFoundMessage": "Gracz, którego szukasz nie istnieje w naszej bazie.",
+        "backToRanking": "Powrót do Rankingu",
+        "level": "Poziom",
+        "job": "Zawód",
+        "guild": "Gildia",
+        "kills": "Kills",
+        "deaths": "Deaths",
+        "kdr": "Stosunek K/D",
+        "gold": "No",
+        "silk": "Silk",
+        "str": "STR",
+        "int": "INT",
+        "loading": "Przywoływanie z Archiwów...",
+        "vitality": "Witalność",
+        "attributes": "Atrybuty",
+        "masteries": "Mistrzostwa",
+        "logs": {
+            "pvp": "Ostatnie Zabójstwa PVP",
+            "job": "Ostatnie Zabójstwa Zawodowe",
+            "unique": "Ostatnie Unikaty",
+            "globals": "Ostatnie Wiadomości",
+            "none": "Brak wpisów.",
+            "killedBy": "Zabity przez"
+        },
+        "notFoundTitle": "GRACZ NIE ZNALEZIONY",
+        "notFoundDesc": "Archiwa nie zawierają wzmianki o tym wojowniku.",
+        "returnToRanking": "POWRÓT DO RANKINGU",
+        "inventoryTabs": {
+            "equipment": "Ekwipunek",
+            "avatar": "Avatar",
+            "job": "Zawód"
+        }
+    },
+    "guild": {
+        "details": "Szczegóły Gildii",
+        "members": "Członkowie",
+        "master": "Mistrz Gildii",
+        "level": "Poziom Gildii",
+        "points": "Punkty Gildii",
+        "notFound": "Gildia Nie Znaleziona",
+        "notFoundMessage": "Gildia której szukasz nie istnieje.",
+        "backToRanking": "Powrót do Rankingu",
+        "memberList": "Lista Członków",
+        "rank": "Ranga",
+        "name": "Nazwa",
+        "contribution": "Wkład",
+        "loading": "Konsultowanie Archiwów...",
+        "established": "ZAŁOŻONA",
+        "defaultMotto": "Odwaga i Honor ponad wszystko.",
+        "stats": {
+            "level": "POZIOM",
+            "members": "CZŁONKOWIE",
+            "points": "PUNKTY"
+        },
+        "sidebar": {
+            "leadership": "Przywództwo",
+            "roleMaster": "Mistrz",
+            "territory": "Status Terytorium",
+            "sovereign": "Obecny Władca Zamku",
+            "independent": "Gildia Niezależna",
+            "noTerritory": "Brak terytorium",
+            "unionTitle": "Sojusz Unii",
+            "union": "Unia",
+            "viewAllies": "Zobacz Sojuszników",
+            "enterAlliance": "Wejdź do Sali Sojuszu"
+        },
+        "roster": {
+            "title": "Lista Gildii",
+            "searchPlaceholder": "Szukaj członków...",
+            "character": "Postać",
+            "level": "Poziom",
+            "role": "Rola",
+            "status": "Status",
+            "joined": "Dołączył",
+            "empty": "Brak członków spełniających kryteria."
+        },
+        "error": {
+            "notFound": "Gildia nie znaleziona",
+            "fetchFailed": "Wystąpił błąd podczas pobierania archiwów."
+        }
+    },
+    "download": {
+        "title": "Pobierz Klienta Gry",
+        "subtitle": "Zacznij przygodę na Jedwabnym Szlaku",
+        "chooseMethod": "Wybierz metodę pobierania",
+        "fullClient": "Pełny Klient",
+        "fullClientDesc": "Pełna instalacja gry",
+        "patcher": "Tylko Patcher",
+        "patcherDesc": "Aktualizacja istniejącej instalacji",
+        "downloadNow": "Pobierz Teraz",
+        "systemRequirements": "Wymagania Systemowe",
+        "minimum": "Minimalne",
+        "recommended": "Zalecane",
+        "os": "System Operacyjny",
+        "processor": "Procesor",
+        "memory": "Pamięć",
+        "graphics": "Grafika",
+        "storage": "Dysk",
+        "installGuide": "Instrukcja Instalacji",
+        "step1": "Pobierz klienta",
+        "step2": "Rozpakuj pliki",
+        "step3": "Uruchom instalator",
+        "step4": "Uruchom grę",
+        "stats": {
+            "total": "Pobrań Ogółem",
+            "speed": "Średnia Prędkość",
+            "rating": "Ocena Graczy"
+        },
+        "installation": {
+            "title": "Instrukcja Instalacji",
+            "step1": {
+                "title": "Pobierz Klienta",
+                "desc": "Wybierz metodę i zapisz plik"
+            },
+            "step2": {
+                "title": "Rozpakuj Pliki",
+                "desc": "Rozpakuj archiwum do wybranego folderu"
+            },
+            "step3": {
+                "title": "Uruchom Instalator",
+                "desc": "Kliknij dwukrotnie plik setup i postępuj zgodnie z instrukcjami"
+            },
+            "step4": {
+                "title": "Zastosuj Patch",
+                "desc": "Pobierz i zainstaluj najnowszy patch"
+            },
+            "step5": {
+                "title": "Stwórz Konto",
+                "desc": "Zarejestruj się jeśli jeszcze tego nie zrobiłeś"
+            },
+            "step6": {
+                "title": "Graj",
+                "desc": "Uruchom grę, zaloguj się i zacznij przygodę!"
+            }
+        },
+        "faq": {
+            "title": "Często Zadawane Pytania (FAQ)",
+            "q1": "Czy Veyra Online jest darmowe?",
+            "a1": "Tak! Veyra Online jest całkowicie darmowe.",
+            "q2": "Gdzie są serwery?",
+            "a2": "Serwery znajdują się w Europie (EU) i Szwajcarii (CH).",
+            "q3": "Czy mogę grać na Mac lub Linux?",
+            "a3": "Gra obecnie wspiera tylko Windows.",
+            "q4": "Ile trwa pobieranie?",
+            "a4": "Zależy od łącza, zazwyczaj 10-15 minut.",
+            "q5": "Czy muszę pobierać patche?",
+            "a5": "Pełny Klient zawiera wszystkie patche.",
+            "q6": "Czy jest wersja mobilna?",
+            "a6": "Obecnie dostępna tylko na PC."
+        }
+    },
+    "news": {
+        "title": "Najnowsze Wiadomości",
+        "subtitle": "Bądź na bieżąco z ogłoszeniami",
+        "readMore": "Czytaj Cały Artykuł",
+        "readMoreBtn": "CZYTAJ WIĘCEJ",
+        "postedBy": "Opublikowane przez",
+        "on": "dnia",
+        "category": "Kategoria",
+        "tags": "Tagi",
+        "relatedNews": "Powiązane",
+        "backToNews": "Powrót do Wiadomości",
+        "noNews": "Brak wiadomości",
+        "noNewsDesc": "Nie znaleziono wiadomości spełniających kryteria.",
+        "featured": "WYRÓŻNIONE",
+        "readUpdates": "CZYTAJ STATUS",
+        "searchPlaceholder": "Szukaj wiadomości...",
+        "recently": "Ostatnio",
+        "all": "Wszystkie"
+    },
+    "teaser": {
+        "title": "Veyra Online",
+        "subtitle": "LEGENDA POWRACA",
+        "grandOpening": "WIELKIE OTWARCIE",
+        "days": "DNI",
+        "hours": "GODZ",
+        "mins": "MIN",
+        "secs": "SEK",
+        "notifyMe": "POWIADOM MNIE",
+        "emailPlaceholder": "Wpisz swój email"
+    },
+    "widgets": {
+        "serverStatus": {
+            "title": "Status Serwera",
+            "online": "Online",
+            "offline": "Offline",
+            "players": "Graczy Online",
+            "uptime": "Czas Pracy"
+        },
+        "eventSchedule": {
+            "title": "Harmonogram",
+            "noEvents": "Brak nadchodzących wydarzeń",
+            "startsIn": "Zaczyna się za",
+            "ongoing": "Trwa",
+            "ended": "Zakończone"
+        },
+        "jobStats": {
+            "title": "Statystyki Zawodów",
+            "total": "Razem",
+            "hunter": "Hunter",
+            "thief": "Thief",
+            "trader": "Trader"
+        },
+        "ranking": {
+            "title": "Top Gracze",
+            "viewAll": "Zobacz Rankingi",
+            "player": "GRACZ",
+            "guild": "GILDIA",
+            "pts": "pkt"
+        },
+        "killsLog": {
+            "title": "Ostatnie Zabójstwa",
+            "pvp": "Zabójstwa PVP",
+            "job": "Zabójstwa Job",
+            "noKills": "Brak ostatnich zabójstw"
+        },
+        "uniqueHistory": {
+            "title": "Historia Unikatów",
+            "killed": "zabił",
+            "by": "przez",
+            "noHistory": "Brak historii",
+            "killedBy": "Zabity przez:"
+        },
+        "soxLog": {
+            "title": "Dropy SoX",
+            "noDrops": "Brak dropów",
+            "found": "Znalazł"
+        },
+        "discord": {
+            "title": "Dołącz do Discorda",
+            "members": "Członków",
+            "online": "Online",
+            "joinNow": "Dołącz Teraz"
+        },
+        "streams": {
+            "title": "Transmisje",
+            "noStreams": "Brak aktywnych streamów",
+            "watching": "ogląda"
+        }
+    },
+    "login": {
+        "title": "Witaj Ponownie",
+        "subtitle": "Zaloguj się by kontynuować",
+        "username": "Nazwa Użytkownika",
+        "password": "Hasło",
+        "captcha": "Kod Weryfikacyjny",
+        "captchaPlaceholder": "Wpisz kod",
+        "usernamePlaceholder": "Twoja nazwa",
+        "passwordPlaceholder": "Twoje hasło",
+        "signIn": "Zaloguj",
+        "authenticating": "Uwierzytelnianie...",
+        "noAccount": "Nie masz konta?",
+        "createAccount": "Załóż Konto",
+        "portalTitle": "Portal Veyra",
+        "benefits": {
+            "manageAccount": {
+                "title": "Zarządzaj Kontem",
+                "description": "Aktualizuj profil i bezpieczeństwo"
+            },
+            "viewRankings": {
+                "title": "Zobacz Rankingi",
+                "description": "Sprawdź swoją pozycję"
+            },
+            "gameLogs": {
+                "title": "Logi Gry",
+                "description": "Śledź historię logowania"
+            }
+        },
+        "errors": {
+            "loginFailed": "Logowanie nieudane",
+            "serverError": "Błąd połączenia z serwerem",
+            "invalidCredentials": "Błędne dane logowania",
+            "captchaRequired": "Proszę wpisać kod"
+        }
+    },
+    "register": {
+        "title": "Stwórz Konto",
+        "subtitle": "Dołącz do przygody",
+        "username": "Nazwa Użytkownika",
+        "email": "Adres Email",
+        "password": "Hasło",
+        "confirmPassword": "Potwierdź Hasło",
+        "captcha": "Kod Weryfikacyjny",
+        "usernamePlaceholder": "Wybierz nazwę",
+        "emailPlaceholder": "twoj.email{'@'}przyklad.com",
+        "passwordPlaceholder": "••••••••",
+        "captchaPlaceholder": "Wpisz kod",
+        "usernameHint": "4-16 znaków, alfanumeryczne",
+        "passwordStrength": "Siła hasła:",
+        "passwordStrengthWeak": "Słabe",
+        "passwordStrengthMedium": "Średnie",
+        "passwordStrengthGood": "Dobre",
+        "passwordStrengthStrong": "Silne",
+        "agreeToTerms": "Zgadzam się na",
+        "termsOfService": "Warunki",
+        "and": "i",
+        "privacyPolicy": "Politykę Prywatności",
+        "newsletter": "Subskrybuj newsletter",
+        "createAccountBtn": "Stwórz Konto",
+        "alreadyHaveAccount": "Masz już konto?",
+        "loginHere": "Zaloguj tutaj",
+        "successTitle": "Rejestracja Udana!",
+        "successMessage": "Konto zostało utworzone.",
+        "goToLogin": "Idź do Logowania",
+        "redirectHint": "Przekierowanie...",
+        "communityTitle": "Dołącz do Społeczności",
+        "benefits": {
+            "secureAccount": {
+                "title": "Bezpieczne Konto",
+                "description": "Dane są chronione"
+            },
+            "exclusiveRewards": {
+                "title": "Ekskluzywne Nagrody",
+                "description": "Odbierz bonusy powitalne"
+            },
+            "activeCommunity": {
+                "title": "Aktywna Społeczność",
+                "description": "Dołącz do tysięcy graczy"
+            },
+            "support": {
+                "title": "Wsparcie 24/7",
+                "description": "Nasz zespół służy pomocą"
+            }
+        },
+        "errors": {
+            "passwordMismatch": "Hasła nie pasują!",
+            "registrationFailed": "Rejestracja nieudana",
+            "serverError": "Błąd rejestracji",
+            "usernameExists": "Użytkownik już istnieje",
+            "emailExists": "Email zajęty",
+            "invalidEmail": "Wpisz poprawny email",
+            "weakPassword": "Hasło za słabe",
+            "captchaInvalid": "Błędny kod"
+        }
+    },
+    "notFound": {
+        "title": "404",
+        "subtitle": "Strona Nie Znaleziona",
+        "message": "Strona której szukasz nie istnieje.",
+        "backHome": "Powrót",
+        "playerTitle": "Gracz Nie Znaleziony",
+        "guildTitle": "Gildia Nie Znaleziona",
+        "entityLost": "Obiekt Utracony",
+        "noRecord": "Brak rekordu dla",
+        "defaultMessage": "Wyszukiwanie bez rezultatów.",
+        "returnToCapital": "Powrót do Stolicy",
+        "goBack": "Wstecz",
+        "pageTitle": "Zagubiony na Szlaku",
+        "pageMessage": "Ścieżka zaginęła w piaskach czasu.",
+        "returnToHub": "Powrót do Hubu"
+    },
+    "dashboard": {
+        "welcome": "Witaj",
+        "role": "Gracz",
+        "logout": "Wyloguj",
+        "menu": {
+            "overview": "Przegląd",
+            "account": "Konto",
+            "donation": "Dotacje",
+            "characters": "Postacie",
+            "vote": "Głosuj na Silk"
+        },
+        "overview": {
+            "title": "Przegląd",
+            "subtitle": "Witaj w centrum dowodzenia",
+            "silkBalance": "Saldo Silk",
+            "characters": "Postacie",
+            "playTime": "Czas Gry",
+            "recentActivity": "Ostatnia Aktywność",
+            "noActivity": "Brak aktywności."
+        },
+        "account": {
+            "title": "Ustawienia Konta",
+            "subtitle": "Zarządzaj bezpieczeństwem",
+            "changePassword": "Zmień Hasło",
+            "changeEmail": "Zmień Email",
+            "currentPassword": "Obecne Hasło",
+            "newPassword": "Nowe Hasło",
+            "confirmPassword": "Potwierdź Nowe",
+            "newEmail": "Nowy Email",
+            "confirmEmail": "Potwierdź Email",
+            "verifyPassword": "Weryfikuj Hasło",
+            "updatePasswordBtn": "Aktualizuj Hasło",
+            "updateEmailBtn": "Aktualizuj Email",
+            "placeholders": {
+                "currentPassword": "Wpisz obecne hasło",
+                "newPassword": "Wpisz nowe hasło",
+                "confirmPassword": "Potwierdź nowe hasło",
+                "newEmail": "nowy{'@'}przyklad.com",
+                "confirmEmail": "Potwierdź nowy email",
+                "verifyPassword": "Hasło do weryfikacji"
+            }
+        },
+        "characters": {
+            "title": "Moje Postacie",
+            "subtitle": "Lista postaci i status",
+            "loading": "Ładowanie...",
+            "empty": "Brak postaci na koncie.",
+            "level": "POZ.",
+            "lastSeen": "Ostatnio widziany"
+        },
+        "donation": {
+            "title": "Wsparcie Serwera",
+            "subtitle": "Kup Silk aby odblokować premium",
+            "selectMethod": "Wybierz Metodę",
+            "packagesFor": "Pakiety dla",
+            "paymentwall": {
+                "title": "Bezpieczna Płatność",
+                "desc": "Przejdź do płatności Paymentwall.",
+                "payBtn": "Płać z Paymentwall"
+            },
+            "epin": {
+                "title": "Wpisz E-Pin",
+                "code": "Kod E-Pin",
+                "password": "Hasło (Opcjonalne)",
+                "redeemBtn": "Użyj E-Pin"
+            },
+            "bonus": "Bonus",
+            "purchase": "Kup",
+            "empty": "Brak metod płatności."
+        },
+        "vote": {
+            "title": "Głosuj na Silk",
+            "subtitle": "Głosuj i zgarniaj darmowy Silk",
+            "ready": "Gotowy do głosu",
+            "cooldown": "Odczekaj",
+            "voteNow": "Głosuj Teraz",
+            "voted": "Zagłosowano"
+        },
+        "common": {
+            "comingSoon": "Wkrótce",
+            "workingHard": "Pracujemy nad tym."
+        }
+    },
+    "streams": {
+        "title": "Transmisje",
+        "subtitle": "Oglądaj legendy",
+        "activeChannels": "Aktywne Kanały",
+        "select": "Wybierz stream",
+        "kickFallback": "Stream Kick może nie działać lokalnie.",
+        "watchOnKick": "Oglądaj na Kick"
+    },
+    "gameFeatures": {
+        "title": "Cechy Gry",
+        "description": "Odkryj unikalne systemy i mechaniki, które sprawiają, że Veyra to najlepsze doświadczenie Silkroad."
+    },
+    "consignment": {
+        "title": "Wielki Bazar",
+        "subtitle": "Globalny Handel Komisowy",
+        "searchPlaceholder": "Szukaj przedmiotów...",
+        "searchBtn": "Szukaj",
+        "filters": {
+            "all": "Wszystkie Kategorie"
+        },
+        "sort": {
+            "newest": "Najnowsze",
+            "oldest": "Najstarsze",
+            "priceAsc": "Cena: Od Najniższej",
+            "priceDesc": "Cena: Od Najwyższej"
+        },
+        "loading": "Ładowanie przedmiotów z Bazaru...",
+        "empty": {
+            "title": "Nie znaleziono przedmiotów",
+            "description": "Bazar jest obecnie pusty lub żadne przedmioty nie pasują do twojego wyszukiwania."
+        },
+        "item": {
+            "level": "Poz.",
+            "price": "Cena",
+            "endsIn": "Kończy się za:",
+            "expired": "Wygasło",
+            "seller": "Sprzedawca:"
+        },
+        "time": {
+            "days": "d",
+            "hours": "g"
+        }
+    },
+    "fortressWar": {
+        "title": "Wojna o Twierdzę",
+        "sidebarTitle": "WOJNA TWIERDZA",
+        "owner": "Właściciel:",
+        "tax": "Podatek",
+        "status": "Status",
+        "occupied": "Zajęta",
+        "free": "Wolna",
+        "unoccupied": "Niezajęta",
+        "loading": "Ładowanie...",
+        "empty": "Brak danych o twierdzy."
+    }
+}

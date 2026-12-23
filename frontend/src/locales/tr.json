@@ -1,0 +1,610 @@
+﻿{
+    "common": {
+        "welcome": "Hoş Geldiniz",
+        "login": "Giriş Yap",
+        "register": "Kayıt Ol",
+        "logout": "Çıkış Yap",
+        "submit": "Gönder",
+        "cancel": "İptal",
+        "save": "Kaydet",
+        "delete": "Sil",
+        "edit": "Düzenle",
+        "close": "Kapat",
+        "search": "Ara",
+        "loading": "Yükleniyor...",
+        "error": "Hata",
+        "success": "Başarılı",
+        "confirm": "Onayla",
+        "back": "Geri",
+        "next": "İleri",
+        "previous": "Önceki",
+        "home": "Ana Sayfa",
+        "dashboard": "Kontrol Paneli",
+        "profile": "Profil",
+        "settings": "Ayarlar",
+        "language": "Dil",
+        "viewAll": "Tümünü Gör",
+        "readMore": "Devamını Oku",
+        "learnMore": "Daha Fazla Bilgi"
+    },
+    "navigation": {
+        "home": "ANA SAYFA",
+        "register": "KAYIT OL",
+        "ranking": "SIRALAMALAR",
+        "download": "İNDİR",
+        "news": "HABERLER",
+        "donate": "BAĞIŞ YAP",
+        "wiki": "WİKİ",
+        "forum": "FORUM",
+        "features": "OYUN ÖZELLİKLERİ",
+        "gallery": "GALERİ",
+        "discord": "DISCORD SUNUCUSU",
+        "terms": "KULLANIM ŞARTLARI",
+        "privacy": "GİZLİLİK POLİTİKASI",
+        "refund": "İADE POLİTİKASI",
+        "login_btn": "Giriş Yap",
+        "welcome_prefix": "Hoşgeldin,",
+        "user_dashboard": "Kullanıcı Paneli",
+        "admin_panel": "Yönetici Paneli",
+        "logout_btn": "Çıkış Yap",
+        "tournament": "TURNUVA",
+        "consignment": "KONSİNYE"
+    },
+    "footer": {
+        "description": "Veyra Online efsanesini modern teknoloji ve tutkulu bir toplulukla yeniden keşfedin. Seçkinlere katılın.",
+        "copyright": "© 2026 Veyra. Tüm hakları saklıdır.",
+        "privacyPolicy": "Gizlilik Politikası",
+        "termsOfService": "Kullanım Şartları",
+        "refundPolicy": "İade Politikası",
+        "contact": "Bize Ulaşın",
+        "aboutUs": "Hakkımızda",
+        "support": "Destek",
+        "community": "TOPLULUK",
+        "gameInfo": "OYUN BİLGİSİ",
+        "legal": "YASAL",
+        "codedBy": "KODLAYAN",
+        "rights": "Veyra Online. TÜM HAKLARI SAKLIDIR."
+    },
+    "home": {
+        "badge": "Veyra Online • Resmi Sunucu",
+        "downloadNow": "Hemen İndir",
+        "fullAccess": "Tam Erişim",
+        "onlinePlayers": "Çevrimiçi Oyuncular",
+        "totalAccounts": "Toplam Hesap",
+        "activeGuilds": "Aktif Loncalar",
+        "latestGlobals": "SON GLOBAL MESAJLAR",
+        "latestNews": "Son Haberler",
+        "newsSubtitle": "Veyra Online alemlerinden haberdar olun",
+        "readFullArticle": "Haberin Tamamını Oku",
+        "viewAllNews": "Tüm Haberleri Gör"
+    },
+    "ranking": {
+        "title": "Şan Listesi",
+        "subtitle": "İpek Yolu'nun en güçlü savaşçıları",
+        "player": "Oyuncu",
+        "guild": "Lonca",
+        "union": "Birlik",
+        "job": "Meslek",
+        "rank": "Sıra",
+        "name": "İsim",
+        "level": "Seviye",
+        "kills": "Öldürme",
+        "deaths": "Ölüm",
+        "points": "Puan",
+        "members": "Üyeler",
+        "master": "Lider",
+        "noResults": "Sonuç bulunamadı",
+        "searchPlaceholder": "Karakter veya lonca ara...",
+        "filter": "Filtrele",
+        "refresh": "Yenile",
+        "sortBy": "Sırala",
+        "champion": "ŞAMPİYON",
+        "actions": "İşlemler",
+        "view": "Görüntüle",
+        "pointsLabels": {
+            "item": "Eşya Puanı",
+            "level": "Seviye Puanı",
+            "guild": "Lonca Puanı",
+            "elo": "ELO Puanı",
+            "honor": "Onur Puanı",
+            "job": "Meslek Puanı",
+            "default": "Puan"
+        }
+    },
+    "player": {
+        "details": "Oyuncu Detayları",
+        "statistics": "İstatistikler",
+        "equipment": "Ekipman",
+        "inventory": "Envanter",
+        "skills": "Yetenekler",
+        "activeSkills": "Aktif Yetenekler",
+        "passiveSkills": "Pasif Yetenekler",
+        "notFound": "Oyuncu Bulunamadı",
+        "notFoundMessage": "Aradığınız oyuncu kayıtlarımızda bulunmuyor.",
+        "backToRanking": "Sıralamalara Dön",
+        "level": "Seviye",
+        "job": "Meslek",
+        "guild": "Lonca",
+        "kills": "Öldürme",
+        "deaths": "Ölüm",
+        "kdr": "Ö/Ö Oranı",
+        "gold": "Altın",
+        "silk": "İpek",
+        "str": "GÜÇ",
+        "int": "ZEK",
+        "loading": "Arşivden Çağırılıyor...",
+        "vitality": "Canlılık",
+        "attributes": "Nitelikler",
+        "masteries": "Ustalıklar",
+        "logs": {
+            "pvp": "Son PVP Öldürmeleri",
+            "job": "Son Meslek Öldürmeleri",
+            "unique": "Son Eşsiz Öldürmeleri",
+            "globals": "Son Globaller",
+            "none": "Kayıt bulunamadı.",
+            "killedBy": "Öldüren:"
+        },
+        "notFoundTitle": "OYUNCU BULUNAMADI",
+        "notFoundDesc": "Arşivlerde bu savaşçıya dair bir kayıt yok. Boşlukta kaybolmuş veya henüz doğmamış olabilir.",
+        "returnToRanking": "SIRALAMAYA DÖN",
+        "inventoryTabs": {
+            "equipment": "Ekipman",
+            "avatar": "Avatar",
+            "job": "Meslek"
+        }
+    },
+    "guild": {
+        "details": "Lonca Detayları",
+        "members": "Üyeler",
+        "master": "Lonca Lideri",
+        "level": "Lonca Seviyesi",
+        "points": "Lonca Puanı",
+        "notFound": "Lonca Bulunamadı",
+        "notFoundMessage": "Aradığınız lonca mevcut değil.",
+        "backToRanking": "Sıralamalara Dön",
+        "memberList": "Üye Listesi",
+        "rank": "Rütbe",
+        "name": "İsim",
+        "contribution": "Katkı",
+        "loading": "Arşivlere Danışılıyor...",
+        "established": "KURULUŞ",
+        "defaultMotto": "Cesaret ve Onur her şeyden önce.",
+        "stats": {
+            "level": "SEVİYE",
+            "members": "ÜYELER",
+            "points": "PUAN"
+        },
+        "sidebar": {
+            "leadership": "Lonca Komuta Merkezi",
+            "roleMaster": "Lonca Lideri",
+            "territory": "Bölge Durumu",
+            "sovereign": "Kalenin Mevcut Hakimi",
+            "independent": "Bağımsız Lonca",
+            "noTerritory": "Şu anda sahip olunan bölge yok",
+            "unionTitle": "Birlik İttifakı",
+            "union": "Birlik",
+            "viewAllies": "Birlik Loncalarını Gör",
+            "enterAlliance": "Birlik Salonuna Gir"
+        },
+        "roster": {
+            "title": "Lonca Kadrosu",
+            "searchPlaceholder": "Üye ara...",
+            "character": "Karakter",
+            "level": "Seviye",
+            "role": "Rol",
+            "status": "Durum",
+            "joined": "Katılım",
+            "empty": "Aramanızla eşleşen üye bulunamadı."
+        },
+        "error": {
+            "notFound": "Lonca bulunamadı",
+            "fetchFailed": "Arşivler getirilirken bir hata oluştu."
+        }
+    },
+    "download": {
+        "title": "Oyun İstemcisini İndir",
+        "subtitle": "İpek Yolu'ndaki macerana başla",
+        "chooseMethod": "İndirme Yöntemini Seç",
+        "fullClient": "Tam İstemci",
+        "fullClientDesc": "Komple oyun kurulumu",
+        "patcher": "Sadece Yama",
+        "patcherDesc": "Mevcut kurulumu güncelle",
+        "downloadNow": "Hemen İndir",
+        "systemRequirements": "Sistem Gereksinimleri",
+        "minimum": "Minimum",
+        "recommended": "Önerilen",
+        "os": "İşletim Sistemi",
+        "processor": "İşlemci",
+        "memory": "Bellek",
+        "graphics": "Ekran Kartı",
+        "storage": "Depolama",
+        "installGuide": "Kurulum Rehberi",
+        "step1": "İstemciyi indirin",
+        "step2": "Dosyaları çıkarın",
+        "step3": "Kurulumu çalıştırın",
+        "step4": "Oyunu başlatın",
+        "stats": {
+            "total": "Toplam İndirme",
+            "speed": "Ort. İndirme Hızı",
+            "rating": "Oyuncu Puanı"
+        },
+        "installation": {
+            "title": "Kurulum Rehberi",
+            "step1": {
+                "title": "İstemciyi İndir",
+                "desc": "Tercih ettiğiniz indirme yöntemini seçin ve dosyayı bilgisayarınıza kaydedin"
+            },
+            "step2": {
+                "title": "Dosyaları Çıkar",
+                "desc": "İndirilen arşivi kurulum klasörüne çıkarın"
+            },
+            "step3": {
+                "title": "Kurulumu Çalıştır",
+                "desc": "Kurulum dosyasına çift tıklayın ve sihirbazı takip edin"
+            },
+            "step4": {
+                "title": "Son Yamayı Uygula",
+                "desc": "En son güncellemeleri almak için son yamayı indirip kurun"
+            },
+            "step5": {
+                "title": "Hesap Oluştur",
+                "desc": "Henüz yapmadıysanız hesabınızı oluşturun"
+            },
+            "step6": {
+                "title": "Oyuna Başla",
+                "desc": "Oyunu başlatın, giriş yapın ve maceranıza başlayın!"
+            }
+        },
+        "faq": {
+            "title": "Sıkça Sorulan Sorular",
+            "q1": "Veyra Online ücretsiz mi?",
+            "a1": "Evet! Veyra Online tamamen ücretsizdir. Tüm özelliklerden para harcamadan yararlanabilirsiniz.",
+            "q2": "Sunucu lokasyonları nerede?",
+            "a2": "Avrupa (EU) ve İsviçre (CH) lokasyonlu, düşük gecikmeli sunucularımız var.",
+            "q3": "Mac veya Linux'ta oynayabilir miyim?",
+            "a3": "Oyun şu anda sadece Windows destekliyor. Ancak Wine veya sanallaştırma ile Mac/Linux'ta çalıştırabilirsiniz.",
+            "q4": "İndirme ne kadar sürer?",
+            "a4": "İndirme süresi internet hızınıza bağlıdır. 50 Mbps ile yaklaşık 10-15 dakika sürer.",
+            "q5": "Yamaları ayrı mı indirmeliyim?",
+            "a5": "Tam İstemci'yi indirirseniz tüm yamalar dahildir. Değilse, kurulumdan sonra son yamayı indirin.",
+            "q6": "Mobil versiyon var mı?",
+            "a6": "Şu anda Veyra Online sadece PC içindir. Mobil versiyon henüz mevcut değil."
+        }
+    },
+    "news": {
+        "title": "Son Haberler",
+        "subtitle": "Oyun güncellemeleri ve etkinliklerden haberdar olun",
+        "readMore": "Devamını Oku",
+        "readMoreBtn": "DEVAMINI OKU",
+        "postedBy": "Yayınlayan",
+        "on": "tarihinde",
+        "category": "Kategori",
+        "tags": "Etiketler",
+        "relatedNews": "İlgili Haberler",
+        "backToNews": "Haberlere Dön",
+        "noNews": "Haber bulunmuyor",
+        "noNewsDesc": "Kriterlerinize uygun haber bulunamadı.",
+        "featured": "ÖNE ÇIKAN",
+        "readUpdates": "GÜNCELLEMELERİ OKU",
+        "searchPlaceholder": "Haber ara...",
+        "recently": "Yakın zamanda",
+        "all": "Tümü"
+    },
+    "teaser": {
+        "title": "Veyra Online",
+        "subtitle": "EFSANE GERİ DÖNÜYOR",
+        "grandOpening": "BÜYÜK AÇILIŞ",
+        "days": "GÜN",
+        "hours": "SAAT",
+        "mins": "DK",
+        "secs": "SN",
+        "notifyMe": "BANA BİLDİR",
+        "emailPlaceholder": "Ödüller için e-postanı gir"
+    },
+    "widgets": {
+        "serverStatus": {
+            "title": "Sunucu Durumu",
+            "online": "Çevrimiçi",
+            "offline": "Çevrimdışı",
+            "players": "Çevrimiçi Oyuncu",
+            "uptime": "Çalışma Süresi"
+        },
+        "eventSchedule": {
+            "title": "Etkinlik Takvimi",
+            "noEvents": "Yaklaşan etkinlik yok",
+            "startsIn": "Başlama",
+            "ongoing": "Devam Ediyor",
+            "ended": "Bitti"
+        },
+        "jobStats": {
+            "title": "Meslek İstatistikleri",
+            "total": "Toplam",
+            "hunter": "Avcı",
+            "thief": "Hırsız",
+            "trader": "Tüccar"
+        },
+        "ranking": {
+            "title": "En İyi Oyuncular",
+            "viewAll": "Tüm Sıralamaları Gör",
+            "player": "OYUNCU",
+            "guild": "LONCA",
+            "pts": "puan"
+        },
+        "killsLog": {
+            "title": "Son Öldürmeler",
+            "pvp": "PVP Öldürmeleri",
+            "job": "Meslek Öldürmeleri",
+            "noKills": "Son öldürme yok"
+        },
+        "uniqueHistory": {
+            "title": "Eşsiz Doğuşlar",
+            "noHistory": "Son doğuş yok",
+            "killedBy": "Öldüren:"
+        },
+        "soxLog": {
+            "title": "SoX Düşüşleri",
+            "noDrops": "Son düşüş yok",
+            "found": "Buldu"
+        },
+        "discord": {
+            "title": "Discord'umuza Katıl",
+            "members": "Üye",
+            "online": "Çevrimiçi",
+            "joinNow": "Şimdi Katıl"
+        },
+        "streams": {
+            "title": "Canlı Yayınlar",
+            "noStreams": "Aktif yayın yok",
+            "watching": "izliyor"
+        }
+    },
+    "login": {
+        "title": "Tekrar Hoş Geldiniz",
+        "subtitle": "Maceranıza devam etmek için giriş yapın",
+        "username": "Kullanıcı Adı",
+        "password": "Şifre",
+        "captcha": "Doğrulama Kodu",
+        "captchaPlaceholder": "Kodu girin",
+        "usernamePlaceholder": "Kullanıcı adınızı girin",
+        "passwordPlaceholder": "Şifrenizi girin",
+        "signIn": "Giriş Yap",
+        "authenticating": "Doğrulanıyor...",
+        "noAccount": "Hesabınız yok mu?",
+        "createAccount": "Hesap Oluştur",
+        "portalTitle": "Veyra Portalı",
+        "benefits": {
+            "manageAccount": {
+                "title": "Hesabı Yönet",
+                "description": "Profilinizi ve güvenlik ayarlarınızı güncelleyin"
+            },
+            "viewRankings": {
+                "title": "Sıralamaları Görüntüle",
+                "description": "Şan Listesi'ndeki durumunuzu kontrol edin"
+            },
+            "gameLogs": {
+                "title": "Oyun Kayıtları",
+                "description": "Giriş geçmişinizi ve aktivitelerinizi takip edin"
+            }
+        },
+        "errors": {
+            "loginFailed": "Giriş başarısız",
+            "serverError": "Sunucu bağlantısı başarısız",
+            "invalidCredentials": "Geçersiz kullanıcı adı veya şifre",
+            "captchaRequired": "Lütfen doğrulama kodunu girin"
+        }
+    },
+    "register": {
+        "title": "Hesap Oluştur",
+        "subtitle": "İpek Yolu'ndaki maceraya katılın",
+        "username": "Kullanıcı Adı",
+        "email": "E-posta Adresi",
+        "password": "Şifre",
+        "confirmPassword": "Şifreyi Onayla",
+        "captcha": "Doğrulama Kodu",
+        "usernamePlaceholder": "Kullanıcı adınızı seçin",
+        "emailPlaceholder": "eposta{'@'}ornek.com",
+        "passwordPlaceholder": "••••••••",
+        "captchaPlaceholder": "Kodu girin",
+        "usernameHint": "4-16 karakter, sadece harf ve rakam",
+        "passwordStrength": "Şifre Gücü:",
+        "passwordStrengthWeak": "Zayıf",
+        "passwordStrengthMedium": "Orta",
+        "passwordStrengthGood": "İyi",
+        "passwordStrengthStrong": "Güçlü",
+        "agreeToTerms": "Kabul ediyorum",
+        "termsOfService": "Kullanım Şartları",
+        "and": "ve",
+        "privacyPolicy": "Gizlilik Politikası",
+        "newsletter": "Güncellemeler ve etkinlikler için bültene abone ol",
+        "createAccountBtn": "Hesap Oluştur",
+        "alreadyHaveAccount": "Zaten hesabınız var mı?",
+        "loginHere": "Buradan giriş yapın",
+        "successTitle": "Kayıt Başarılı!",
+        "successMessage": "Hesabınız oluşturuldu. Artık maceraya katılabilirsiniz.",
+        "goToLogin": "Giriş Sayfasına Git",
+        "redirectHint": "3 saniye içinde giriş sayfasına yönlendiriliyorsunuz...",
+        "communityTitle": "Topluluğumuza Katılın",
+        "benefits": {
+            "secureAccount": {
+                "title": "Güvenli Hesap",
+                "description": "Verileriniz gelişmiş şifreleme ile korunur"
+            },
+            "exclusiveRewards": {
+                "title": "Özel Ödüller",
+                "description": "Hoş geldin bonusları ve özel başlangıç eşyaları kazanın"
+            },
+            "activeCommunity": {
+                "title": "Aktif Topluluk",
+                "description": "Binlerce oyuncuyla destansı maceralara katılın"
+            },
+            "support": {
+                "title": "7/24 Destek",
+                "description": "Ekibimiz size yardımcı olmaya her zaman hazır"
+            }
+        },
+        "errors": {
+            "passwordMismatch": "Şifreler eşleşmiyor!",
+            "registrationFailed": "Kayıt başarısız",
+            "serverError": "Kayıt sırasında hata oluştu",
+            "usernameExists": "Kullanıcı adı zaten mevcut",
+            "emailExists": "E-posta zaten kayıtlı",
+            "invalidEmail": "Lütfen geçerli bir e-posta adresi girin",
+            "weakPassword": "Şifre çok zayıf",
+            "captchaInvalid": "Geçersiz doğrulama kodu"
+        }
+    },
+    "notFound": {
+        "title": "404",
+        "subtitle": "Sayfa Bulunamadı",
+        "message": "Aradığınız sayfa mevcut değil veya taşınmış.",
+        "backHome": "Ana Sayfaya Dön",
+        "playerTitle": "Oyuncu Bulunamadı",
+        "guildTitle": "Lonca Bulunamadı",
+        "entityLost": "Varlık Kayıp",
+        "noRecord": "Arşivlerde şuna dair bir kayıt yok:",
+        "defaultMessage": "Arama kadim parşömenlerde bir sonuç vermedi.",
+        "returnToCapital": "Başkente Dön",
+        "goBack": "Geri Dön",
+        "pageTitle": "İpek Yolunda Kayıp",
+        "pageMessage": "Aradığınız yol zamanın kumlarında kaybolmuş veya kadim güçler tarafından korunuyor.",
+        "returnToHub": "Merkeze Dön"
+    },
+    "dashboard": {
+        "welcome": "Hoş Geldiniz",
+        "role": "Oyuncu",
+        "logout": "Çıkış Yap",
+        "menu": {
+            "overview": "Genel Bakış",
+            "account": "Hesap Ayarları",
+            "donation": "Bağış",
+            "characters": "Karakterler",
+            "vote": "Silk İçin Oy Ver"
+        },
+        "overview": {
+            "title": "Panele Genel Bakış",
+            "subtitle": "Komuta merkezinize tekrar hoş geldiniz",
+            "silkBalance": "Silk Bakiyesi",
+            "characters": "Karakterler",
+            "playTime": "Oynama Süresi",
+            "recentActivity": "Son Hareketler",
+            "noActivity": "Hesabınızda son zamanlarda bir hareket bulunamadı."
+        },
+        "account": {
+            "title": "Hesap Ayarları",
+            "subtitle": "Güvenlik ve iletişim tercihlerinizi yönetin",
+            "changePassword": "Şifre Değiştir",
+            "changeEmail": "E-posta Değiştir",
+            "currentPassword": "Mevcut Şifre",
+            "newPassword": "Yeni Şifre",
+            "confirmPassword": "Şifreyi Onayla",
+            "newEmail": "Yeni E-posta Adresi",
+            "confirmEmail": "E-postayı Onayla",
+            "verifyPassword": "Şifreyi Doğrula",
+            "updatePasswordBtn": "Şifreyi Güncelle",
+            "updateEmailBtn": "E-postayı Güncelle",
+            "placeholders": {
+                "currentPassword": "Mevcut şifreyi girin",
+                "newPassword": "Yeni şifreyi girin",
+                "confirmPassword": "Yeni şifreyi onaylayın",
+                "newEmail": "yeni{'@'}ornek.com",
+                "confirmEmail": "Yeni e-postayı onaylayın",
+                "verifyPassword": "Doğrulama için mevcut şifre"
+            }
+        },
+        "characters": {
+            "title": "Karakterlerim",
+            "subtitle": "Karakter listenizi ve durumunu görüntüleyin",
+            "loading": "Karakterler yükleniyor...",
+            "empty": "Bu hesapta karakter bulunamadı.",
+            "level": "SV.",
+            "lastSeen": "Son Görülme"
+        },
+        "donation": {
+            "title": "Sunucuyu Destekle",
+            "subtitle": "Premium ürünler ve özellikler için Silk satın alın",
+            "selectMethod": "Ödeme Yöntemi Seçin",
+            "packagesFor": "Paketler:",
+            "paymentwall": {
+                "title": "Güvenli Ödeme",
+                "desc": "Sanal para paketinizi seçmek için Paymentwall'ın güvenli ödeme sayfasına ilerleyin.",
+                "payBtn": "Paymentwall ile Öde"
+            },
+            "epin": {
+                "title": "E-Pin Detaylarını Girin",
+                "code": "E-Pin Kodu",
+                "password": "Şifre (İsteğe Bağlı)",
+                "redeemBtn": "E-Pin'i Kullan"
+            },
+            "bonus": "Bonus",
+            "purchase": "Satın Al",
+            "empty": "Şu anda mevcut bağış yöntemi yok."
+        },
+        "vote": {
+            "title": "Silk İçin Oy Ver",
+            "subtitle": "Top listelerde bize oy verin ve ücretsiz silk kazanın",
+            "ready": "Oy vermeye hazır",
+            "cooldown": "Bekleme süresi aktif",
+            "voteNow": "Oy Ver",
+            "voted": "Oy Verildi"
+        },
+        "common": {
+            "comingSoon": "Çok Yakında",
+            "workingHard": "Bu özelliği size sunmak için çok çalışıyoruz."
+        }
+    },
+    "streams": {
+        "title": "Canlı Yayınlar",
+        "subtitle": "Silkroad efsanelerini ve ötesini izleyin",
+        "activeChannels": "Aktif Kanallar",
+        "select": "İzlemek için bir yayın seçin",
+        "kickFallback": "Kick yayını yerel sunucuda yüklenmeyebilir.",
+        "watchOnKick": "Kick'te İzle"
+    },
+    "gameFeatures": {
+        "title": "Oyun Özellikleri",
+        "description": "Veyra'ı en iyi Silkroad deneyimi yapan benzersiz sistemleri ve mekanikleri keşfedin."
+    },
+    "consignment": {
+        "title": "Kapalıçarşı",
+        "subtitle": "Küresel Konsinye Ticareti",
+        "searchPlaceholder": "Eşya ara...",
+        "searchBtn": "Ara",
+        "filters": {
+            "all": "Tüm Kategoriler"
+        },
+        "sort": {
+            "newest": "En Yeni",
+            "oldest": "En Eski",
+            "priceAsc": "Fiyat: Düşükten Yükseğe",
+            "priceDesc": "Fiyat: Yüksekten Düşüğe"
+        },
+        "loading": "Çarşıdan eşyalar yükleniyor...",
+        "empty": {
+            "title": "Eşya Bulunamadı",
+            "description": "Çarşı şu anda boş veya aramanızla eşleşen eşya yok."
+        },
+        "item": {
+            "level": "Sv.",
+            "price": "Fiyat",
+            "endsIn": "Bitiş süresi:",
+            "expired": "Süresi Doldu",
+            "seller": "Satıcı:"
+        },
+        "time": {
+            "days": "g",
+            "hours": "s"
+        }
+    },
+    "fortressWar": {
+        "title": "Kale Savaşı",
+        "sidebarTitle": "KALE SAVAŞI",
+        "owner": "Sahip:",
+        "tax": "Vergi",
+        "status": "Durum",
+        "occupied": "İşgal",
+        "free": "Boş",
+        "unoccupied": "Sahipsiz",
+        "loading": "Yükleniyor...",
+        "empty": "Kale verisi mevcut değil."
+    }
+}

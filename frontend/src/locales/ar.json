@@ -1,0 +1,785 @@
+{
+  "common": {
+    "welcome": "مرحباً",
+    "login": "تسجيل الدخول",
+    "register": "تسجيل حساب",
+    "logout": "تسجيل الخروج",
+    "submit": "إرسال",
+    "cancel": "إلغاء",
+    "save": "حفظ",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "close": "إغلاق",
+    "search": "بحث",
+    "loading": "جاري التحميل...",
+    "error": "خطأ",
+    "success": "نجاح",
+    "confirm": "تأكيد",
+    "back": "رجوع",
+    "next": "التالي",
+    "previous": "السابق",
+    "home": "الرئيسية",
+    "dashboard": "لوحة التحكم",
+    "profile": "الملف الشخصي",
+    "settings": "الإعدادات",
+    "language": "اللغة",
+    "viewAll": "عرض الكل",
+    "readMore": "اقرأ المزيد",
+    "learnMore": "اعرف المزيد"
+  },
+  "navigation": {
+    "home": "الرئيسية",
+    "register": "تسجيل",
+    "ranking": "الترتيب",
+    "download": "تحميل",
+    "news": "الأخبار",
+    "donate": "تبرع",
+    "wiki": "ويكي",
+    "forum": "المنتدى",
+    "features": "مميزات اللعبة",
+    "gallery": "المعرض",
+    "discord": "سيرفر ديسكورد",
+    "terms": "اتفاقية المستخدم",
+    "privacy": "سياسة الخصوصية",
+    "refund": "سياسة الاسترجاع",
+    "login_btn": "تسجيل الدخول",
+    "welcome_prefix": "مرحباً،",
+    "user_dashboard": "لوحة المستخدم",
+    "admin_panel": "لوحة الإدارة",
+    "logout_btn": "تسجيل خروج",
+    "tournament": "بطولة",
+    "consignment": "البازار"
+  },
+  "footer": {
+    "description": "استمتع برحلة طريق الفرسان الأسطورية بتكنولوجيا حديثة ومجتمع شغوف. انضم للنخبة.",
+    "copyright": "© 2026 Veyra. جميع الحقوق محفوظة.",
+    "privacyPolicy": "سياسة الخصوصية",
+    "termsOfService": "شروط الخدمة",
+    "refundPolicy": "سياسة الاسترجاع",
+    "contact": "اتصل بنا",
+    "aboutUs": "من نحن",
+    "support": "الدعم الفني",
+    "community": "المجتمع",
+    "gameInfo": "معلومات اللعبة",
+    "legal": "قانوني",
+    "codedBy": "برمجة بواسطة",
+    "rights": "طريق الفرسان يعود من جديد. جميع الحقوق محفوظة."
+  },
+  "home": {
+    "badge": "طريق الفرسان • السيرفر الرسمي",
+    "downloadNow": "حمل الآن",
+    "fullAccess": "وصول كامل",
+    "onlinePlayers": "اللاعبين المتصلين",
+    "totalAccounts": "إجمالي الحسابات",
+    "activeGuilds": "الكتائب النشطة",
+    "latestGlobals": "آخر الرسائل العالمية",
+    "latestNews": "آخر الأخبار",
+    "newsSubtitle": "ابقى على اطلاع بمستجدات طريق الفرسان",
+    "readFullArticle": "قراءة المقال كاملاً",
+    "viewAllNews": "عرض كل الأخبار"
+  },
+  "ranking": {
+    "title": "قاعة الشهرة",
+    "subtitle": "أقوى محاربي طريق الحرير",
+    "player": "لاعب",
+    "guild": "كتيبة",
+    "union": "تحالف",
+    "job": "المهنة",
+    "rank": "الرتبة",
+    "name": "الاسم",
+    "level": "المستوى",
+    "kills": "القتلات",
+    "deaths": "الوفيات",
+    "points": "النقاط",
+    "members": "الأعضاء",
+    "master": "القائد",
+    "noResults": "لا توجد نتائج",
+    "searchPlaceholder": "بحث عن شخصية أو كتيبة...",
+    "filter": "تصفية",
+    "refresh": "تحديث",
+    "sortBy": "ترتيب حسب",
+    "champion": "البطل",
+    "actions": "إجراءات",
+    "view": "عرض",
+    "pointsLabels": {
+      "item": "نقاط الأدوات",
+      "level": "نقاط المستوى",
+      "guild": "نقاط الكتيبة",
+      "elo": "تصنيف ELO",
+      "honor": "نقاط الشرف",
+      "job": "نقاط المهنة",
+      "default": "النقاط"
+    }
+  },
+  "player": {
+    "details": "تفاصيل اللاعب",
+    "statistics": "الإحصائيات",
+    "equipment": "المعدات",
+    "inventory": "الحقيبة",
+    "skills": "المهارات",
+    "activeSkills": "المهارات النشطة",
+    "passiveSkills": "المهارات الكامنة",
+    "notFound": "اللاعب غير موجود",
+    "notFoundMessage": "اللاعب الذي تبحث عنه غير موجود في سجلاتنا.",
+    "backToRanking": "عودة للترتيب",
+    "level": "مستوى",
+    "job": "المهنة",
+    "guild": "الكتيبة",
+    "kills": "القتلات",
+    "deaths": "الوفيات",
+    "kdr": "نسبة القتل/الموت",
+    "gold": "ذهب",
+    "silk": "حرير",
+    "str": "قوة",
+    "int": "ذكاء",
+    "loading": "استدعاء من الأرشيف...",
+    "vitality": "حيوية",
+    "attributes": "الخصائص",
+    "masteries": "الإتقان",
+    "logs": {
+      "pvp": "آخر قتلات PVP",
+      "job": "آخر قتلات المهنة",
+      "unique": "آخر قتلات الوحوش",
+      "globals": "آخر الرسائل",
+      "none": "لا يوجد سجلات.",
+      "killedBy": "قتل بواسطة"
+    },
+    "notFoundTitle": "اللاعب غير موجود",
+    "notFoundDesc": "الأرشيف لا يحتوي على سجل لهذا المحارب. قد يكون ضاع في الفراغ أو لم يولد بعد.",
+    "returnToRanking": "عودة للترتيب",
+    "inventoryTabs": {
+      "equipment": "المعدات",
+      "avatar": "الأزياء",
+      "job": "المهنة"
+    }
+  },
+  "guild": {
+    "details": "تفاصيل الكتيبة",
+    "members": "أعضاء",
+    "master": "قائد الكتيبة",
+    "level": "مستوى الكتيبة",
+    "points": "نقاط الكتيبة",
+    "notFound": "الكتيبة غير موجودة",
+    "notFoundMessage": "الكتيبة التي تبحث عنها غير موجودة.",
+    "backToRanking": "عودة للترتيب",
+    "memberList": "قائمة الأعضاء",
+    "rank": "الرتبة",
+    "name": "الاسم",
+    "contribution": "المساهمة",
+    "loading": "مراجعة الأرشيف...",
+    "established": "تأسست",
+    "defaultMotto": "الشجاعة والشرف فوق كل شيء.",
+    "stats": {
+      "level": "المستوى",
+      "members": "الأعضاء",
+      "points": "النقاط"
+    },
+    "sidebar": {
+      "leadership": "قيادة الكتيبة",
+      "roleMaster": "القائد",
+      "territory": "حالة المنطقة",
+      "sovereign": "الحاكم الحالي للقلعة",
+      "independent": "كتيبة مستقلة",
+      "noTerritory": "لا توجد أراضي محتلة حالياً",
+      "unionTitle": "التحالف",
+      "union": "التحالف",
+      "viewAllies": "عرض التحالفات",
+      "enterAlliance": "دخول قاعة التحالف"
+    },
+    "roster": {
+      "title": "قائمة الكتيبة",
+      "searchPlaceholder": "بحث عن عضو...",
+      "character": "شخصية",
+      "level": "مستوى",
+      "role": "دور",
+      "status": "حالة",
+      "joined": "انضم",
+      "empty": "لا يوجد أعضاء يطابقون بحثك."
+    },
+    "error": {
+      "notFound": "الكتيبة غير موجودة",
+      "fetchFailed": "حدث خطأ أثناء جلب البيانات."
+    }
+  },
+  "download": {
+    "title": "تحميل اللعبة",
+    "subtitle": "ابدأ مغامرتك في طريق الحرير",
+    "chooseMethod": "اختر طريقة التحميل",
+    "fullClient": "العميل الكامل",
+    "fullClientDesc": "تثبيت كامل للعبة",
+    "patcher": "المحدث فقط",
+    "patcherDesc": "تحديث التثبيت الحالي",
+    "downloadNow": "حمل الآن",
+    "systemRequirements": "متطلبات النظام",
+    "minimum": "الحد الأدنى",
+    "recommended": "الموصى به",
+    "os": "نظام التشغيل",
+    "processor": "المعالج",
+    "memory": "الذاكرة",
+    "graphics": "الرسوميات",
+    "storage": "التخزين",
+    "installGuide": "دليل التثبيت",
+    "step1": "حمل العميل",
+    "step2": "فك ضغط الملفات",
+    "step3": "شغل المثبت",
+    "step4": "ابدأ اللعبة",
+    "stats": {
+      "total": "إجمالي التحميلات",
+      "speed": "متوسط السرعة",
+      "rating": "تقييم اللاعبين"
+    },
+    "installation": {
+      "title": "دليل التثبيت",
+      "step1": {
+        "title": "تحميل العميل",
+        "desc": "اختر طريقة التحميل المفضلة واحفظ الملف"
+      },
+      "step2": {
+        "title": "فك الضغط",
+        "desc": "فك ضغط الأرشيف في المجلد المرغوب"
+      },
+      "step3": {
+        "title": "تشغيل التثبيت",
+        "desc": "انقر مرتين على ملف الإعداد واتبع التعليمات"
+      },
+      "step4": {
+        "title": "تطبيق التحديثات",
+        "desc": "حمل وثبت آخر التحديثات لضمان عمل اللعبة"
+      },
+      "step5": {
+        "title": "إنشاء حساب",
+        "desc": "سجل حسابك إذا لم تكن قد فعلت ذلك"
+      },
+      "step6": {
+        "title": "بدء اللعب",
+        "desc": "شغل اللعبة، سجل دخولك، وابدأ المغامرة!"
+      }
+    },
+    "faq": {
+      "title": "الأسئلة الشائعة",
+      "q1": "هل اللعبة مجانية؟",
+      "a1": "نعم! اللعبة مجانية بالكامل.",
+      "q2": "أين تقع الخوادم؟",
+      "a2": "خوادمنا في أوروبا وسويسرا لضمان أفضل أداء.",
+      "q3": "هل تعمل على ماك أو لينكس؟",
+      "a3": "حالياً ويندوز فقط.",
+      "q4": "كم يستغرق التحميل؟",
+      "a4": "يعتمد على سرعة الإنترنت لديك، عادة 10-15 دقيقة.",
+      "q5": "هل أحتاج لتحميل تحديثات منفصلة؟",
+      "a5": "العميل الكامل يشمل كل شيء.",
+      "q6": "هل يوجد نسخة للجوال؟",
+      "a6": "لا، حالياً للكمبيوتر فقط."
+    }
+  },
+  "news": {
+    "title": "آخر الأخبار",
+    "subtitle": "تابع إعلانات وأحداث اللعبة",
+    "readMore": "اقرأ المقال كاملاً",
+    "readMoreBtn": "المزيد",
+    "postedBy": "نشر بواسطة",
+    "on": "في",
+    "category": "الفئة",
+    "tags": "الوسوم",
+    "relatedNews": "أخبار ذات صلة",
+    "backToNews": "عودة للأخبار",
+    "noNews": "لا توجد أخبار",
+    "noNewsDesc": "لم نعثر على أي أخبار تطابق بحثك.",
+    "featured": "متميز",
+    "readUpdates": "اقرأ التحديثات",
+    "searchPlaceholder": "بحث في الأخبار...",
+    "recently": "مؤخراً",
+    "all": "الكل"
+  },
+  "teaser": {
+    "title": "طريق الفرسان",
+    "subtitle": "الأسطورة تعود",
+    "grandOpening": "الافتتاح الكبير",
+    "days": "يوم",
+    "hours": "ساعة",
+    "mins": "دقيقة",
+    "secs": "ثانية",
+    "notifyMe": "أخبرني",
+    "emailPlaceholder": "أدخل بريدك الإلكتروني"
+  },
+  "widgets": {
+    "serverStatus": {
+      "title": "حالة السيرفر",
+      "online": "متصل",
+      "offline": "غير متصل",
+      "players": "لاعبين متصلين",
+      "uptime": "مدة التشغيل"
+    },
+    "eventSchedule": {
+      "title": "جدول الأحداث",
+      "noEvents": "لا توجد أحداث قادمة",
+      "startsIn": "يبدأ في",
+      "ongoing": "جاري",
+      "ended": "انتهى"
+    },
+    "jobStats": {
+      "title": "إحصائيات المهن",
+      "total": "الإجمالي",
+      "hunter": "صياد",
+      "thief": "لص",
+      "trader": "تاجر"
+    },
+    "ranking": {
+      "title": "أفضل اللاعبين",
+      "viewAll": "عرض كل الترتيب",
+      "player": "لاعب",
+      "guild": "كتيبة",
+      "pts": "نقطة"
+    },
+    "killsLog": {
+      "title": "آخر القتلات",
+      "pvp": "قتلات PVP",
+      "job": "قتلات المهنة",
+      "noKills": "لا قتلات حديثة"
+    },
+    "uniqueHistory": {
+      "title": "سجل الوحوش",
+      "killed": "قتل",
+      "by": "بواسطة",
+      "noHistory": "لا يوجد سجل حديث",
+      "killedBy": "قتل بواسطة:"
+    },
+    "soxLog": {
+      "title": "سقوط SoX",
+      "noDrops": "لا يوجد",
+      "found": "وجد"
+    },
+    "discord": {
+      "title": "انضم للديسكورد",
+      "members": "أعضاء",
+      "online": "متصل",
+      "joinNow": "انضم الآن"
+    },
+    "streams": {
+      "title": "بث مباشر",
+      "noStreams": "لا يوجد بث نشط",
+      "watching": "يشاهد"
+    }
+  },
+  "login": {
+    "title": "مرحباً بعودتك",
+    "subtitle": "سجل الدخول لمتابعة مغامرتك",
+    "username": "اسم المستخدم",
+    "password": "كلمة المرور",
+    "captcha": "رمز التحقق",
+    "captchaPlaceholder": "أدخل الرمز",
+    "usernamePlaceholder": "أدخل اسم المستخدم",
+    "passwordPlaceholder": "أدخل كلمة المرور",
+    "signIn": "دخول",
+    "authenticating": "جاري التحقق...",
+    "noAccount": "ليس لديك حساب؟",
+    "createAccount": "إنشاء حساب",
+    "portalTitle": "بوابة Veyra",
+    "benefits": {
+      "manageAccount": {
+        "title": "إدارة الحساب",
+        "description": "تحديث ملفك الشخصي وإعدادات الأمان"
+      },
+      "viewRankings": {
+        "title": "عرض الترتيب",
+        "description": "تحقق من ترتيبك في قاعة الشهرة"
+      },
+      "gameLogs": {
+        "title": "سجلات اللعبة",
+        "description": "تتبع تاريخ دخولك ونشاطك"
+      }
+    },
+    "errors": {
+      "loginFailed": "فشل الدخول",
+      "serverError": "فشل الاتصال بالخادم",
+      "invalidCredentials": "اسم المستخدم أو كلمة المرور غير صحيحة",
+      "captchaRequired": "الرجاء إدخال رمز التحقق"
+    }
+  },
+  "register": {
+    "title": "إنشاء حساب",
+    "subtitle": "انضم للمغامرة في طريق الحرير",
+    "username": "اسم المستخدم",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "confirmPassword": "تأكيد كلمة المرور",
+    "captcha": "رمز التحقق",
+    "usernamePlaceholder": "اختر اسم المستخدم",
+    "emailPlaceholder": "example{'@'}email.com",
+    "passwordPlaceholder": "••••••••",
+    "captchaPlaceholder": "أدخل الرمز",
+    "usernameHint": "4-16 حرف، أرقام وحروف فقط",
+    "passwordStrength": "قوة كلمة المرور:",
+    "passwordStrengthWeak": "ضعيفة",
+    "passwordStrengthMedium": "متوسطة",
+    "passwordStrengthGood": "جيدة",
+    "passwordStrengthStrong": "قوية",
+    "agreeToTerms": "أوافق على",
+    "termsOfService": "شروط الخدمة",
+    "and": "و",
+    "privacyPolicy": "سياسة الخصوصية",
+    "newsletter": "الاشتراك في النشرة الإخبارية",
+    "createAccountBtn": "إنشاء حساب",
+    "alreadyHaveAccount": "لديك حساب بالفعل؟",
+    "loginHere": "سجل دخولك هنا",
+    "successTitle": "تم التسجيل بنجاح!",
+    "successMessage": "تم إنشاء حسابك. يمكنك الآن الانضمام للمغامرة.",
+    "goToLogin": "الذهاب للدخول",
+    "redirectHint": "توجيه للدخول خلال 3 ثواني...",
+    "communityTitle": "انضم لمجتمعنا",
+    "benefits": {
+      "secureAccount": {
+        "title": "حساب آمن",
+        "description": "بياناتك محمية بتشفير متقدم"
+      },
+      "exclusiveRewards": {
+        "title": "مكافآت حصرية",
+        "description": "احصل على مكافآت ترحيبية وأدوات بداية"
+      },
+      "activeCommunity": {
+        "title": "مجتمع نشط",
+        "description": "انضم لآلاف اللاعبين في مغامرات ملحمية"
+      },
+      "support": {
+        "title": "دعم 24/7",
+        "description": "فريقنا جاهز للمساعدة دائماً"
+      }
+    },
+    "errors": {
+      "passwordMismatch": "كلمات المرور غير متطابقة!",
+      "registrationFailed": "فشل التسجيل",
+      "serverError": "خطأ أثناء التسجيل",
+      "usernameExists": "اسم المستخدم موجود مسبقاً",
+      "emailExists": "البريد الإلكتروني مسجل مسبقاً",
+      "invalidEmail": "الرجاء إدخال بريد صحيح",
+      "weakPassword": "كلمة المرور ضعيفة جداً",
+      "captchaInvalid": "رمز التحقق غير صحيح"
+    }
+  },
+  "notFound": {
+    "title": "404",
+    "subtitle": "الصفحة غير موجودة",
+    "message": "الصفحة التي تبحث عنها غير موجودة أو تم نقلها.",
+    "backHome": "عودة للرئيسية",
+    "playerTitle": "اللاعب غير موجود",
+    "guildTitle": "الكتيبة غير موجودة",
+    "entityLost": "كيان مفقود",
+    "noRecord": "الأرشيف لا يحتوي على سجل لـ",
+    "defaultMessage": "لم يعثر البحث على نتائج في المخطوطات القديمة.",
+    "returnToCapital": "عودة للعاصمة",
+    "goBack": "رجوع",
+    "pageTitle": "ضائع في طريق الحرير",
+    "pageMessage": "هذا المسار مفقود أو محمي بقوى قديمة.",
+    "returnToHub": "عودة للمركز"
+  },
+  "dashboard": {
+    "welcome": "مرحباً بالعضو",
+    "role": "لاعب",
+    "logout": "خروج",
+    "menu": {
+      "overview": "نظرة عامة",
+      "account": "إعدادات الحساب",
+      "donation": "تبرع",
+      "characters": "شخصيات",
+      "vote": "صوّت للحصول على حرير"
+    },
+    "overview": {
+      "title": "نظرة عامة",
+      "subtitle": "مرحباً بك في مركز القيادة",
+      "silkBalance": "رصيد الحرير",
+      "characters": "الشخصيات",
+      "playTime": "وقت اللعب",
+      "recentActivity": "النشاط الأخير",
+      "noActivity": "لا يوجد نشاط حديث."
+    },
+    "account": {
+      "title": "إعدادات الحساب",
+      "subtitle": "إدارة الأمان والتواصل",
+      "changePassword": "تغيير كلمة المرور",
+      "changeEmail": "تغيير البريد الإلكتروني",
+      "currentPassword": "كلمة المرور الحالية",
+      "newPassword": "كلمة المرور الجديدة",
+      "confirmPassword": "تأكيد كلمة المرور",
+      "newEmail": "البريد الجديد",
+      "confirmEmail": "تأكيد البريد",
+      "verifyPassword": "التحقق من كلمة المرور",
+      "updatePasswordBtn": "تحديث كلمة المرور",
+      "updateEmailBtn": "تحديث البريد",
+      "placeholders": {
+        "currentPassword": "أدخل كلمة المرور الحالية",
+        "newPassword": "أدخل كلمة المرور الجديدة",
+        "confirmPassword": "تأكيد كلمة المرور الجديدة",
+        "newEmail": "new{'@'}example.com",
+        "confirmEmail": "تأكيد البريد الجديد",
+        "verifyPassword": "كلمة المرور الحالية للتحقق"
+      }
+    },
+    "characters": {
+      "title": "شخصياتي",
+      "subtitle": "عرض قائمة الشخصيات والحالة",
+      "loading": "جاري تحميل الشخصيات...",
+      "empty": "لا توجد شخصيات في هذا الحساب.",
+      "level": "مستوى",
+      "lastSeen": "آخر ظهور"
+    },
+    "donation": {
+      "title": "دعم السيرفر",
+      "subtitle": "شراء الحرير لفتح مميزات حصرية",
+      "selectMethod": "اختر طريقة الدفع",
+      "packagesFor": "باقات لـ",
+      "paymentwall": {
+        "title": "دفع آمن",
+        "desc": "تابع للدفع الآمن عبر Paymentwall.",
+        "payBtn": "ادفع عبر Paymentwall"
+      },
+      "epin": {
+        "title": "أدخل تفاصيل E-Pin",
+        "code": "كود E-Pin",
+        "password": "كلمة المرور (اختياري)",
+        "redeemBtn": "استرداد E-Pin"
+      },
+      "bonus": "بوناس",
+      "purchase": "شراء",
+      "empty": "لا توجد طرق تبرع حالياً."
+    },
+    "vote": {
+      "title": "صوّت للحصول على حرير",
+      "subtitle": "صوّت لنا واكسب حرير مجاني",
+      "ready": "جاهز للتصويت",
+      "cooldown": "انتظر التهدئة",
+      "voteNow": "صوّت الآن",
+      "voted": "تم التصويت"
+    },
+    "common": {
+      "comingSoon": "قريباً",
+      "workingHard": "نحن نعمل بجد لجلب هذه الميزة."
+    }
+  },
+  "streams": {
+    "title": "بث مباشر",
+    "subtitle": "شاهد أساطير طريق الحرير وما بعدها",
+    "activeChannels": "القنوات النشطة",
+    "select": "اختر بثاً للمشاهدة",
+    "kickFallback": "قد لا يعمل بث Kick على Localhost.",
+    "watchOnKick": "شاهد على Kick"
+  },
+  "gameFeatures": {
+    "title": "مميزات اللعبة",
+    "description": "اكتشف الأنظمة والميكانيكا الفريدة التي تجعل من Veyra تجربة طريق الحرير المثالية."
+  },
+  "consignment": {
+    "title": "البازار الكبير",
+    "subtitle": "تجارة الشحنات العالمية",
+    "searchPlaceholder": "البحث عن العناصر...",
+    "searchBtn": "بحث",
+    "filters": {
+      "all": "كل الفئات"
+    },
+    "sort": {
+      "newest": "الأحدث",
+      "oldest": "الأقدم",
+      "priceAsc": "السعر: من الأقل للأعلى",
+      "priceDesc": "السعر: من الأعلى للأقل"
+    },
+    "loading": "جاري تحميل العناصر من البازار...",
+    "empty": {
+      "title": "لا توجد عناصر",
+      "description": "البازار فارغ حالياً أو لا توجد عناصر تطابق بحثك."
+    },
+    "item": {
+      "level": "مستوى",
+      "price": "السعر",
+      "endsIn": "ينتهي في:",
+      "expired": "منتهي",
+      "seller": "البائع:"
+    },
+    "time": {
+      "days": "يوم",
+      "hours": "ساعة"
+    }
+  },
+  "fortressWar": {
+    "title": "حرب القلاع",
+    "sidebarTitle": "حرب القلاع",
+    "owner": "المالك:",
+    "tax": "ضريبة",
+    "status": "الحالة",
+    "occupied": "محتلة",
+    "free": "حرة",
+    "unoccupied": "غير محتلة",
+    "loading": "جاري التحميل...",
+    "empty": "لا توجد بيانات عن القلعة."
+  },
+  "veyra": {
+    "nav": {
+      "home": "الرئيسية",
+      "ranking": "التصنيف",
+      "drops": "الدروبات",
+      "download": "التحميل",
+      "news": "الأخبار",
+      "tools": "الأدوات",
+      "info": "معلومات",
+      "uniques": "تتبع اليونيك",
+      "alchemy": "مختبر الألكمي",
+      "compare": "مقارنة اللاعبين",
+      "buildPlanner": "مخطط البيلد",
+      "dropTracker": "تتبع الدروبات",
+      "features": "مميزات السيرفر",
+      "teaser": "الإعلان التشويقي",
+      "search": "بحث",
+      "login": "دخول",
+      "playFree": "العب مجاناً",
+      "register": "حساب جديد",
+      "dashboard": "لوحة التحكم",
+      "resellerPanel": "لوحة الموزع",
+      "adminPanel": "لوحة الإدارة",
+      "signOut": "تسجيل الخروج"
+    },
+    "footer": {
+      "desc": "سيرفر سيلك رود كاب 130 صيني وأوروبي. استمتع بحروب الجوب المتوازنة، حرب القلاع والغيلد، وجرافيك محرك UE 5.8 المتطور.",
+      "realm": "السيرفر",
+      "toolsPortal": "الأدوات والبوابة",
+      "legalSupport": "الدعم والقوانين",
+      "hallOfFame": "لوحة الشرف",
+      "newsUpdates": "الأخبار والتحديثات",
+      "privacy": "سياسة الخصوصية",
+      "terms": "شروط الاستخدام",
+      "refund": "سياسة الاسترداد",
+      "discord": "سيرفر الديسكورد",
+      "tagline": "مصنوع بأسلوب أوبسيديان والذهب الإمبراطوري • بوابة سيلك رود"
+    },
+    "home": {
+      "betaBanner": "البيتا المفتوحة شغالة الآن • كاب 130 صيني / أوروبي",
+      "tagline": "اصنع أسطورتك في الإسكندرية وبغداد وأراضي الأوبسيديان. قتال متوازن بين الصيني والأوروبي، حرب القلاع للغيلدات، وجرافيك UE 5.8.",
+      "playDownload": "العب وحمّل اللعبة",
+      "createAccount": "إنشاء حساب",
+      "openDashboard": "افتح لوحة الحساب",
+      "hallOfFame": "لوحة الشرف",
+      "onlinePlayers": "اللاعبون أونلاين",
+      "totalAccounts": "الحسابات المسجلة",
+      "totalGuilds": "الغيلدات النشطة",
+      "fortressTitle": "سيطرة القلاع",
+      "unoccupied": "غير محتلة",
+      "quickLogin": "دخول سريع",
+      "warriorAccount": "حساب المحارب",
+      "enterPortal": "دخول للبوابة",
+      "forgotPassword": "نسيت كلمة المرور؟",
+      "liveStreams": "البث المباشر",
+      "noStreams": "لا يوجد بث مباشر حالياً.",
+      "latestNews": "آخر الأخبار والتحديثات",
+      "viewAll": "عرض الكل ←",
+      "liveUniqueKills": "قتلات اليونيك المباشرة",
+      "liveFeed": "مباشر",
+      "noUniqueKills": "لم تُسجّل قتلات يونيك بعد. كن أول أسطورة!",
+      "latestSoxDrops": "أحدث دروبات الـ SOX",
+      "hoverStats": "مرّر لعرض الستاتس",
+      "noSoxDrops": "لا توجد دروبات SOX مسجلة حالياً.",
+      "liveCombatFeed": "سجل القتال المباشر",
+      "serverStatus": "حالة السيرفر",
+      "population": "عدد اللاعبين",
+      "nextActivities": "الفعاليات القادمة",
+      "realmRates": "معدلات السيرفر",
+      "levelCap": "الماكس ليفل",
+      "mastery": "الماستري",
+      "races": "الأعراق",
+      "expSp": "الخبرة / SP",
+      "dropRate": "معدل الدروب",
+      "goldRate": "معدل الجولد",
+      "alchemy": "الألكمي",
+      "degree": "الديجري",
+      "imperialSilk": "سيلك إمبراطوري",
+      "silkDesc": "شحن فوري تلقائي عبر Stripe وPayPal وCoinPayments و5 وسائل دفع أخرى.",
+      "buySilk": "اشترِ سيلك الآن"
+    },
+    "ranking": {
+      "eyebrow": "لوحة الشرف",
+      "title": "تصنيفات فيرا",
+      "subtitle": "تابع أقوى اللاعبين والغيلدات وأبطال الصيادين والحرامية وصائدي اليونيك في السيرفر.",
+      "searchPlaceholder": "ابحث عن لاعب أو غيلد...",
+      "entries": "نتيجة",
+      "refresh": "تحديث"
+    },
+    "uniques": {
+      "eyebrow": "قاعة الغنائم المباشرة",
+      "title": "تتبع اليونيك",
+      "subtitle": "متابعة مباشرة لزعماء العالم (اليونيك) وآخر من قتلهم وأفضل صيادي اليونيك في فيرا.",
+      "trackedBosses": "يونيك تحت التتبع",
+      "totalSlays": "إجمالي القتلات",
+      "refresh": "تحديث القائمة",
+      "topHunters": "أفضل صيادي اليونيك",
+      "rosterTitle": "قائمة زعماء العالم",
+      "lastSlayer": "آخر قاتل",
+      "lastSlain": "وقت القتل",
+      "unclaimed": "لم يُقتل بعد",
+      "awaiting": "بانتظار الصيد",
+      "leaderboard": "ترتيب الصيادين",
+      "recentKills": "أحدث قتلات اليونيك",
+      "noHunters": "لا يوجد صيادون في الترتيب بعد.",
+      "noRecentKills": "لا توجد قتلات يونيك مسجلة مؤخراً."
+    },
+    "drops": {
+      "eyebrow": "دليل الغنائم والدروب",
+      "title": "تتبع الدروبات",
+      "subtitle": "اعرف أي وحش يسقط الآيتم الذي تريده، أو افحص جميع دروبات أي وحش أو يونيك مع النسب والكميات.",
+      "mobToItems": "وحش ← دروبات",
+      "itemToMob": "آيتم ← وحوش",
+      "mobPlaceholder": "ابحث باسم الوحش (مثل: Wing, Merikh, Roc, Sphinx)...",
+      "itemPlaceholder": "ابحث باسم الآيتم (مثل: Silk, Elixir, Proof)...",
+      "search": "بحث",
+      "searching": "جارٍ البحث...",
+      "backToMobs": "رجوع للوحوش",
+      "dropsFor": "دروبات",
+      "viewDrops": "عرض الدروب ←",
+      "emptyTitle": "لم يتم العثور على دروبات",
+      "emptyDesc": "جرّب كلمة بحث أوسع أو بدّل وضع البحث.",
+      "promptTitle": "أدخل كلمة بحث",
+      "promptDesc": "اكتشف دروبات الوحوش الحقيقية ومستوياتها ونسب السقوط في فيرا."
+    },
+    "alchemy": {
+      "eyebrow": "المصهر الإمبراطوري",
+      "title": "مختبر ومحاكاة الألكمي",
+      "subtitle": "تفقّد نسب البلس من +1 إلى +15 وقواعد الأحجار وجرّب حظك في محاكي الألكمي التفاعلي.",
+      "simTitle": "محاكي الألكمي التفاعلي",
+      "reset": "إعادة ضبط",
+      "category": "نوع القطعة",
+      "degree": "الديجري"
+    },
+    "download": {
+      "eyebrow": "كلاينت اللعبة",
+      "title": "تحميل فيرا أونلاين",
+      "subtitle": "اختر الرابط المناسب لتحميل كلاينت فيرا كاب 130 وادخل عالم الأوبسيديان.",
+      "downloadNow": "حمّل الآن",
+      "minReq": "أدنى متطلبات التشغيل",
+      "recReq": "المتطلبات الموصى بها (UE 5.8)"
+    },
+    "features": {
+      "eyebrow": "استعراض كاب 130 صيني / أوروبي",
+      "title": "مميزات فيرا",
+      "subtitle": "تجربة سيلك رود متطورة مصممة للاستمرارية، مع حروب جوب حماسية وجرافيك الجيل الجديد."
+    },
+    "news": {
+      "eyebrow": "السجلات",
+      "title": "الأخبار والتحديثات",
+      "subtitle": "ملاحظات الباتش والفعاليات ومواعيد حرب القلاع وإعلانات فريق فيرا أونلاين."
+    },
+    "auth": {
+      "signInTitle": "تسجيل الدخول",
+      "signInSub": "ادخل إلى بوابة فيرا أونلاين",
+      "createTitle": "إنشاء حساب",
+      "createSub": "انضم إلى فيرا أونلاين — كاب 130 صيني / أوروبي",
+      "username": "اسم المستخدم",
+      "email": "البريد الإلكتروني",
+      "password": "كلمة المرور",
+      "confirmPassword": "تأكيد كلمة المرور",
+      "captcha": "رمز التحقق (CAPTCHA)",
+      "enterPortal": "دخول البوابة",
+      "forgotPassword": "نسيت كلمة المرور؟"
+    },
+    "palette": {
+      "placeholder": "ابحث عن لاعب أو غيلد أو انتقل لصفحة...",
+      "searching": "جارٍ البحث في أرشيف فيرا...",
+      "navigate": "تنقل",
+      "open": "فتح",
+      "toggle": "إظهار/إخفاء"
+    }
+  }
+}

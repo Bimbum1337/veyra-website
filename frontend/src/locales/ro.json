@@ -1,0 +1,612 @@
+﻿{
+    "common": {
+        "welcome": "Bun venit",
+        "login": "Autentificare",
+        "register": "Înregistrare",
+        "logout": "Deconectare",
+        "submit": "Trimite",
+        "cancel": "Anulează",
+        "save": "Salvează",
+        "delete": "Șterge",
+        "edit": "Editează",
+        "close": "Închide",
+        "search": "Caută",
+        "loading": "Se încarcă...",
+        "error": "Eroare",
+        "success": "Succes",
+        "confirm": "Confirmă",
+        "back": "Înapoi",
+        "next": "Următorul",
+        "previous": "Anterior",
+        "home": "Acasă",
+        "dashboard": "Panou",
+        "profile": "Profil",
+        "settings": "Setări",
+        "language": "Limbă",
+        "viewAll": "Vezi Tot",
+        "readMore": "Citește Mai Mult",
+        "learnMore": "Află Mai Multe"
+    },
+    "navigation": {
+        "home": "ACASĂ",
+        "register": "ÎNREGISTRARE",
+        "ranking": "CLASAMENT",
+        "download": "DESCARCĂ",
+        "news": "ȘTIRI",
+        "donate": "DONEAZĂ",
+        "wiki": "WIKI",
+        "forum": "FORUM",
+        "features": "CARACTERISTICI",
+        "gallery": "GALERIE",
+        "discord": "DISCORD",
+        "terms": "TERMENI",
+        "privacy": "CONFIDENȚIALITATE",
+        "refund": "RESTITUIRI",
+        "login_btn": "Autentificare",
+        "welcome_prefix": "Bun venit,",
+        "user_dashboard": "Panou Utilizator",
+        "admin_panel": "Panou Admin",
+        "logout_btn": "Deconectare",
+        "tournament": "TURNEU",
+        "consignment": "CONSIGNAȚIE"
+    },
+    "footer": {
+        "description": "Experimentează călătoria legendară pe Drumul Mătăsii reînviată cu tehnologie modernă și o comunitate pasionată. Alătură-te elitei.",
+        "copyright": "© 2026 Veyra. Toate drepturile rezervate.",
+        "privacyPolicy": "Politica de Confidențialitate",
+        "termsOfService": "Termeni și Condiții",
+        "refundPolicy": "Politica de Restituire",
+        "contact": "Contactează-ne",
+        "aboutUs": "Despre Noi",
+        "support": "Asistență",
+        "community": "COMUNITATE",
+        "gameInfo": "INFO JOC",
+        "legal": "LEGAL",
+        "codedBy": "DEZVOLTAT DE",
+        "rights": "Veyra Online. TOATE DREPTURILE REZERVATE."
+    },
+    "home": {
+        "badge": "Veyra Online • Server Oficial",
+        "downloadNow": "Descarcă Acum",
+        "fullAccess": "Acces Complet",
+        "onlinePlayers": "Jucători Online",
+        "totalAccounts": "Total Conturi",
+        "activeGuilds": "Gilde Active",
+        "latestGlobals": "ULTIMELE MESAJE",
+        "latestNews": "Ultimele Știri",
+        "newsSubtitle": "Rămâi la curent cu Veyra Online",
+        "readFullArticle": "Citește Articolul Complet",
+        "viewAllNews": "Vezi Toate Știrile"
+    },
+    "ranking": {
+        "title": "Sala Faimei",
+        "subtitle": "Cei mai buni războinici de pe Drumul Mătăsii",
+        "player": "Jucător",
+        "guild": "Gildă",
+        "union": "Uniune",
+        "job": "Job",
+        "rank": "Loc",
+        "name": "Nume",
+        "level": "Nivel",
+        "kills": "Ucideri",
+        "deaths": "Morți",
+        "points": "Puncte",
+        "members": "Membri",
+        "master": "Maestru",
+        "noResults": "Niciun rezultat găsit",
+        "searchPlaceholder": "Caută caracter sau gildă...",
+        "filter": "Filtru",
+        "refresh": "Actualizează",
+        "sortBy": "Sortează după",
+        "champion": "CAMPION",
+        "actions": "Acțiuni",
+        "view": "Vezi",
+        "pointsLabels": {
+            "item": "Puncte Item",
+            "level": "Puncte Nivel",
+            "guild": "Puncte Gildă",
+            "elo": "Punctaj ELO",
+            "honor": "Puncte Onoare",
+            "job": "Puncte Job",
+            "default": "Puncte"
+        }
+    },
+    "player": {
+        "details": "Detalii Jucător",
+        "statistics": "Statistici",
+        "equipment": "Echipament",
+        "inventory": "Inventar",
+        "skills": "Abilități",
+        "activeSkills": "Abilități Active",
+        "passiveSkills": "Abilități Pasive",
+        "notFound": "Jucător Negăsit",
+        "notFoundMessage": "Jucătorul căutat nu există în înregistrările noastre.",
+        "backToRanking": "Înapoi la Clasament",
+        "level": "Nivel",
+        "job": "Job",
+        "guild": "Gildă",
+        "kills": "Kills",
+        "deaths": "Deaths",
+        "kdr": "Raport K/D",
+        "gold": "Aur",
+        "silk": "Silk",
+        "str": "STR",
+        "int": "INT",
+        "loading": "Invocare din arhive...",
+        "vitality": "Vitalitate",
+        "attributes": "Atribute",
+        "masteries": "Măiestrii",
+        "logs": {
+            "pvp": "Ultimele Kills PVP",
+            "job": "Ultimele Kills Job",
+            "unique": "Ultimii Unici",
+            "globals": "Ultimele Mesaje",
+            "none": "Nicio înregistrare.",
+            "killedBy": "Ucis de"
+        },
+        "notFoundTitle": "JUCĂTOR NEGĂSIT",
+        "notFoundDesc": "Arhivele nu conțin nicio mențiune despre acest războinic. Poate s-a pierdut în vid sau nu s-a născut încă.",
+        "returnToRanking": "ÎNAPOI LA CLASAMENT",
+        "inventoryTabs": {
+            "equipment": "Echipament",
+            "avatar": "Avatar",
+            "job": "Job"
+        }
+    },
+    "guild": {
+        "details": "Detalii Gildă",
+        "members": "Membri",
+        "master": "Maestru de Gildă",
+        "level": "Nivel Gildă",
+        "points": "Puncte Gildă",
+        "notFound": "Gildă Negăsită",
+        "notFoundMessage": "Gilda căutată nu există.",
+        "backToRanking": "Înapoi la Clasament",
+        "memberList": "Listă Membri",
+        "rank": "Loc",
+        "name": "Nume",
+        "contribution": "Contribuție",
+        "loading": "Consultare Arhive...",
+        "established": "FONDATĂ",
+        "defaultMotto": "Curaj și Onoare înainte de toate.",
+        "stats": {
+            "level": "NIVEL",
+            "members": "MEMBRI",
+            "points": "PUNCTE"
+        },
+        "sidebar": {
+            "leadership": "Conducere",
+            "roleMaster": "Maestru",
+            "territory": "Status Teritoriu",
+            "sovereign": "Stăpânul Actual al Castelului",
+            "independent": "Gildă Independentă",
+            "noTerritory": "Fără teritoriu momentan",
+            "unionTitle": "Alianța Uniunii",
+            "union": "Uniune",
+            "viewAllies": "Vezi Aliați",
+            "enterAlliance": "Intră în Sala Uniunii"
+        },
+        "roster": {
+            "title": "Lista Gildei",
+            "searchPlaceholder": "Caută membri...",
+            "character": "Caracter",
+            "level": "Nivel",
+            "role": "Rol",
+            "status": "Status",
+            "joined": "Alăturat",
+            "empty": "Niciun membru găsit."
+        },
+        "error": {
+            "notFound": "Gildă negăsită",
+            "fetchFailed": "Eroare la preluarea arhivelor."
+        }
+    },
+    "download": {
+        "title": "Descarcă Client Joc",
+        "subtitle": "Începe aventura pe Drumul Mătăsii",
+        "chooseMethod": "Alege metoda de descărcare",
+        "fullClient": "Client Complet",
+        "fullClientDesc": "Instalare completă a jocului",
+        "patcher": "Doar Patcher",
+        "patcherDesc": "Actualizare instalare existentă",
+        "downloadNow": "Descarcă Acum",
+        "systemRequirements": "Cerințe de Sistem",
+        "minimum": "Minim",
+        "recommended": "Recomandat",
+        "os": "Sistem de Operare",
+        "processor": "Procesor",
+        "memory": "Memorie",
+        "graphics": "Grafică",
+        "storage": "Stocare",
+        "installGuide": "Ghid de Instalare",
+        "step1": "Descarcă clientul",
+        "step2": "Extrage fișierele",
+        "step3": "Rulează instalarea",
+        "step4": "Pornește jocul",
+        "stats": {
+            "total": "Total Descărcări",
+            "speed": "Viteză Medie",
+            "rating": "Evaluare Jucători"
+        },
+        "installation": {
+            "title": "Ghid de Instalare",
+            "step1": {
+                "title": "Descarcă Client",
+                "desc": "Alege metoda preferată și salvează fișierul"
+            },
+            "step2": {
+                "title": "Extrage Fișiere",
+                "desc": "Dezarhivează fișierul descărcat în folderul dorit"
+            },
+            "step3": {
+                "title": "Rulează Setup",
+                "desc": "Dublu click pe fișierul setup și urmează instrucțiunile"
+            },
+            "step4": {
+                "title": "Aplică Patch",
+                "desc": "Descarcă și instalează ultimul patch"
+            },
+            "step5": {
+                "title": "Creează Cont",
+                "desc": "Înregistrează-ți contul dacă nu ai deja unul"
+            },
+            "step6": {
+                "title": "Joacă",
+                "desc": "Pornește jocul, autentifică-te și începe aventura!"
+            }
+        },
+        "faq": {
+            "title": "Întrebări Frecvente (FAQ)",
+            "q1": "Este Veyra Online gratuit?",
+            "a1": "Da! Veyra Online este complet gratuit.",
+            "q2": "Unde sunt serverele?",
+            "a2": "Serverele noastre sunt în Europa (EU) și Elveția (CH).",
+            "q3": "Pot juca pe Mac sau Linux?",
+            "a3": "Jocul suportă momentan doar Windows.",
+            "q4": "Cât durează descărcarea?",
+            "a4": "Depinde de viteza ta, de obicei 10-15 minute.",
+            "q5": "Trebuie să descarc patch-uri separat?",
+            "a5": "Dacă descarci Clientul Complet, toate patch-urile sunt incluse.",
+            "q6": "Există versiune mobilă?",
+            "a6": "Momentan este disponibil doar pentru PC."
+        }
+    },
+    "news": {
+        "title": "Ultimele Știri",
+        "subtitle": "Rămâi informat despre anunțuri",
+        "readMore": "Citește Articolul Complet",
+        "readMoreBtn": "CITEȘTE MAI MULT",
+        "postedBy": "Postat de",
+        "on": "pe",
+        "category": "Categorie",
+        "tags": "Etichete",
+        "relatedNews": "Știri Asociate",
+        "backToNews": "Înapoi la Știri",
+        "noNews": "Nicio știre",
+        "noNewsDesc": "Nu am găsit știri care să corespundă.",
+        "featured": "RECOMANDAT",
+        "readUpdates": "CITEȘTE ACTUALIZĂRI",
+        "searchPlaceholder": "Caută știri...",
+        "recently": "Recent",
+        "all": "Toate"
+    },
+    "teaser": {
+        "title": "Veyra Online",
+        "subtitle": "LEGENDA SE ÎNTOARCE",
+        "grandOpening": "MAREA DESCHIDERE",
+        "days": "ZILE",
+        "hours": "ORE",
+        "mins": "MIN",
+        "secs": "SEC",
+        "notifyMe": "ANUNȚĂ-MĂ",
+        "emailPlaceholder": "Introdu email-ul tău"
+    },
+    "widgets": {
+        "serverStatus": {
+            "title": "Status Server",
+            "online": "Online",
+            "offline": "Offline",
+            "players": "Jucători Online",
+            "uptime": "Timp de Funcționare"
+        },
+        "eventSchedule": {
+            "title": "Program Evenimente",
+            "noEvents": "Niciun eveniment viitor",
+            "startsIn": "Începe în",
+            "ongoing": "În desfășurare",
+            "ended": "Încheiat"
+        },
+        "jobStats": {
+            "title": "Statistici Job",
+            "total": "Total",
+            "hunter": "Vânător",
+            "thief": "Hoț",
+            "trader": "Negustor"
+        },
+        "ranking": {
+            "title": "Top Jucători",
+            "viewAll": "Vezi Toate Clasamentele",
+            "player": "JUCĂTOR",
+            "guild": "GILDĂ",
+            "pts": "pct"
+        },
+        "killsLog": {
+            "title": "Ucideri Recente",
+            "pvp": "Ucideri PVP",
+            "job": "Ucideri Job",
+            "noKills": "Fără ucideri recente"
+        },
+        "uniqueHistory": {
+            "title": "Istoric Unici",
+            "killed": "a ucis",
+            "by": "de",
+            "noHistory": "Fără istoric recent",
+            "killedBy": "Ucis de:"
+        },
+        "soxLog": {
+            "title": "Drop-uri SoX",
+            "noDrops": "Fără drop-uri",
+            "found": "A găsit"
+        },
+        "discord": {
+            "title": "Alătură-te Discord",
+            "members": "Membri",
+            "online": "Online",
+            "joinNow": "Intră Acum"
+        },
+        "streams": {
+            "title": "Stream-uri Live",
+            "noStreams": "Fără stream-uri active",
+            "watching": "vizionează"
+        }
+    },
+    "login": {
+        "title": "Bine ai Revenit",
+        "subtitle": "Autentifică-te pentru a continua aventura",
+        "username": "Nume Utilizator",
+        "password": "Parolă",
+        "captcha": "Cod Verificare",
+        "captchaPlaceholder": "Introdu codul",
+        "usernamePlaceholder": "Numele tău de utilizator",
+        "passwordPlaceholder": "Parola ta",
+        "signIn": "Intră",
+        "authenticating": "Se autentifică...",
+        "noAccount": "Nu ai cont?",
+        "createAccount": "Creează Cont",
+        "portalTitle": "Portal Veyra",
+        "benefits": {
+            "manageAccount": {
+                "title": "Gestionează Cont",
+                "description": "Actualizează profil și securitate"
+            },
+            "viewRankings": {
+                "title": "Vezi Clasamente",
+                "description": "Verifică-ți poziția"
+            },
+            "gameLogs": {
+                "title": "Jurnale Joc",
+                "description": "Urmărește istoricul de conectare"
+            }
+        },
+        "errors": {
+            "loginFailed": "Autentificare Eșuată",
+            "serverError": "Eroare conexiune server",
+            "invalidCredentials": "Nume sau parolă invalide",
+            "captchaRequired": "Te rugăm introdu codul"
+        }
+    },
+    "register": {
+        "title": "Creează Cont",
+        "subtitle": "Alătură-te aventurii",
+        "username": "Nume Utilizator",
+        "email": "Adresă Email",
+        "password": "Parolă",
+        "confirmPassword": "Confirmă Parola",
+        "captcha": "Cod Verificare",
+        "usernamePlaceholder": "Alege nume utilizator",
+        "emailPlaceholder": "emailul.tau{'@'}exemplu.com",
+        "passwordPlaceholder": "••••••••",
+        "captchaPlaceholder": "Introdu cod",
+        "usernameHint": "4-16 caractere, alfanumeric",
+        "passwordStrength": "Putere parolă:",
+        "passwordStrengthWeak": "Slabă",
+        "passwordStrengthMedium": "Medie",
+        "passwordStrengthGood": "Bună",
+        "passwordStrengthStrong": "Puternică",
+        "agreeToTerms": "Sunt de acord cu",
+        "termsOfService": "Termenii",
+        "and": "și",
+        "privacyPolicy": "Confidențialitatea",
+        "newsletter": "Abonează-te la newsletter",
+        "createAccountBtn": "Creează Cont",
+        "alreadyHaveAccount": "Ai deja cont?",
+        "loginHere": "Intră aici",
+        "successTitle": "Înregistrare Reușită!",
+        "successMessage": "Contul tău a fost creat.",
+        "goToLogin": "Mergi la Autentificare",
+        "redirectHint": "Redirecționare...",
+        "communityTitle": "Alătură-te Comunității",
+        "benefits": {
+            "secureAccount": {
+                "title": "Cont Securizat",
+                "description": "Datele tale sunt protejate"
+            },
+            "exclusiveRewards": {
+                "title": "Recompense Exclusive",
+                "description": "Primește bonusuri de bun venit"
+            },
+            "activeCommunity": {
+                "title": "Comunitate Activă",
+                "description": "Alătură-te miilor de jucători"
+            },
+            "support": {
+                "title": "Asistență 24/7",
+                "description": "Echipa noastră e gata să ajute"
+            }
+        },
+        "errors": {
+            "passwordMismatch": "Parolele nu se potrivesc!",
+            "registrationFailed": "Înregistrare eșuată",
+            "serverError": "Eroare la înregistrare",
+            "usernameExists": "Utilizatorul există deja",
+            "emailExists": "Email deja înregistrat",
+            "invalidEmail": "Introdu un email valid",
+            "weakPassword": "Parolă prea slabă",
+            "captchaInvalid": "Cod invalid"
+        }
+    },
+    "notFound": {
+        "title": "404",
+        "subtitle": "Pagină Negăsită",
+        "message": "Pagina căutată nu există.",
+        "backHome": "Înapoi Acasă",
+        "playerTitle": "Jucător Negăsit",
+        "guildTitle": "Gildă Negăsită",
+        "entityLost": "Entitate Pierdută",
+        "noRecord": "Nicio înregistrare în arhivă pentru",
+        "defaultMessage": "Căutarea nu a dat rezultate.",
+        "returnToCapital": "Înapoi în Capitală",
+        "goBack": "Înapoi",
+        "pageTitle": "Pierdut pe Drum",
+        "pageMessage": "Calea s-a pierdut în nisipurile timpului.",
+        "returnToHub": "Înapoi la Hub"
+    },
+    "dashboard": {
+        "welcome": "Bun venit",
+        "role": "Jucător",
+        "logout": "Ieșire",
+        "menu": {
+            "overview": "General",
+            "account": "Cont",
+            "donation": "Donație",
+            "characters": "Caractere",
+            "vote": "Votează pentru Silk"
+        },
+        "overview": {
+            "title": "General",
+            "subtitle": "Bun venit la centrul de comandă",
+            "silkBalance": "Balanță Silk",
+            "characters": "Caractere",
+            "playTime": "Timp Joc",
+            "recentActivity": "Activitate Recentă",
+            "noActivity": "Fără activitate recentă."
+        },
+        "account": {
+            "title": "Setări Cont",
+            "subtitle": "Gestionează setări",
+            "changePassword": "Schimbă Parola",
+            "changeEmail": "Schimbă Email",
+            "currentPassword": "Parola Curentă",
+            "newPassword": "Parola Nouă",
+            "confirmPassword": "Confirmă Noua",
+            "newEmail": "Email Nou",
+            "confirmEmail": "Confirmă Email",
+            "verifyPassword": "Verifică Parola",
+            "updatePasswordBtn": "Actualizează Parola",
+            "updateEmailBtn": "Actualizează Email",
+            "placeholders": {
+                "currentPassword": "Introdu parola curentă",
+                "newPassword": "Introdu parola nouă",
+                "confirmPassword": "Confirmă parola nouă",
+                "newEmail": "nou{'@'}exemplu.com",
+                "confirmEmail": "Confirmă noul email",
+                "verifyPassword": "Parola curentă pentru verificare"
+            }
+        },
+        "characters": {
+            "title": "Caracterele Mele",
+            "subtitle": "Listă și status",
+            "loading": "Se încarcă...",
+            "empty": "Niciun caracter pe cont.",
+            "level": "NIV.",
+            "lastSeen": "Văzut ultima dată"
+        },
+        "donation": {
+            "title": "Susține Serverul",
+            "subtitle": "Cumpără Silk pentru iteme premium",
+            "selectMethod": "Alege Metoda",
+            "packagesFor": "Pachete pentru",
+            "paymentwall": {
+                "title": "Plată Securizată",
+                "desc": "Continuă cu Paymentwall.",
+                "payBtn": "Plătește cu Paymentwall"
+            },
+            "epin": {
+                "title": "Introdu E-Pin",
+                "code": "Cod E-Pin",
+                "password": "Parolă (Opțional)",
+                "redeemBtn": "Revendică E-Pin"
+            },
+            "bonus": "Bonus",
+            "purchase": "Cumpără",
+            "empty": "Nicio metodă disponibilă."
+        },
+        "vote": {
+            "title": "Votează pentru Silk",
+            "subtitle": "Votează-ne și primește Silk gratuit",
+            "ready": "Gata de vot",
+            "cooldown": "Așteptare",
+            "voteNow": "Votează Acum",
+            "voted": "Votat"
+        },
+        "common": {
+            "comingSoon": "În Curând",
+            "workingHard": "Lucrăm din greu la asta."
+        }
+    },
+    "streams": {
+        "title": "Stream-uri",
+        "subtitle": "Urmărește legende",
+        "activeChannels": "Canale Active",
+        "select": "Alege un stream",
+        "kickFallback": "Stream-ul Kick ar putea să nu se încarce local.",
+        "watchOnKick": "Vizionează pe Kick"
+    },
+    "gameFeatures": {
+        "title": "Caracteristici Joc",
+        "description": "Descoperă sistemele și mecanicile unice care fac din Veyra experiența supremă Silkroad."
+    },
+    "consignment": {
+        "title": "Marele Bazar",
+        "subtitle": "Comerț Global de Consignație",
+        "searchPlaceholder": "Caută obiecte...",
+        "searchBtn": "Caută",
+        "filters": {
+            "all": "Toate Categoriile"
+        },
+        "sort": {
+            "newest": "Cele mai noi",
+            "oldest": "Cele mai vechi",
+            "priceAsc": "Preț: Mic la Mare",
+            "priceDesc": "Preț: Mare la Mic"
+        },
+        "loading": "Se încarcă obiecte din Bazar...",
+        "empty": {
+            "title": "Nu s-au găsit obiecte",
+            "description": "Bazarul este momentan gol sau niciun obiect nu corespunde căutării."
+        },
+        "item": {
+            "level": "Niv.",
+            "price": "Preț",
+            "endsIn": "Expiră în:",
+            "expired": "Expirat",
+            "seller": "Vânzător:"
+        },
+        "time": {
+            "days": "z",
+            "hours": "o"
+        }
+    },
+    "fortressWar": {
+        "title": "Războiul Cetății",
+        "sidebarTitle": "RĂZBOI CETATE",
+        "owner": "Proprietar:",
+        "tax": "Taxă",
+        "status": "Stare",
+        "occupied": "Ocupat",
+        "free": "Liber",
+        "unoccupied": "Neocupat",
+        "loading": "Se încarcă...",
+        "empty": "Nu există date despre cetate."
+    }
+}

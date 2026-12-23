@@ -1,0 +1,785 @@
+{
+  "common": {
+    "welcome": "Chào mừng",
+    "login": "Đăng nhập",
+    "register": "Đăng ký",
+    "logout": "Đăng xuất",
+    "submit": "Gửi",
+    "cancel": "Hủy",
+    "save": "Lưu",
+    "delete": "Xóa",
+    "edit": "Sửa",
+    "close": "Đóng",
+    "search": "Tìm kiếm",
+    "loading": "Đang tải...",
+    "error": "Lỗi",
+    "success": "Thành công",
+    "confirm": "Xác nhận",
+    "back": "Quay lại",
+    "next": "Tiếp theo",
+    "previous": "Trước",
+    "home": "Trang chủ",
+    "dashboard": "Bảng điều khiển",
+    "profile": "Hồ sơ",
+    "settings": "Cài đặt",
+    "language": "Ngôn ngữ",
+    "viewAll": "Xem tất cả",
+    "readMore": "Đọc thêm",
+    "learnMore": "Tìm hiểu thêm"
+  },
+  "navigation": {
+    "home": "TRANG CHỦ",
+    "register": "ĐĂNG KÝ",
+    "ranking": "XẾP HẠNG",
+    "download": "TẢI GAME",
+    "news": "TIN TỨC",
+    "donate": "NẠP THẺ",
+    "wiki": "WIKI",
+    "forum": "DIỄN ĐÀN",
+    "features": "TÍNH NĂNG",
+    "gallery": "THƯ VIỆN",
+    "discord": "DISCORD",
+    "terms": "ĐIỀU KHOẢN",
+    "privacy": "BẢO MẬT",
+    "refund": "HOÀN TIỀN",
+    "login_btn": "Đăng Nhập",
+    "welcome_prefix": "Xin chào,",
+    "user_dashboard": "Bảng Điều Khiển",
+    "admin_panel": "Bảng Quản Trị",
+    "logout_btn": "Đăng Xuất",
+    "tournament": "GIẢI ĐẤU",
+    "consignment": "KÝ GỬI"
+  },
+  "footer": {
+    "description": "Trải nghiệm hành trình Con Đường Tơ Lụa huyền thoại được tái hiện với công nghệ hiện đại và cộng đồng nhiệt huyết. Gia nhập giới tinh hoa.",
+    "copyright": "© 2026 Veyra. Bảo lưu mọi quyền.",
+    "privacyPolicy": "Chính sách Bảo mật",
+    "termsOfService": "Điều khoản Dịch vụ",
+    "refundPolicy": "Chính sách Hoàn tiền",
+    "contact": "Liên hệ",
+    "aboutUs": "Về chúng tôi",
+    "support": "Hỗ trợ",
+    "community": "CỘNG ĐỒNG",
+    "gameInfo": "THÔNG TIN GAME",
+    "legal": "PHÁP LÝ",
+    "codedBy": "PHÁT TRIỂN BỞI",
+    "rights": "Veyra Online. BẢO LƯU MỌI QUYỀN."
+  },
+  "home": {
+    "badge": "Veyra Online • Máy chủ Chính thức",
+    "downloadNow": "Tải Ngay",
+    "fullAccess": "Truy cập đầy đủ",
+    "onlinePlayers": "Người chơi Online",
+    "totalAccounts": "Tổng tài khoản",
+    "activeGuilds": "Bang hội hoạt động",
+    "latestGlobals": "THÔNG BÁO MỚI",
+    "latestNews": "Tin tức mới nhất",
+    "newsSubtitle": "Cập nhật thông tin về Veyra Online",
+    "readFullArticle": "Đọc toàn bộ",
+    "viewAllNews": "Xem tất cả tin tức"
+  },
+  "ranking": {
+    "title": "Đại Sảnh Danh Vọng",
+    "subtitle": "Những chiến binh hàng đầu Con Đường Tơ Lụa",
+    "player": "Người chơi",
+    "guild": "Bang hội",
+    "union": "Liên minh",
+    "job": "Nghề nghiệp",
+    "rank": "Hạng",
+    "name": "Tên",
+    "level": "Cấp độ",
+    "kills": "Giết",
+    "deaths": "Chết",
+    "points": "Điểm",
+    "members": "Thành viên",
+    "master": "Bang chủ",
+    "noResults": "Không tìm thấy kết quả",
+    "searchPlaceholder": "Tìm nhân vật hoặc bang hội...",
+    "filter": "Bộ lọc",
+    "refresh": "Làm mới",
+    "sortBy": "Sắp xếp theo",
+    "champion": "VÔ ĐỊCH",
+    "actions": "Hành động",
+    "view": "Xem",
+    "pointsLabels": {
+      "item": "Điểm Trang bị",
+      "level": "Điểm Cấp độ",
+      "guild": "Điểm Bang hội",
+      "elo": "Điểm ELO",
+      "honor": "Điểm Danh dự",
+      "job": "Điểm Nghề",
+      "default": "Điểm"
+    }
+  },
+  "player": {
+    "details": "Chi tiết Người chơi",
+    "statistics": "Thống kê",
+    "equipment": "Trang bị",
+    "inventory": "Túi đồ",
+    "skills": "Kỹ năng",
+    "activeSkills": "Kỹ năng Chủ động",
+    "passiveSkills": "Kỹ năng Bị động",
+    "notFound": "Không tìm thấy Người chơi",
+    "notFoundMessage": "Người chơi bạn tìm kiếm không tồn tại trong hệ thống.",
+    "backToRanking": "Quay lại Bảng xếp hạng",
+    "level": "Cấp",
+    "job": "Nghề",
+    "guild": "Bang",
+    "kills": "Giết",
+    "deaths": "Chết",
+    "kdr": "Tỷ lệ K/D",
+    "gold": "Vàng",
+    "silk": "Silk",
+    "str": "Sức mạnh",
+    "int": "Trí tuệ",
+    "loading": "Đang triệu hồi từ kho lưu trữ...",
+    "vitality": "Sinh lực",
+    "attributes": "Chỉ số",
+    "masteries": "Tuyệt kỹ",
+    "logs": {
+      "pvp": "Giết PVP gần đây",
+      "job": "Giết Nghề gần đây",
+      "unique": "Giết Boss gần đây",
+      "globals": "Thông báo gần đây",
+      "none": "Không có dữ liệu.",
+      "killedBy": "Bị giết bởi"
+    },
+    "notFoundTitle": "NGƯỜI CHƠI KHÔNG TỒN TẠI",
+    "notFoundDesc": "Không tìm thấy hồ sơ của chiến binh này. Có thể họ đã lạc vào hư không hoặc chưa từng sinh ra.",
+    "returnToRanking": "QUAY LẠI BXH",
+    "inventoryTabs": {
+      "equipment": "Trang bị",
+      "avatar": "Thời trang",
+      "job": "Đồ Nghề"
+    }
+  },
+  "guild": {
+    "details": "Chi tiết Bang hội",
+    "members": "Thành viên",
+    "master": "Bang chủ",
+    "level": "Cấp Bang",
+    "points": "Điểm Bang",
+    "notFound": "Không tìm thấy Bang hội",
+    "notFoundMessage": "Bang hội bạn tìm kiếm không tồn tại.",
+    "backToRanking": "Quay lại Bảng xếp hạng",
+    "memberList": "Danh sách Thành viên",
+    "rank": "Hạng",
+    "name": "Tên",
+    "contribution": "Cống hiến",
+    "loading": "Đang tra cứu hồ sơ...",
+    "established": "THÀNH LẬP",
+    "defaultMotto": "Dũng cảm và Danh dự trên hết.",
+    "stats": {
+      "level": "CẤP ĐỘ",
+      "members": "THÀNH VIÊN",
+      "points": "ĐIỂM SỐ"
+    },
+    "sidebar": {
+      "leadership": "Lãnh đạo",
+      "roleMaster": "Bang chủ",
+      "territory": "Lãnh thổ",
+      "sovereign": "Chủ thành hiện tại",
+      "independent": "Bang hội Tự do",
+      "noTerritory": "Hiện chưa chiếm lãnh thổ",
+      "unionTitle": "Liên minh",
+      "union": "Liên minh",
+      "viewAllies": "Xem Đồng minh",
+      "enterAlliance": "Vào Sảnh Liên minh"
+    },
+    "roster": {
+      "title": "Danh sách Bang hội",
+      "searchPlaceholder": "Tìm thành viên...",
+      "character": "Nhân vật",
+      "level": "Cấp",
+      "role": "Chức vụ",
+      "status": "Trạng thái",
+      "joined": "Gia nhập",
+      "empty": "Không có thành viên phù hợp."
+    },
+    "error": {
+      "notFound": "Không tìm thấy Bang hội",
+      "fetchFailed": "Lỗi khi tải dữ liệu."
+    }
+  },
+  "download": {
+    "title": "Tải Client Game",
+    "subtitle": "Bắt đầu cuộc phiêu lưu Con Đường Tơ Lụa",
+    "chooseMethod": "Chọn phương thức tải",
+    "fullClient": "Client Đầy đủ",
+    "fullClientDesc": "Bộ cài đặt game hoàn chỉnh",
+    "patcher": "Chỉ Patch",
+    "patcherDesc": "Cập nhật phiên bản hiện có",
+    "downloadNow": "Tải Ngay",
+    "systemRequirements": "Cấu hình Yêu cầu",
+    "minimum": "Tối thiểu",
+    "recommended": "Đề nghị",
+    "os": "Hệ điều hành",
+    "processor": "Vi xử lý",
+    "memory": "RAM",
+    "graphics": "Đồ họa",
+    "storage": "Ổ cứng",
+    "installGuide": "Hướng dẫn Cài đặt",
+    "step1": "Tải client",
+    "step2": "Giải nén",
+    "step3": "Chạy cài đặt",
+    "step4": "Vào game",
+    "stats": {
+      "total": "Tổng lượt tải",
+      "speed": "Tốc độ trung bình",
+      "rating": "Đánh giá"
+    },
+    "installation": {
+      "title": "Hướng dẫn Cài đặt",
+      "step1": {
+        "title": "Tải Client",
+        "desc": "Chọn link tải phù hợp và lưu về máy"
+      },
+      "step2": {
+        "title": "Giải nén File",
+        "desc": "Giải nén file vừa tải vào thư mục mong muốn"
+      },
+      "step3": {
+        "title": "Chạy Setup",
+        "desc": "Chạy file cài đặt và làm theo hướng dẫn"
+      },
+      "step4": {
+        "title": "Cập nhật Patch",
+        "desc": "Tải và cài đặt bản cập nhật mới nhất"
+      },
+      "step5": {
+        "title": "Tạo Tài khoản",
+        "desc": "Đăng ký tài khoản nếu bạn chưa có"
+      },
+      "step6": {
+        "title": "Chơi Game",
+        "desc": "Mở game, đăng nhập và bắt đầu!"
+      }
+    },
+    "faq": {
+      "title": "Câu hỏi thường gặp (FAQ)",
+      "q1": "Veyra Online có miễn phí không?",
+      "a1": "Có! Veyra Online hoàn toàn miễn phí.",
+      "q2": "Máy chủ đặt ở đâu?",
+      "a2": "Máy chủ của chúng tôi đặt tại Châu Âu (EU) và Thụy Sĩ (CH).",
+      "q3": "Tôi có thể chơi trên Mac hay Linux không?",
+      "a3": "Hiện tại game chỉ hỗ trợ Windows.",
+      "q4": "Tải game mất bao lâu?",
+      "a4": "Tùy thuộc vào mạng của bạn, thường mất 10-15 phút.",
+      "q5": "Có cần tải patch riêng không?",
+      "a5": "Nếu tải Full Client thì đã bao gồm mọi patch.",
+      "q6": "Có bản mobile không?",
+      "a6": "Hiện tại chỉ có phiên bản PC."
+    }
+  },
+  "news": {
+    "title": "Tin tức Mới nhất",
+    "subtitle": "Theo dõi thông báo và sự kiện",
+    "readMore": "Đọc toàn bộ",
+    "readMoreBtn": "XEM THÊM",
+    "postedBy": "Đăng bởi",
+    "on": "vào",
+    "category": "Danh mục",
+    "tags": "Thẻ",
+    "relatedNews": "Tin liên quan",
+    "backToNews": "Quay lại Tin tức",
+    "noNews": "Không có tin tức",
+    "noNewsDesc": "Không tìm thấy tin tức nào phù hợp.",
+    "featured": "NỔI BẬT",
+    "readUpdates": "XEM CẬP NHẬT",
+    "searchPlaceholder": "Tìm tin tức...",
+    "recently": "Gần đây",
+    "all": "Tất cả"
+  },
+  "teaser": {
+    "title": "Veyra Online",
+    "subtitle": "HUYỀN THOẠI TRỞ LẠI",
+    "grandOpening": "KHAI MỞ CHÍNH THỨC",
+    "days": "NGÀY",
+    "hours": "GIỜ",
+    "mins": "PHÚT",
+    "secs": "GIÂY",
+    "notifyMe": "THÔNG BÁO TÔI",
+    "emailPlaceholder": "Nhập email của bạn"
+  },
+  "widgets": {
+    "serverStatus": {
+      "title": "Trạng thái Server",
+      "online": "Online",
+      "offline": "Bảo trì",
+      "players": "Người chơi",
+      "uptime": "Hoạt động"
+    },
+    "eventSchedule": {
+      "title": "Lịch sự kiện",
+      "noEvents": "Không có sự kiện sắp tới",
+      "startsIn": "Bắt đầu trong",
+      "ongoing": "Đang diễn ra",
+      "ended": "Đã kết thúc"
+    },
+    "jobStats": {
+      "title": "Thống kê Nghề",
+      "total": "Tổng",
+      "hunter": "Thợ săn",
+      "thief": "Đạo tặc",
+      "trader": "Thương nhân"
+    },
+    "ranking": {
+      "title": "Top cao thủ",
+      "viewAll": "Xem tất cả",
+      "player": "NGƯỜI CHƠI",
+      "guild": "BANG HỘI",
+      "pts": "điểm"
+    },
+    "killsLog": {
+      "title": "Giết gần đây",
+      "pvp": "Giết PVP",
+      "job": "Giết Nghề",
+      "noKills": "Chưa có dữ liệu"
+    },
+    "uniqueHistory": {
+      "title": "Lịch sử Boss",
+      "killed": "đã giết",
+      "by": "bởi",
+      "noHistory": "Chưa có dữ liệu",
+      "killedBy": "Giết bởi:"
+    },
+    "soxLog": {
+      "title": "Rơi đồ SoX",
+      "noDrops": "Chưa có đồ rơi",
+      "found": "Tìm thấy"
+    },
+    "discord": {
+      "title": "Tham gia Discord",
+      "members": "Thành viên",
+      "online": "Online",
+      "joinNow": "Tham gia ngay"
+    },
+    "streams": {
+      "title": "Livestream",
+      "noStreams": "Không có stream",
+      "watching": "người xem"
+    }
+  },
+  "login": {
+    "title": "Chào mừng trở lại",
+    "subtitle": "Đăng nhập để tiếp tục hành trình",
+    "username": "Tên đăng nhập",
+    "password": "Mật khẩu",
+    "captcha": "Mã xác nhận",
+    "captchaPlaceholder": "Nhập mã",
+    "usernamePlaceholder": "Tên đăng nhập của bạn",
+    "passwordPlaceholder": "Mật khẩu của bạn",
+    "signIn": "Đăng nhập",
+    "authenticating": "Đang xác thực...",
+    "noAccount": "Chưa có tài khoản?",
+    "createAccount": "Tạo tài khoản",
+    "portalTitle": "Cổng Veyra",
+    "benefits": {
+      "manageAccount": {
+        "title": "Quản lý Tài khoản",
+        "description": "Cập nhật hồ sơ và bảo mật"
+      },
+      "viewRankings": {
+        "title": "Xem Xếp hạng",
+        "description": "Kiểm tra vị trí của bạn"
+      },
+      "gameLogs": {
+        "title": "Nhật ký Game",
+        "description": "Theo dõi lịch sử hoạt động"
+      }
+    },
+    "errors": {
+      "loginFailed": "Đăng nhập thất bại",
+      "serverError": "Lỗi kết nối máy chủ",
+      "invalidCredentials": "Sai tên đăng nhập hoặc mật khẩu",
+      "captchaRequired": "Vui lòng nhập mã xác nhận"
+    }
+  },
+  "register": {
+    "title": "Tạo Tài khoản",
+    "subtitle": "Gia nhập cuộc phiêu lưu",
+    "username": "Tên đăng nhập",
+    "email": "Email",
+    "password": "Mật khẩu",
+    "confirmPassword": "Nhập lại Mật khẩu",
+    "captcha": "Mã xác nhận",
+    "usernamePlaceholder": "Chọn tên đăng nhập",
+    "emailPlaceholder": "email{'@'}example.com",
+    "passwordPlaceholder": "••••••••",
+    "captchaPlaceholder": "Nhập mã",
+    "usernameHint": "4-16 ký tự, chữ và số",
+    "passwordStrength": "Độ mạnh:",
+    "passwordStrengthWeak": "Yếu",
+    "passwordStrengthMedium": "Trung bình",
+    "passwordStrengthGood": "Tốt",
+    "passwordStrengthStrong": "Mạnh",
+    "agreeToTerms": "Tôi đồng ý với",
+    "termsOfService": "Điều khoản",
+    "and": "và",
+    "privacyPolicy": "Chính sách",
+    "newsletter": "Đăng ký nhận tin",
+    "createAccountBtn": "Đăng ký",
+    "alreadyHaveAccount": "Đã có tài khoản?",
+    "loginHere": "Đăng nhập",
+    "successTitle": "Đăng ký thành công!",
+    "successMessage": "Tài khoản của bạn đã được tạo.",
+    "goToLogin": "Đến Đăng nhập",
+    "redirectHint": "Đang chuyển hướng...",
+    "communityTitle": "Tham gia Cộng đồng",
+    "benefits": {
+      "secureAccount": {
+        "title": "Bảo mật",
+        "description": "Dữ liệu được bảo vệ an toàn"
+      },
+      "exclusiveRewards": {
+        "title": "Quà tặng",
+        "description": "Nhận quà tân thủ"
+      },
+      "activeCommunity": {
+        "title": "Cộng đồng lớn",
+        "description": "Hàng ngàn người chơi"
+      },
+      "support": {
+        "title": "Hỗ trợ 24/7",
+        "description": "Luôn sẵn sàng giúp đỡ"
+      }
+    },
+    "errors": {
+      "passwordMismatch": "Mật khẩu không khớp!",
+      "registrationFailed": "Đăng ký thất bại",
+      "serverError": "Lỗi máy chủ",
+      "usernameExists": "Tên đăng nhập đã tồn tại",
+      "emailExists": "Email đã được sử dụng",
+      "invalidEmail": "Email không hợp lệ",
+      "weakPassword": "Mật khẩu quá yếu",
+      "captchaInvalid": "Sai mã xác nhận"
+    }
+  },
+  "notFound": {
+    "title": "404",
+    "subtitle": "Không tìm thấy trang",
+    "message": "Trang bạn tìm kiếm không tồn tại.",
+    "backHome": "Về Trang chủ",
+    "playerTitle": "Không tìm thấy người chơi",
+    "guildTitle": "Không tìm thấy bang hội",
+    "entityLost": "Dữ liệu thất lạc",
+    "noRecord": "Không có hồ sơ nào về",
+    "defaultMessage": "Tìm kiếm không trả về kết quả.",
+    "returnToCapital": "Về Thành chính",
+    "goBack": "Quay lại",
+    "pageTitle": "Lạc lối",
+    "pageMessage": "Con đường đã bị vùi lấp trong cát bụi thời gian.",
+    "returnToHub": "Về Trung tâm"
+  },
+  "dashboard": {
+    "welcome": "Xin chào",
+    "role": "Người chơi",
+    "logout": "Thoát",
+    "menu": {
+      "overview": "Tổng quan",
+      "account": "Tài khoản",
+      "donation": "Nạp thẻ",
+      "characters": "Nhân vật",
+      "vote": "Bình chọn"
+    },
+    "overview": {
+      "title": "Tổng quan",
+      "subtitle": "Chào mừng đến bảng điều khiển",
+      "silkBalance": "Số dư Silk",
+      "characters": "Nhân vật",
+      "playTime": "Giờ chơi",
+      "recentActivity": "Hoạt động gần đây",
+      "noActivity": "Chưa có hoạt động."
+    },
+    "account": {
+      "title": "Cài đặt Tài khoản",
+      "subtitle": "Quản lý bảo mật",
+      "changePassword": "Đổi mật khẩu",
+      "changeEmail": "Đổi Email",
+      "currentPassword": "Mật khẩu hiện tại",
+      "newPassword": "Mật khẩu mới",
+      "confirmPassword": "Xác nhận mật khẩu",
+      "newEmail": "Email mới",
+      "confirmEmail": "Xác nhận Email",
+      "verifyPassword": "Xác thực mật khẩu",
+      "updatePasswordBtn": "Cập nhật mật khẩu",
+      "updateEmailBtn": "Cập nhật Email",
+      "placeholders": {
+        "currentPassword": "Nhập mật khẩu hiện tại",
+        "newPassword": "Nhập mật khẩu mới",
+        "confirmPassword": "Nhập lại mật khẩu mới",
+        "newEmail": "email.moi{'@'}example.com",
+        "confirmEmail": "Nhập lại email mới",
+        "verifyPassword": "Mật khẩu hiện tại để xác thực"
+      }
+    },
+    "characters": {
+      "title": "Nhân vật của tôi",
+      "subtitle": "Danh sách và trạng thái",
+      "loading": "Đang tải...",
+      "empty": "Không có nhân vật nào.",
+      "level": "Cấp",
+      "lastSeen": "Đăng nhập lần cuối"
+    },
+    "donation": {
+      "title": "Ủng hộ Server",
+      "subtitle": "Mua Silk để mua vật phẩm hỗ trợ",
+      "selectMethod": "Chọn phương thức",
+      "packagesFor": "Gói cho",
+      "paymentwall": {
+        "title": "Thanh toán An toàn",
+        "desc": "Thanh toán qua Paymentwall.",
+        "payBtn": "Thanh toán với Paymentwall"
+      },
+      "epin": {
+        "title": "Nhập mã E-Pin",
+        "code": "Mã E-Pin",
+        "password": "Mật khẩu (Tùy chọn)",
+        "redeemBtn": "Nạp E-Pin"
+      },
+      "bonus": "Tặng thêm",
+      "purchase": "Mua",
+      "empty": "Không có phương thức thanh toán."
+    },
+    "vote": {
+      "title": "Bình chọn nhận Silk",
+      "subtitle": "Bình chọn và nhận Silk miễn phí",
+      "ready": "Sẵn sàng",
+      "cooldown": "Chờ",
+      "voteNow": "Bình chọn ngay",
+      "voted": "Đã bình chọn"
+    },
+    "common": {
+      "comingSoon": "Sắp ra mắt",
+      "workingHard": "Chúng tôi đang phát triển tính năng này."
+    }
+  },
+  "streams": {
+    "title": "Stream",
+    "subtitle": "Xem các huyền thoại",
+    "activeChannels": "Kênh đang hoạt động",
+    "select": "Chọn kênh",
+    "kickFallback": "Stream Kick có thể không tải được.",
+    "watchOnKick": "Xem trên Kick"
+  },
+  "gameFeatures": {
+    "title": "Tính năng Game",
+    "description": "Khám phá các hệ thống và cơ chế độc đáo khiến Veyra trở thành trải nghiệm Silkroad tuyệt đỉnh."
+  },
+  "consignment": {
+    "title": "Khu Chợ Lớn",
+    "subtitle": "Giao dịch Ký gửi Toàn cầu",
+    "searchPlaceholder": "Tìm kiếm vật phẩm...",
+    "searchBtn": "Tìm kiếm",
+    "filters": {
+      "all": "Tất cả Danh mục"
+    },
+    "sort": {
+      "newest": "Mới nhất",
+      "oldest": "Cũ nhất",
+      "priceAsc": "Giá: Thấp đến Cao",
+      "priceDesc": "Giá: Cao đến Thấp"
+    },
+    "loading": "Đang tải vật phẩm từ Chợ...",
+    "empty": {
+      "title": "Không tìm thấy vật phẩm",
+      "description": "Chợ hiện đang trống hoặc không có vật phẩm nào phù hợp với tìm kiếm của bạn."
+    },
+    "item": {
+      "level": "Cấp",
+      "price": "Giá",
+      "endsIn": "Kết thúc trong:",
+      "expired": "Đã hết hạn",
+      "seller": "Người bán:"
+    },
+    "time": {
+      "days": "n",
+      "hours": "g"
+    }
+  },
+  "fortressWar": {
+    "title": "Công Thành Chiến",
+    "sidebarTitle": "CÔNG THÀNH CHIẾN",
+    "owner": "Chủ sở hữu:",
+    "tax": "Thuế",
+    "status": "Trạng thái",
+    "occupied": "Đã chiếm",
+    "free": "Tự do",
+    "unoccupied": "Chưa chiếm",
+    "loading": "Đang tải...",
+    "empty": "Không có dữ liệu công thành."
+  },
+  "veyra": {
+    "nav": {
+      "home": "Trang chủ",
+      "ranking": "Bảng XH",
+      "drops": "Rơi đồ",
+      "download": "Tải game",
+      "news": "Tin tức",
+      "tools": "Công cụ",
+      "info": "Thông tin",
+      "uniques": "Săn Boss",
+      "alchemy": "Giả kim",
+      "compare": "So sánh NV",
+      "buildPlanner": "Tính Build",
+      "dropTracker": "Tra Drop",
+      "features": "Tính năng",
+      "teaser": "Teaser",
+      "search": "Tìm kiếm",
+      "login": "Đăng nhập",
+      "playFree": "Chơi Miễn Phí",
+      "register": "Đăng ký",
+      "dashboard": "Trang cá nhân",
+      "resellerPanel": "Đại lý",
+      "adminPanel": "Quản trị",
+      "signOut": "Đăng xuất"
+    },
+    "footer": {
+      "desc": "Máy chủ Silkroad Online Cap 130 Á - Âu cân bằng. Đại chiến Job, Công Thành Chiến bang hội và đồ họa UE 5.8 đỉnh cao.",
+      "realm": "Máy chủ",
+      "toolsPortal": "Công cụ & Cổng",
+      "legalSupport": "Hỗ trợ & Điều khoản",
+      "hallOfFame": "Đại Sảnh Danh Vọng",
+      "newsUpdates": "Tin tức & Cập nhật",
+      "privacy": "Bảo mật",
+      "terms": "Điều khoản",
+      "refund": "Hoàn tiền",
+      "discord": "Cộng đồng Discord",
+      "tagline": "Phong cách Obsidian & Hoàng Kim • Cổng Silkroad MMO"
+    },
+    "home": {
+      "betaBanner": "OPEN BETA ĐANG MỞ • CAP 130 Á / ÂU",
+      "tagline": "Viết nên huyền thoại tại Alexandria, Baghdad & Biên giới Obsidian. PK Á - Âu cân bằng, Công Thành Chiến và đồ họa UE 5.8.",
+      "playDownload": "Chơi & Tải Game",
+      "createAccount": "Tạo Tài Khoản",
+      "openDashboard": "Mở Bảng Điều Khiển",
+      "hallOfFame": "Bảng Xếp Hạng",
+      "onlinePlayers": "Người chơi Online",
+      "totalAccounts": "Tài khoản đăng ký",
+      "totalGuilds": "Guild đang hoạt động",
+      "fortressTitle": "Chiếm Đóng Thành Trì",
+      "unoccupied": "Chưa có chủ",
+      "quickLogin": "Đăng nhập nhanh",
+      "warriorAccount": "Tài khoản chiến binh",
+      "enterPortal": "Vào Cổng Game",
+      "forgotPassword": "Quên mật khẩu?",
+      "liveStreams": "Livestream trực tiếp",
+      "noStreams": "Hiện chưa có livestream nào.",
+      "latestNews": "Tin tức & Bản vá mới",
+      "viewAll": "Xem tất cả →",
+      "liveUniqueKills": "Hạ gục Boss trực tiếp",
+      "liveFeed": "TRỰC TIẾP",
+      "noUniqueKills": "Chưa có ai hạ Boss. Hãy là huyền thoại đầu tiên!",
+      "latestSoxDrops": "Vật phẩm SOX mới rơi",
+      "hoverStats": "RÊ CHUỘT XEM CHỈ SỐ",
+      "noSoxDrops": "Chưa có ghi nhận rơi đồ SOX.",
+      "liveCombatFeed": "Chiến sự trực tiếp",
+      "serverStatus": "Trạng thái máy chủ",
+      "population": "Số lượng người chơi",
+      "nextActivities": "Sự kiện sắp tới",
+      "realmRates": "Tỉ lệ máy chủ",
+      "levelCap": "Cấp tối đa",
+      "mastery": "Mastery",
+      "races": "Chủng tộc",
+      "expSp": "EXP / SP",
+      "dropRate": "Tỉ lệ Drop",
+      "goldRate": "Tỉ lệ Gold",
+      "alchemy": "Giả kim",
+      "degree": "Bậc trang bị",
+      "imperialSilk": "Silk Hoàng Gia",
+      "silkDesc": "Nạp tự động tức thì qua Stripe, PayPal, CoinPayments & 5 cổng khác.",
+      "buySilk": "Mua Silk Ngay"
+    },
+    "ranking": {
+      "eyebrow": "Đại Sảnh Danh Vọng",
+      "title": "Bảng Xếp Hạng Veyra",
+      "subtitle": "Theo dõi những chiến binh mạnh nhất, guild bá chủ, thợ săn, đạo tặc và cao thủ săn Boss.",
+      "searchPlaceholder": "Tìm tên nhân vật hoặc guild...",
+      "entries": "mục",
+      "refresh": "Làm mới"
+    },
+    "uniques": {
+      "eyebrow": "Phòng Truyền Thống Trực Tiếp",
+      "title": "Theo Dõi Boss (Unique)",
+      "subtitle": "Cập nhật thời gian thực các Boss thế giới, người kết liễu cuối và bảng xếp hạng thợ săn Boss.",
+      "trackedBosses": "Boss theo dõi",
+      "totalSlays": "Tổng lượt hạ",
+      "refresh": "Làm mới bảng",
+      "topHunters": "Top Thợ Săn Boss",
+      "rosterTitle": "Danh Sách Boss Thế Giới",
+      "lastSlayer": "Người hạ cuối",
+      "lastSlain": "Thời gian",
+      "unclaimed": "Chưa ai hạ",
+      "awaiting": "Đang chờ",
+      "leaderboard": "Bảng XH Thợ Săn",
+      "recentKills": "Vừa bị hạ gục",
+      "noHunters": "Chưa có thợ săn nào.",
+      "noRecentKills": "Chưa có ghi nhận hạ Boss."
+    },
+    "drops": {
+      "eyebrow": "Dữ Liệu Rơi Đồ",
+      "title": "Tra Cứu Drop",
+      "subtitle": "Tìm xem quái nào rơi vật phẩm bạn cần, hoặc xem toàn bộ bảng drop của bất kỳ quái/Boss nào kèm tỉ lệ.",
+      "mobToItems": "Quái → Vật phẩm",
+      "itemToMob": "Vật phẩm → Quái",
+      "mobPlaceholder": "Tìm tên quái (vd: Wing, Merikh, Roc, Sphinx)...",
+      "itemPlaceholder": "Tìm tên vật phẩm (vd: Silk, Elixir, Proof)...",
+      "search": "Tìm kiếm",
+      "searching": "Đang tìm...",
+      "backToMobs": "Quay lại danh sách quái",
+      "dropsFor": "Drop của",
+      "viewDrops": "Xem Drop →",
+      "emptyTitle": "Không tìm thấy Drop",
+      "emptyDesc": "Hãy thử từ khóa khác hoặc đổi chế độ tìm kiếm.",
+      "promptTitle": "Nhập từ khóa tìm kiếm",
+      "promptDesc": "Khám phá drop thật, cấp độ quái và tỉ lệ rơi đồ trên Veyra."
+    },
+    "alchemy": {
+      "eyebrow": "Lò Rèn Hoàng Gia",
+      "title": "Phòng Giả Kim & Mô Phỏng",
+      "subtitle": "Xem tỉ lệ đập đồ +1 đến +15 thực tế và thử vận may ngay trên trình mô phỏng.",
+      "simTitle": "Mô Phỏng Đập Đồ",
+      "reset": "Đặt lại",
+      "category": "Loại đồ",
+      "degree": "Bậc (Degree)"
+    },
+    "download": {
+      "eyebrow": "Bộ Cài Game",
+      "title": "Tải Veyra Online",
+      "subtitle": "Chọn link tải tốc độ cao cho phiên bản Cap 130.",
+      "downloadNow": "Tải Ngay",
+      "minReq": "Cấu hình tối thiểu",
+      "recReq": "Cấu hình đề nghị (UE 5.8)"
+    },
+    "features": {
+      "eyebrow": "Tính năng Cap 130 Á / Âu",
+      "title": "Đặc Sắc Của Veyra",
+      "subtitle": "Trải nghiệm Silkroad Online bền vững, chiến trường Job rực lửa và đồ họa thế hệ mới."
+    },
+    "news": {
+      "eyebrow": "Biên Niên Sử",
+      "title": "Tin Tức & Cập Nhật",
+      "subtitle": "Chi tiết bản cập nhật, sự kiện, lịch Công Thành Chiến và thông báo từ Veyra."
+    },
+    "auth": {
+      "signInTitle": "Đăng Nhập",
+      "signInSub": "Vào cổng game Veyra Online",
+      "createTitle": "Tạo Tài Khoản",
+      "createSub": "Gia nhập Veyra Online — Cap 130 Á / Âu",
+      "username": "Tên đăng nhập",
+      "email": "Địa chỉ Email",
+      "password": "Mật khẩu",
+      "confirmPassword": "Xác nhận mật khẩu",
+      "captcha": "Mã bảo mật CAPTCHA",
+      "enterPortal": "Vào Cổng Game",
+      "forgotPassword": "Quên mật khẩu?"
+    },
+    "palette": {
+      "placeholder": "Tìm người chơi, guild hoặc chuyển trang nhanh...",
+      "searching": "Đang tra cứu dữ liệu Veyra...",
+      "navigate": "chọn",
+      "open": "mở",
+      "toggle": "bật/tắt"
+    }
+  }
+}
